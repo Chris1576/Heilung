@@ -1,0 +1,2322 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#04070F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Heilung">
+<meta name="description" content="Ernährungsassistent bei Morbus Crohn mit Histamin- und Fructosekarenz">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Heilung%20%E2%80%94%20Ern%C3%A4hrung%20bei%20Morbus%20Crohn%22%2C%20%22short_name%22%3A%20%22Heilung%22%2C%20%22lang%22%3A%20%22de%22%2C%20%22start_url%22%3A%20%22https%3A//chris1576.github.io/Heilung/%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%2304070F%22%2C%20%22theme_color%22%3A%20%22%2304070F%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/svg%2Bxml%2C%3Csvg%20xmlns%3D%5C%22http%3A//www.w3.org/2000/svg%5C%22%20viewBox%3D%5C%220%200%20512%20512%5C%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%5C%22g%5C%22%20x1%3D%5C%220%5C%22%20y1%3D%5C%220%5C%22%20x2%3D%5C%221%5C%22%20y2%3D%5C%221%5C%22%3E%3Cstop%20offset%3D%5C%220%5C%22%20stop-color%3D%5C%22%252322D3EE%5C%22/%3E%3Cstop%20offset%3D%5C%221%5C%22%20stop-color%3D%5C%22%25234C8DFF%5C%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%5C%22512%5C%22%20height%3D%5C%22512%5C%22%20rx%3D%5C%22112%5C%22%20fill%3D%5C%22%252304070F%5C%22/%3E%3Cg%20stroke%3D%5C%22url%28%2523g%29%5C%22%20stroke-width%3D%5C%2226%5C%22%20stroke-linecap%3D%5C%22round%5C%22%20fill%3D%5C%22none%5C%22%3E%3Cpath%20d%3D%5C%22M150%20130v252%5C%22/%3E%3Cpath%20d%3D%5C%22M150%20256%20314%20130%5C%22/%3E%3Cpath%20d%3D%5C%22M214%20209l112%20173%5C%22/%3E%3C/g%3E%3Ccircle%20cx%3D%5C%22376%5C%22%20cy%3D%5C%22150%5C%22%20r%3D%5C%2222%5C%22%20fill%3D%5C%22%252334D399%5C%22/%3E%3C/svg%3E%22%2C%20%22sizes%22%3A%20%22any%22%2C%20%22type%22%3A%20%22image/svg%2Bxml%22%2C%20%22purpose%22%3A%20%22any%20maskable%22%7D%5D%2C%20%22id%22%3A%20%22https%3A//chris1576.github.io/Heilung/%22%2C%20%22scope%22%3A%20%22https%3A//chris1576.github.io/Heilung/%22%2C%20%22orientation%22%3A%20%22portrait%22%7D">
+<link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%2322D3EE"/><stop offset="1" stop-color="%234C8DFF"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="%2304070F"/><g stroke="url(%23g)" stroke-width="26" stroke-linecap="round" fill="none"><path d="M150 130v252"/><path d="M150 256 314 130"/><path d="M214 209l112 173"/></g><circle cx="376" cy="150" r="22" fill="%2334D399"/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="%2322D3EE"/><stop offset="1" stop-color="%234C8DFF"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="%2304070F"/><g stroke="url(%23g)" stroke-width="26" stroke-linecap="round" fill="none"><path d="M150 130v252"/><path d="M150 256 314 130"/><path d="M214 209l112 173"/></g><circle cx="376" cy="150" r="22" fill="%2334D399"/></svg>">
+<title>Heilung — Ernährung bei Morbus Crohn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#04070F; --panel:#0A1020; --panel2:#0F1729;
+  --line:#1D2A48; --line-soft:#151F38;
+  --chalk:#E5ECFA; --muted:#8497BC; --dim:#586B92;
+  --blue:#4C8DFF; --cyan:#22D3EE;
+  --good:#34D399; --leaf:#A3E635; --test:#FBBF24; --bad:#FF6B81;
+  --disp:'Fraunces',Georgia,'Times New Roman',serif;
+  --body:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--void); color:var(--chalk); font-family:var(--body);
+  font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+  background-image:
+    linear-gradient(rgba(76,141,255,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(76,141,255,.045) 1px,transparent 1px),
+    radial-gradient(ellipse 80% 55% at 15% -8%, rgba(30,58,138,.55) 0%, transparent 62%),
+    radial-gradient(ellipse 60% 45% at 95% 5%, rgba(34,211,238,.10) 0%, transparent 60%);
+  background-size:52px 52px,52px 52px,100% 100%,100% 100%;
+  background-attachment:fixed;
+}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:none;cursor:pointer}
+:focus-visible{outline:2px solid var(--cyan); outline-offset:2px; border-radius:3px}
+
+.shell{display:flex; min-height:100vh}
+.rail{
+  width:90px; flex:0 0 90px; border-right:1px solid var(--line-soft);
+  background:linear-gradient(180deg,rgba(10,16,32,.92),rgba(4,7,15,.96)); backdrop-filter:blur(8px);
+  display:flex; flex-direction:column; align-items:center; padding:22px 0 16px;
+  position:sticky; top:0; height:100vh;
+}
+.brand{font-family:var(--mono); font-size:10px; letter-spacing:.36em; color:var(--cyan);
+  writing-mode:vertical-rl; text-orientation:mixed; margin-bottom:26px; padding-left:2px;
+  text-shadow:0 0 14px rgba(34,211,238,.5)}
+.rail nav{display:flex; flex-direction:column; gap:4px; width:100%; align-items:center}
+.tab{width:66px; padding:11px 0 9px; border-radius:11px; display:flex; flex-direction:column;
+  align-items:center; gap:5px; color:var(--dim); transition:background .16s,color .16s,box-shadow .16s}
+.tab:hover{color:var(--chalk); background:rgba(76,141,255,.09)}
+.tab .ic{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tab .lb{font-family:var(--mono); font-size:9px; letter-spacing:.11em; text-transform:uppercase}
+.tab.on{color:#04070F; background:linear-gradient(150deg,var(--cyan),var(--blue)); box-shadow:0 6px 22px -6px rgba(76,141,255,.75)}
+.rail .foot{margin-top:auto; font-family:var(--mono); font-size:9px; color:#31415F; letter-spacing:.1em}
+
+.main{flex:1; min-width:0; padding:36px 40px 80px; max-width:1180px}
+.view{display:none; animation:rise .34s cubic-bezier(.2,.7,.3,1)}
+.view.on{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+.eyebrow{font-family:var(--mono); font-size:10px; letter-spacing:.28em; text-transform:uppercase; color:var(--cyan)}
+h1{font-family:var(--disp); font-weight:600; font-size:clamp(28px,4.4vw,46px); line-height:1.02; letter-spacing:-.018em; margin:8px 0 6px}
+h1 em{font-style:italic; background:linear-gradient(100deg,var(--cyan),var(--blue)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.lede{color:var(--muted); max-width:56ch; font-size:15px}
+.head{margin-bottom:26px}
+.banner{
+  max-width:660px; margin:0 0 26px; border:1px solid rgba(163,230,53,.32); border-radius:13px;
+  background:linear-gradient(120deg,rgba(163,230,53,.10),rgba(34,211,238,.05)); padding:14px 17px;
+  font-size:13.5px; color:var(--muted);
+}
+.banner b{color:var(--leaf); font-family:var(--mono); font-size:10px; letter-spacing:.18em; text-transform:uppercase; display:block; margin-bottom:5px}
+
+.searchwrap{position:relative; margin:22px 0 8px; max-width:660px}
+.searchwrap input{width:100%; background:var(--panel); border:1px solid var(--line); border-radius:14px;
+  padding:19px 20px 19px 52px; font-size:17px; letter-spacing:-.01em; transition:border-color .16s, box-shadow .16s}
+.searchwrap input::placeholder{color:var(--dim)}
+.searchwrap input:focus{border-color:var(--blue); outline:none; background:var(--panel2); box-shadow:0 0 0 4px rgba(76,141,255,.12)}
+.searchwrap .mag{position:absolute; left:20px; top:50%; transform:translateY(-50%); width:19px;height:19px; stroke:var(--blue); fill:none; stroke-width:1.7}
+.chips{display:flex; flex-wrap:wrap; gap:7px; margin-top:12px; max-width:660px}
+.chip{font-family:var(--mono); font-size:11px; letter-spacing:.04em; padding:6px 11px;
+  border:1px solid var(--line); border-radius:100px; color:var(--muted); transition:.15s}
+.chip:hover{border-color:var(--cyan); color:var(--cyan); background:rgba(34,211,238,.07)}
+
+.verdict{--cat:var(--blue); position:relative; margin-top:24px; max-width:660px; border:1px solid var(--line);
+  border-radius:18px; background:linear-gradient(158deg,var(--panel2),var(--panel)); overflow:hidden;
+  animation:pop .3s cubic-bezier(.2,.8,.3,1)}
+.verdict::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--cat)}
+.verdict::after{content:''; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(120% 60% at 100% 0%, color-mix(in srgb,var(--cat) 14%, transparent) 0%, transparent 55%)}
+@keyframes pop{from{opacity:0;transform:scale(.985) translateY(8px)}to{opacity:1;transform:none}}
+.vhead{padding:22px 24px 18px; display:flex; justify-content:space-between; align-items:flex-start; gap:16px; position:relative}
+.vname{font-family:var(--disp); font-size:29px; font-weight:600; line-height:1.1; letter-spacing:-.015em}
+.vcat{font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--cat); margin-top:7px}
+.stamp{flex:0 0 auto; font-family:var(--mono); font-weight:600; font-size:11px; letter-spacing:.16em;
+  padding:7px 13px; border-radius:6px; text-transform:uppercase; white-space:nowrap}
+.stamp.good{background:rgba(52,211,153,.14); color:var(--good); border:1px solid rgba(52,211,153,.42)}
+.stamp.test{background:rgba(251,191,36,.13); color:var(--test); border:1px solid rgba(251,191,36,.42)}
+.stamp.bad{background:rgba(255,107,129,.14); color:var(--bad); border:1px solid rgba(255,107,129,.45)}
+
+.strips{padding:4px 24px 20px; display:flex; flex-direction:column; gap:13px; position:relative}
+.strip{display:grid; grid-template-columns:92px 1fr auto; align-items:center; gap:14px}
+.strip .k{font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; color:var(--dim); text-transform:uppercase}
+.cells{display:flex; gap:3px; height:12px}
+.cell{flex:1; background:#141F38; border-radius:2px; transform-origin:left}
+.cell.f{animation:fill .42s cubic-bezier(.2,.8,.3,1) backwards}
+.cell.f:nth-child(2){animation-delay:.06s}
+.cell.f:nth-child(3){animation-delay:.12s}
+.cell.f:nth-child(4){animation-delay:.18s}
+.cell.f:nth-child(5){animation-delay:.24s}
+.cell.f:nth-child(6){animation-delay:.3s}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.cell.lo{background:var(--good); box-shadow:0 0 12px -2px rgba(52,211,153,.7)}
+.cell.lf{background:var(--leaf); box-shadow:0 0 12px -2px rgba(163,230,53,.7)}
+.cell.nu{background:var(--blue); box-shadow:0 0 12px -2px rgba(76,141,255,.6)}
+.cell.md{background:var(--test); box-shadow:0 0 12px -2px rgba(251,191,36,.7)}
+.cell.hi{background:var(--bad); box-shadow:0 0 12px -2px rgba(255,107,129,.7)}
+.cell.pr{background:linear-gradient(90deg,var(--blue),var(--cyan)); box-shadow:0 0 12px -2px rgba(34,211,238,.7)}
+.strip .v{font-family:var(--mono); font-size:11.5px; color:var(--muted); min-width:104px; text-align:right}
+.nutri{display:flex; gap:6px; align-items:flex-end; padding:2px 24px 20px; position:relative; flex-wrap:wrap}
+.nutri .nlab{font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; text-transform:uppercase; color:var(--dim); width:92px; padding-bottom:3px}
+.ncol{flex:1; min-width:74px; background:rgba(76,141,255,.07); border:1px solid var(--line-soft); border-radius:9px; padding:9px 10px}
+.ncol b{display:block; font-family:var(--disp); font-size:21px; font-weight:600; line-height:1.1; color:var(--cyan)}
+.ncol span{font-family:var(--mono); font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.vnote{padding:15px 24px; border-top:1px solid var(--line-soft); background:rgba(4,7,15,.45);
+  font-size:14px; color:var(--muted); position:relative}
+.vact{display:flex; gap:8px; padding:14px 24px 20px; border-top:1px solid var(--line-soft); flex-wrap:wrap; position:relative}
+.mini{font-family:var(--mono); font-size:10.5px; letter-spacing:.09em; text-transform:uppercase;
+  border:1px solid var(--line); border-radius:7px; padding:8px 13px; color:var(--muted); transition:.15s}
+.mini:hover{border-color:var(--blue); color:var(--chalk)}
+.mini.act-ok.on{background:rgba(52,211,153,.15); border-color:var(--good); color:var(--good)}
+.mini.act-no.on{background:rgba(255,107,129,.15); border-color:var(--bad); color:var(--bad)}
+.empty{margin-top:24px; max-width:660px; border:1px dashed var(--line); border-radius:16px; padding:26px; color:var(--muted)}
+.empty strong{display:block; color:var(--chalk); font-family:var(--disp); font-size:20px; margin-bottom:7px; font-weight:600}
+
+.filters{display:flex; flex-wrap:wrap; gap:7px; margin-bottom:8px}
+.fbtn{--cat:var(--blue); font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase;
+  padding:7px 12px; border:1px solid var(--line); border-radius:100px; color:var(--dim); transition:.15s;
+  display:inline-flex; align-items:center; gap:7px}
+.fbtn i{width:6px;height:6px;border-radius:50%;background:var(--cat);display:inline-block}
+.fbtn:hover{color:var(--chalk); border-color:var(--cat)}
+.fbtn.on{background:color-mix(in srgb,var(--cat) 16%, transparent); color:var(--cat); border-color:var(--cat); font-weight:600}
+.count{font-family:var(--mono); font-size:11px; color:var(--dim); margin:16px 0 10px}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(268px,1fr)); gap:10px}
+.card{--cat:var(--blue); position:relative; border:1px solid var(--line-soft); border-radius:13px; background:var(--panel);
+  padding:15px 16px 13px 18px; transition:border-color .15s, transform .15s, box-shadow .15s; text-align:left; width:100%; overflow:hidden}
+.card::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--cat); opacity:.85}
+.card:hover{border-color:var(--cat); transform:translateY(-2px); box-shadow:0 10px 28px -14px color-mix(in srgb,var(--cat) 80%, transparent)}
+.card .top{display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+.card .num{font-family:var(--mono); font-size:10px; color:#3A4B6D; letter-spacing:.1em}
+.card .nm{font-size:15.5px; font-weight:600; letter-spacing:-.01em; margin:5px 0 9px; line-height:1.25}
+.card .nrow{font-family:var(--mono); font-size:10px; color:var(--cyan); margin-top:10px; padding-top:9px; border-top:1px solid var(--line-soft)}
+.card .row{display:flex; align-items:center; gap:9px; margin-top:5px}
+.card .row .k{font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--dim); width:26px}
+.dot{width:7px;height:7px;border-radius:50%}
+.pbadge{font-family:var(--mono); font-size:10.5px; color:var(--cyan)}
+.sub{font-family:var(--mono); font-size:10.5px; color:var(--muted)}
+.mark{font-family:var(--mono); font-size:9px; letter-spacing:.12em; padding:2px 6px; border-radius:4px}
+.mark.ok{background:rgba(52,211,153,.15); color:var(--good)}
+.mark.no{background:rgba(255,107,129,.15); color:var(--bad)}
+.badges{display:flex; gap:6px; flex-wrap:wrap; margin-top:9px}
+.bdg{font-family:var(--mono); font-size:9px; letter-spacing:.11em; text-transform:uppercase;
+  padding:3px 8px; border-radius:5px; border:1px solid currentColor}
+.bdg.auf{color:#04070F; background:linear-gradient(120deg,var(--leaf),var(--good)); border-color:transparent; font-weight:600}
+.aufdot{display:inline-block; width:6px;height:6px;border-radius:50%;background:var(--leaf);
+  box-shadow:0 0 8px var(--leaf); margin-left:6px; vertical-align:middle}
+.siegel{font-family:var(--mono); font-size:8.5px; letter-spacing:.12em; text-transform:uppercase;
+  padding:2px 5px; border-radius:4px; background:rgba(251,191,36,.15); color:var(--test); vertical-align:middle}
+
+.days{display:flex; gap:6px; overflow-x:auto; padding-bottom:12px; margin-bottom:22px; scrollbar-width:thin}
+.day{flex:0 0 auto; border:1px solid var(--line-soft); border-radius:11px; padding:10px 14px; text-align:center; transition:.15s; min-width:62px}
+.day:hover{border-color:var(--blue)}
+.day .d{font-family:var(--mono); font-size:9px; letter-spacing:.14em; color:var(--dim)}
+.day .n{font-family:var(--disp); font-size:21px; font-weight:600; line-height:1.2}
+.day.on{background:linear-gradient(150deg,var(--cyan),var(--blue)); border-color:transparent; color:#04070F; box-shadow:0 8px 24px -10px rgba(76,141,255,.9)}
+.day.on .d{color:rgba(4,7,15,.65)}
+.meals{display:grid; gap:11px; max-width:840px}
+.meal{--cat:var(--blue); position:relative; border:1px solid var(--line-soft); border-radius:14px; background:var(--panel);
+  padding:17px 19px 17px 22px; display:grid; grid-template-columns:96px 1fr auto; gap:18px; align-items:start; overflow:hidden}
+.meal::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--cat)}
+.meal .slot{font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; text-transform:uppercase; color:var(--cat); padding-top:3px}
+.meal .zeit{display:block; margin-top:7px; font-size:9.5px; letter-spacing:.04em; text-transform:none;
+  color:var(--muted); border-left:2px solid var(--cat); padding-left:7px; line-height:1.35}
+.meal .ti{font-weight:600; font-size:15.5px; margin-bottom:4px; letter-spacing:-.01em}
+.meal .de{color:var(--muted); font-size:14px}
+.meal{cursor:pointer}
+.meal .pr{font-family:var(--mono); font-size:12px; color:var(--cyan); white-space:nowrap; padding-top:3px; line-height:1.7; text-align:right}
+.meal .pr span{color:var(--muted); font-size:11px}
+.meal .pr b{display:block; font-family:var(--disp); font-size:20px; font-weight:600; line-height:1.15;
+  letter-spacing:-.01em; color:var(--cat); margin-bottom:5px}
+.meal .tap{font-family:var(--mono); font-size:8.5px; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--dim); border:1px solid var(--line); border-radius:4px; padding:2px 6px; vertical-align:middle; margin-left:6px; transition:.15s}
+.meal:hover .tap{color:var(--cat); border-color:var(--cat)}
+.meal.open .tap{color:#04070F; background:var(--cat); border-color:var(--cat)}
+.zub{display:none; margin-top:12px; padding:13px 15px; border-radius:10px; background:rgba(4,7,15,.5);
+  border:1px solid var(--line-soft); font-size:13.5px; color:var(--muted); line-height:1.6}
+.meal.open .zub{display:block; animation:rise .25s ease}
+.zsteps{list-style:none; counter-reset:zs; margin:0; padding:0; display:grid; gap:11px}
+.zsteps li{counter-increment:zs; position:relative; padding-left:32px; line-height:1.6}
+.zsteps li.zs::before{position:static; align-self:start; margin-top:2px}
+.varrow{margin-bottom:15px}
+.vars{display:flex; flex-wrap:wrap; gap:6px}
+.varbtn{border:1px solid var(--line); border-radius:100px; padding:8px 15px; font-family:var(--mono);
+  font-size:11px; letter-spacing:.06em; color:var(--muted); transition:.14s}
+.varbtn:hover{border-color:var(--cat); color:var(--chalk)}
+.varbtn.on{background:var(--cat); border-color:var(--cat); color:#04070F; font-weight:600}
+.rezlink{color:var(--cyan); border-bottom:1px dashed rgba(34,211,238,.5); cursor:pointer; transition:.14s}
+.rezlink:hover{color:var(--chalk); border-bottom-color:var(--chalk); background:rgba(34,211,238,.1)}
+.rezlink::after{content:'\2197'; font-size:.75em; margin-left:2px; opacity:.8}
+.zsteps li.zs{display:grid; grid-template-columns:22px 20px 1fr; gap:10px; padding-left:0; align-items:start; cursor:pointer}
+.zsteps li.zs .zbox{width:18px;height:18px;border:1.5px solid var(--line);border-radius:5px;position:relative;transition:.14s;margin-top:1px}
+.zsteps li.zs:hover .zbox{border-color:var(--cat)}
+.zsteps li.zs.erledigt .zbox{background:var(--cat);border-color:var(--cat)}
+.zsteps li.zs.erledigt .zbox::after{content:'';position:absolute;left:5px;top:1.5px;width:5px;height:9px;border:solid #04070F;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.zsteps li.zs.erledigt .ztx{color:var(--dim); text-decoration:line-through; text-decoration-color:var(--line)}
+.zreset{margin-top:14px}
+.meal.fertig{opacity:.72}
+.meal.fertig .ti{text-decoration:line-through; text-decoration-color:var(--line)}
+.kfort{margin-top:14px; padding:14px 18px; border:1px solid var(--line-soft); border-radius:13px; background:rgba(4,7,15,.4)}
+.kbar{height:7px; border-radius:4px; background:#141F38; overflow:hidden}
+.kfill{height:100%; border-radius:4px; background:linear-gradient(90deg,var(--cyan),var(--good)); transition:width .4s cubic-bezier(.2,.8,.3,1)}
+.ktx{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; color:var(--muted); margin-top:10px}
+.ktag{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; color:var(--cyan); border-bottom:1px dashed rgba(34,211,238,.5)}
+.ktag:hover{color:var(--chalk)}
+.zsteps li::before{content:counter(zs,decimal-leading-zero); position:absolute; left:0; top:1px;
+  font-family:var(--mono); font-size:10px; letter-spacing:.06em; color:var(--cat);
+  border:1px solid var(--line); border-radius:5px; padding:2px 5px; line-height:1}
+.vabend{--cat:var(--leaf); position:relative; border:1px solid rgba(163,230,53,.35); border-radius:14px;
+  background:linear-gradient(120deg,rgba(163,230,53,.09),rgba(76,141,255,.04)); padding:16px 19px 16px 22px;
+  display:grid; grid-template-columns:96px 1fr; gap:18px; align-items:start; overflow:hidden; margin-top:4px}
+.vabend::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--leaf)}
+.valab{font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; text-transform:uppercase; color:var(--leaf); padding-top:3px}
+.vati{font-weight:600; font-size:15.5px; letter-spacing:-.01em; margin-bottom:4px}
+.vatx{color:var(--muted); font-size:14px}
+.vahint{color:var(--dim); font-size:12.5px; margin-top:9px; border-left:2px solid var(--line); padding-left:11px; line-height:1.55}
+@media (max-width:820px){.vabend{grid-template-columns:1fr; gap:8px}}
+.total{margin-top:16px; max-width:840px; border-top:1px solid var(--line); padding-top:18px;
+  display:flex; align-items:flex-start; justify-content:space-between; gap:24px; flex-wrap:wrap}
+.tsum{min-width:220px}
+.tlab{font-family:var(--mono); font-size:10px; letter-spacing:.17em; text-transform:uppercase; color:var(--dim); margin-top:2px}
+.tlist{list-style:none; padding:0; margin:14px 0 0; display:grid; gap:6px}
+.tlist li{display:flex; align-items:baseline; gap:9px}
+.tlist b{font-family:var(--mono); font-size:14px; font-weight:600; color:var(--chalk); min-width:66px; text-align:right}
+.tlist b.fru{color:#F472B6}
+.tlist span{font-family:var(--mono); font-size:11px; letter-spacing:.06em; color:var(--muted)}
+.total .big{font-family:var(--disp); font-size:38px; font-weight:600; letter-spacing:-.02em;
+  background:linear-gradient(100deg,var(--cyan),var(--blue)); -webkit-background-clip:text; background-clip:text; color:transparent}
+.total .cap{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.gauge{flex:1; min-width:220px}
+.gauge .fillbar{height:8px; border-radius:5px; transition:width .5s cubic-bezier(.2,.8,.3,1)}
+.gauge .gtag{font-family:var(--mono); font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; margin-top:8px; text-align:right}
+
+.subh{font-family:var(--disp); font-size:24px; font-weight:600; letter-spacing:-.015em; margin:34px 0 6px}
+.subtx{color:var(--muted); font-size:14px; max-width:56ch; margin-bottom:16px}
+.recipes{max-width:840px; display:grid; gap:9px}
+.rez{--cat:var(--blue); position:relative; border:1px solid var(--line-soft); border-radius:14px; background:var(--panel);
+  overflow:hidden; cursor:pointer; transition:border-color .15s}
+.rez::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--cat)}
+.rez:hover{border-color:var(--cat)}
+.rhead{padding:16px 19px 16px 22px}
+.rti{font-weight:600; font-size:16.5px; letter-spacing:-.01em; display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+.rmeta{font-family:var(--mono); font-size:10.5px; letter-spacing:.06em; color:var(--cat); margin-top:6px}
+.rbody{display:none; padding:0 19px 18px 22px}
+.rez.open .rbody{display:block; animation:rise .25s ease}
+.rez.open .tap{color:#04070F; background:var(--cat); border-color:var(--cat)}
+.rzut{margin-bottom:15px; padding:13px 15px; border-radius:10px; background:rgba(4,7,15,.5); border:1px solid var(--line-soft)}
+.rlab{font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; text-transform:uppercase; color:var(--dim); margin-bottom:8px}
+.rzut ul{list-style:none; padding:0; margin:0; display:grid; gap:4px}
+.rzut li{font-size:14px; color:var(--chalk); padding-left:14px; position:relative}
+.rzut li::before{content:''; position:absolute; left:0; top:9px; width:5px; height:5px; border-radius:50%; background:var(--cat)}
+.rhint{margin-top:14px; font-size:13px; color:var(--dim); border-left:2px solid var(--line); padding-left:12px; line-height:1.6}
+.prepflow{max-width:840px; display:grid; gap:9px}
+.pstep{--cat:var(--blue); position:relative; border:1px solid var(--line-soft); border-radius:13px; background:var(--panel);
+  padding:15px 18px 15px 20px; display:grid; grid-template-columns:120px 1fr; gap:16px; align-items:start; overflow:hidden}
+.pstep::before{content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--cat)}
+.pstep .pt{font-family:var(--mono); font-size:10px; letter-spacing:.12em; color:var(--cat); padding-top:4px}
+.pstep .parb{display:block; margin-top:10px; font-size:9.5px; letter-spacing:.03em; color:var(--chalk);
+  border-left:2px solid var(--cat); padding-left:7px; line-height:1.45}
+.pstep .pges{display:block; margin-top:5px; font-size:9.5px; letter-spacing:.03em; color:var(--dim);
+  border-left:2px solid var(--line); padding-left:7px; line-height:1.45}
+.pstep .pti{font-weight:600; font-size:15.5px; letter-spacing:-.01em; margin-bottom:5px; display:flex; gap:9px; align-items:baseline}
+.pstep .pnum{font-family:var(--mono); font-size:10px; color:#3A4B6D; letter-spacing:.1em}
+.pstep .ptx{color:var(--muted); font-size:14px; line-height:1.55}
+.pstep{cursor:pointer; transition:border-color .15s}
+.pstep:hover{border-color:var(--cat)}
+.pstep .tap{margin-left:9px}
+.pstep:hover .tap{color:var(--cat); border-color:var(--cat)}
+.pstep.open .tap{color:#04070F; background:var(--cat); border-color:var(--cat)}
+.pdet{display:none; margin-top:14px; padding:14px 16px; border-radius:11px; background:rgba(4,7,15,.5); border:1px solid var(--line-soft)}
+.pstep.open .pdet{display:block; animation:rise .25s ease}
+.vorrat{font-family:var(--mono); font-size:8.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--leaf);
+  border:1px solid rgba(163,230,53,.45); border-radius:4px; padding:2px 6px; margin-left:6px; vertical-align:middle}
+@media (max-width:820px){.pstep{grid-template-columns:1fr; gap:6px}}
+.cols{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; max-width:980px}
+.block{--cat:var(--blue); position:relative; border:1px solid var(--line-soft); border-radius:15px; background:var(--panel); padding:19px 20px 16px; overflow:hidden}
+.block::before{content:''; position:absolute; left:0; top:0; right:0; height:3px; background:var(--cat)}
+.block h3{font-family:var(--mono); font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--cat); margin-bottom:14px; font-weight:500}
+.item{display:flex; align-items:center; gap:11px; padding:7px 0; border-bottom:1px solid var(--line-soft); cursor:pointer}
+.item:last-child{border-bottom:none}
+.box{width:16px;height:16px;flex:0 0 auto;border:1.5px solid var(--line);border-radius:4px;position:relative;transition:.14s}
+.item.done .box{background:var(--cat);border-color:var(--cat)}
+.item.done .box::after{content:'';position:absolute;left:4.5px;top:1px;width:4px;height:8px;border:solid #04070F;border-width:0 2px 2px 0;transform:rotate(42deg)}
+.item .tx{font-size:14px; transition:.14s}
+.item.done .tx{color:var(--dim); text-decoration:line-through}
+
+.form{max-width:640px; border:1px solid var(--line); border-radius:16px; background:var(--panel); padding:20px 22px}
+.field{margin-bottom:15px}
+.field label{display:block; font-family:var(--mono); font-size:9.5px; letter-spacing:.17em; text-transform:uppercase; color:var(--dim); margin-bottom:7px}
+.field input,.field textarea{width:100%; background:var(--void); border:1px solid var(--line); border-radius:9px; padding:11px 13px; font-size:14.5px}
+.field input:focus,.field textarea:focus{border-color:var(--blue); outline:none; box-shadow:0 0 0 3px rgba(76,141,255,.13)}
+.field textarea{resize:vertical; min-height:66px}
+.scale10{display:flex; gap:4px; flex-wrap:wrap}
+.s10{flex:1 1 0; min-width:30px; border:1px solid var(--line); border-radius:8px; padding:10px 2px;
+  font-family:var(--mono); font-size:11.5px; color:var(--muted); transition:.14s}
+.s10:hover{border-color:var(--blue); color:var(--chalk)}
+.s10.on{font-weight:600}
+.scale10.seven .s10{min-width:36px}
+.scale10.two .s10{flex:0 0 auto; min-width:82px; padding:10px 14px}
+.legend{font-family:var(--mono); font-size:9.5px; color:var(--dim); margin-top:8px; line-height:1.6; letter-spacing:.03em}
+.symchips{display:flex; flex-wrap:wrap; gap:6px}
+.symchip{border:1px solid var(--line); border-radius:100px; padding:7px 13px; font-size:12.5px; color:var(--muted); transition:.14s}
+.symchip:hover{border-color:var(--blue); color:var(--chalk)}
+.symchip.on{background:rgba(255,107,129,.16); border-color:var(--bad); color:var(--bad); font-weight:600}
+.echips{display:flex; flex-wrap:wrap; gap:5px; margin-top:8px}
+.echip{font-family:var(--mono); font-size:9.5px; letter-spacing:.05em; padding:3px 8px; border-radius:5px;
+  border:1px solid var(--line-soft); color:var(--muted); background:rgba(76,141,255,.06)}
+.echip.sym{color:var(--bad); border-color:rgba(255,107,129,.3); background:rgba(255,107,129,.08)}
+.scale{display:flex; gap:6px}
+.sbtn{flex:1; border:1px solid var(--line); border-radius:9px; padding:11px 4px; font-family:var(--mono); font-size:11px; color:var(--muted); transition:.15s}
+.sbtn:hover{border-color:var(--blue)}
+.sbtn.on{color:#04070F; font-weight:600}
+.sbtn[data-s="0"].on{background:var(--good);border-color:var(--good)}
+.sbtn[data-s="1"].on{background:var(--leaf);border-color:var(--leaf)}
+.sbtn[data-s="2"].on{background:var(--test);border-color:var(--test)}
+.sbtn[data-s="3"].on{background:var(--bad);border-color:var(--bad)}
+.save{background:linear-gradient(150deg,var(--cyan),var(--blue)); color:#04070F; font-family:var(--mono); font-size:11px; font-weight:600;
+  letter-spacing:.12em; text-transform:uppercase; padding:12px 20px; border-radius:9px; transition:.15s; box-shadow:0 8px 22px -10px rgba(76,141,255,.9)}
+.save:hover{filter:brightness(1.1)}
+.log{margin-top:26px; max-width:640px; display:grid; gap:9px}
+.entry{border:1px solid var(--line-soft); border-radius:12px; background:var(--panel); padding:14px 16px;
+  display:grid; grid-template-columns:5px 1fr auto; gap:14px; align-items:start}
+.entry .bar{width:5px; height:100%; min-height:34px; border-radius:3px}
+.entry .dt{font-family:var(--mono); font-size:10px; letter-spacing:.1em; color:var(--dim); margin-bottom:4px}
+.entry .ml{font-size:14.5px}
+.entry .nt{color:var(--muted); font-size:13.5px; margin-top:4px}
+.del{font-family:var(--mono); font-size:10px; color:var(--dim)}
+.del:hover{color:var(--bad)}
+.stat{display:flex; gap:26px; flex-wrap:wrap; margin-bottom:22px}
+.stat .s .n{font-family:var(--disp); font-size:31px; font-weight:600; letter-spacing:-.02em; color:var(--cyan)}
+.stat .s .l{font-family:var(--mono); font-size:9.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--dim)}
+.mikro{display:grid; gap:9px; max-width:700px; margin-top:6px}
+.mrow{display:grid; grid-template-columns:132px 1fr 78px 52px; gap:12px; align-items:center}
+.mrow .mn{font-size:13.5px; color:var(--chalk)}
+.mbar{height:7px; border-radius:4px; background:#141F38; overflow:hidden}
+.mfill{height:100%; border-radius:4px; transition:width .5s cubic-bezier(.2,.8,.3,1)}
+.mrow .mv{font-family:var(--mono); font-size:11.5px; color:var(--muted); text-align:right}
+.mrow .mp{font-family:var(--mono); font-size:11.5px; font-weight:600; text-align:right}
+@media (max-width:820px){.mrow{grid-template-columns:100px 1fr 60px 44px; gap:8px}
+ .mrow .mn{font-size:12px} .mrow .mv,.mrow .mp{font-size:10px}}
+.notetoggle{margin-top:26px; display:inline-flex; align-items:center; gap:10px; font-family:var(--mono);
+  font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted);
+  border:1px solid var(--line); border-radius:100px; padding:9px 16px 9px 12px; transition:.16s}
+.notetoggle:hover{border-color:var(--blue); color:var(--chalk)}
+.notetoggle .nt-ic{display:inline-flex; align-items:center; justify-content:center; width:18px; height:18px;
+  border-radius:50%; background:var(--blue); color:#04070F; font-family:var(--body); font-weight:700; font-size:14px; line-height:1}
+.notes{display:none}
+.notes.open{display:block; animation:rise .28s ease}
+.databtns{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:4px}
+.note{color:var(--dim); font-size:13px; margin-top:26px; max-width:680px; border-left:2px solid var(--blue); padding-left:14px}
+
+@media (max-width:820px){
+  .shell{flex-direction:column}
+  .rail{width:100%; flex:0 0 auto; height:auto; position:fixed; bottom:0; top:auto; z-index:20;
+    flex-direction:row; padding:6px 4px calc(6px + env(safe-area-inset-bottom)); border-right:none;
+    border-top:1px solid var(--line); background:rgba(6,10,22,.94); justify-content:space-around}
+  .brand,.rail .foot{display:none}
+  .rail nav{flex-direction:row; gap:2px; justify-content:space-around}
+  .tab{width:auto; flex:1; padding:8px 2px 6px; border-radius:9px}
+  .tab .lb{font-size:8px; letter-spacing:.06em}
+  .main{padding:24px 18px 104px}
+  .meal{grid-template-columns:1fr; gap:8px}
+  .meal .pr{padding-top:0}
+  .strip{grid-template-columns:76px 1fr; gap:10px}
+  .strip .v{grid-column:2; text-align:left; min-width:0}
+}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms !important; transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">HEILUNG</div>
+    <nav id="nav">
+      <button class="tab on" data-v="check"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><span class="lb">Prüfen</span></button>
+      <button class="tab" data-v="db"><svg class="ic" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span class="lb">Liste</span></button>
+      <button class="tab" data-v="plan"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="lb">Plan</span></button>
+      <button class="tab" data-v="prep"><svg class="ic" viewBox="0 0 24 24"><path d="M4 13h16"/><path d="M6 13a6 6 0 0 1 12 0"/><path d="M3 17.5h18"/><path d="M12 7V4"/><path d="M9 4h6"/></svg><span class="lb">Vorkochen</span></button>
+      <button class="tab" data-v="shop"><svg class="ic" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="lb">Einkauf</span></button>
+      <button class="tab" data-v="sync"><svg class="ic" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8"/><path d="M20 4v4h-4"/><path d="M20 12a8 8 0 0 1-13.7 5.7L4 16"/><path d="M4 20v-4h4"/></svg><span class="lb">Speicher</span></button>
+      <button class="tab" data-v="diary"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H19v18H5.5A1.5 1.5 0 0 1 4 19.5Z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span class="lb">Tagebuch</span></button>
+    </nav>
+    <div class="foot">v45.0</div>
+  </aside>
+
+  <main class="main">
+    <section class="view on" id="v-check">
+      <div class="head">
+        <div class="eyebrow">Verträglichkeitsprüfung</div>
+        <h1>Kann ich <em>das</em> essen?</h1>
+        <p class="lede" id="lede-check"></p>
+      </div>
+      <div class="banner">
+        <b>Pastinake an drei Tagen</b>
+        Der Mittelweg: Pastinake steht an Tag 2, 4 und 6 auf dem Teller, in Portionen von 60 g, jeweils gemeinsam mit Fenchel, Sellerie oder Petersilienwurzel. An den übrigen vier Tagen übernimmt Knollensellerie mit 0,3 g Fructose je 100 g. Damit liegt die Tagesfructose bei 2,6 bis 5,6 g — niedriger als in jeder Fassung zuvor.<br><br><b>Arbeitszeit und Gesamtzeit je Schritt</b>
+        Jeder Vorkoch-Schritt zeigt links unter der Startzeit jetzt beides: wie lange du tatsächlich in der Küche stehst und wie lange es insgesamt dauert. Der Unterschied ist erheblich — die Brühe braucht 8 Minuten Arbeit und zieht danach 45 Minuten allein.<br><br><b>Vorkoch-Ablauf zum Aufklappen</b>
+        Jeder der neun Schritte im Vorkochblock lässt sich jetzt antippen und zeigt dann vier bis sechs konkrete Handgriffe mit Mengen und Garzeiten — genauso wie die Grundrezepte. Die Zeitmarken sind dabei korrigiert: der Block beginnt mit der Brühe bei 0 Minuten und ist nach 75 Minuten fertig.<br><br><b>Auf dein Repository eingestellt</b>
+        Die App heißt jetzt Heilung und das Manifest zeigt auf <b>chris1576.github.io/Heilung/</b> — dadurch startet sie vom Startbildschirm im Vollbild und nicht im Browserfenster. Achte beim Hochladen auf die Groß- und Kleinschreibung: die Adresse muss genau so lauten, mit großem H.<br><br><b>Eigener Reiter für den Speicher</b>
+        Die Verbindung zu GitHub steckt nicht mehr am Ende des Tagebuchs, sondern hat einen eigenen Reiter namens Speicher. Dort steht oben, wo deine Daten gerade liegen, darunter der Datei-Export und die Token-Verbindung mit Prüfknopf und Anleitung.<br><br><b>Alles in einer Datei</b>
+        Symbol und Manifest stecken jetzt direkt im HTML — du lädst genau eine Datei hoch und sonst nichts. Die Zugangsdaten für die Synchronisierung stellst du im Tagebuch unter „Auf mehreren Geräten nutzen" ein: Token eintragen, Verbindung prüfen, hochladen. Mit „Zugangsdaten löschen" nimmst du sie auf einem Gerät wieder heraus, ohne die Daten im Gist anzutasten.<br><br><b>Kochschritte zum Abhaken</b>
+        Jeder Schritt im Plan und im Vorkochblock hat jetzt ein Kästchen. Abgehakte Schritte werden durchgestrichen, der Knopf an der Mahlzeit zählt mit, und unter dem Tag steht ein Fortschrittsbalken über alle Kochschritte. Fertige Mahlzeiten treten optisch zurück. Alles wird wie die Einkaufshaken gespeichert und über den Gist mit synchronisiert.<br><br><b>Keine Pflanzenöle mehr — Butter statt Öl</b>
+        Alle zehn Pflanzenöle sind gestrichen, auch Kokosöl. An ihre Stelle treten Butter, Süßrahmbutter, Butterschmalz, braune Butter, selbst gerührte Kräuterbutter und ausgelassene Tierfette. Butter ist ein Milchprodukt, aber praktisch reines Milchfett — bei Beschwerden ist Ghee die sichere Variante, dort sind Eiweiß und Lactose herausgekocht. Das Omega-3 kommt jetzt vollständig aus Chiasamen und Fisch.<br><br><b>Vitamine und Mineralstoffe je Tag</b>
+        Unter dem Plan lässt sich jetzt eine Nährstofftabelle aufklappen: vierzehn Werte von Eisen bis Omega-3, jeweils als Menge und als Prozent der Referenzzufuhr, mit Balken und Farbcode. Sie rechnet sich für den gerade gewählten Tag.<br><br><b>Tagesbilanz wie die Mahlzeiten</b>
+        Unten am Plan stehen die Kalorien jetzt groß und fett wie bei jeder einzelnen Mahlzeit, darunter Eiweiß, Kohlenhydrate, Fett, Fructose und Küchenzeit untereinander statt in einer langen Zeile.<br><br><b>Es wird wirklich alles gespeichert</b>
+        Gespeichert werden nicht nur Tagebuch, Haken und Markierungen, sondern auch der zuletzt geöffnete Reiter, der gewählte Plantag, deine Filter in der Lebensmittelliste, die gewählte Getreidesorte im Milchrezept, welche Rezepte und Vorkochschritte aufgeklappt waren — und ein angefangener Tagebucheintrag, selbst wenn du ihn noch nicht gespeichert hast. Beim nächsten Öffnen ist alles wieder genau so.<br><br><b>Getreidemilch mit Sortenwahl</b>
+        Das Milchrezept hat jetzt einen Umschalter zwischen Hirse, Reis, Buchweizen, Amaranth und Sago. Mit der Sorte ändern sich Kochzeit, Menge, Ausbeute und die Schritte selbst — Sago braucht zum Beispiel kein Spülen, Buchweizen nur zwölf statt fünfundzwanzig Minuten, und beim Reis steht der Hinweis zum Arsengehalt.<br><br><b>Rezepte direkt aus dem Plan erreichbar</b>
+        Zutaten, für die es ein Grundrezept gibt — Hirsemilch, Mandelmilch, Gemüsebrühe, Moro-Suppe — sind in der Zubereitung jetzt unterstrichen. Ein Tipp darauf springt in den Vorkochen-Bereich und klappt das passende Rezept auf.<br><br><b>Grundrezepte mit allen Schritten</b>
+        Der Vorkochen-Bereich hat jetzt vier ausführliche Rezepte: Hirsemilch in acht Schritten mit Zutatenliste, Zeitangabe und Ausbeute, dazu Mandelmilch, Gemüsebrühe und die Moro-Suppe. Beim Antippen klappen sie auf.<br><br><b>Energielevel statt Schmerzskalen</b>
+        Bauchschmerzen und Krankheitsgefühl sind aus dem Tagebuch raus, an ihre Stelle tritt eine Energielevel-Skala. Sie ist umgekehrt gepolt: 10 ist gut, 1 ist schlecht — die Farben folgen entsprechend, hohe Werte grün, niedrige rot.<br><br><b>Keine gekauften Pflanzendrinks mehr</b>
+        Alle Fertigdrinks sind raus. An ihre Stelle treten zwei selbst gemachte Grundlagen: Mandelmilch, in 30 Sekunden aus 20 g weißem Mandelmus und 250 ml warmem Wasser gerührt, und selbst gekochte Getreidemilch aus Hirse, Buchweizen, Reis, Amaranth oder Sago. Damit entfallen Emulgatoren, Calciumcarbonat, Aromen — und bei Getreidedrinks die enzymatisch aufgespaltene Stärke, die sie so hoch glykämisch macht.<br><br><b>Rund 2.500 kcal am Tag</b>
+        Die Kalorien sind von etwa 2.000 auf 2.500 angehoben — nicht über größere Fleisch- oder Gemüseportionen, die den Darm belasten würden, sondern über Fett und Stärke: 15 bis 25 g weißes Mandelmus in jedes Frühstück und jeden Chia-Pudding, ein Esslöffel statt ein Teelöffel Butter in die Pürees, und 70 statt 50 g Grieß am Morgen. Das Volumen der Mahlzeiten wächst dadurch kaum.<br><br><b>Fructose durchgängig gesenkt</b>
+        Möhren kommen im Wochenplan gar nicht mehr vor. Die Moro-Suppe bleibt in der Liste, aber als gezieltes Mittel bei akutem Durchfall statt als Beilage. Zusätzlich sind die drei anderen Fructosequellen gedeckelt: Pastinake von 120 auf 80 g, Kürbis von 150 auf 100 g, und der Kokosdrink ist fast überall durch Mandeldrink ersetzt — 0,1 statt 0,5 g Fructose je 100 ml. Aufgefüllt wird jeweils mit Knollensellerie, dem fructoseärmsten Gemüse der Liste.<br><br><b>Kochbananen gestrichen</b>
+        Alle vier Bananenpositionen sind raus. Ihre Rolle als Quelle resistenter Stärke übernehmen Taro und Yamswurzel, die ohnehin schon im Plan standen — Taro jetzt dreimal, Yams zweimal pro Woche. Neu dazugekommen sind Sagoperlen und Sagomehl als rückstandsfreie Stärke sowie die abgekühlten Varianten von Yams und Taro als eigene Positionen.<br><br><b>Einkaufsliste in Gramm und Litern</b>
+        Alle Mengen sind aus dem Plan zurückgerechnet und stehen jetzt als Gewicht, Volumen oder Stückzahl da — vom Kabeljaufilet mit 380 g bis zum Mandeldrink mit 1,5 Litern. Beim Nachrechnen sind zwei Fehler aufgefallen: an zwei Vorabenden fehlte eine Stärkebeilage für den nächsten Tag, und die Kalbsleber stand in den Hinweisen, aber nicht im Plan. Beides ist korrigiert.<br><br><b>Tagebuch auf Crohn zugeschnitten</b>
+        Statt einer Vierer-Skala erfasst das Tagebuch jetzt sieben Werte: Bauchschmerzen und Krankheitsgefühl von 1 bis 10, Stuhlfrequenz, Stuhlkonsistenz nach der Bristol-Skala, Blut oder Schleim, Schlaf und Stress. Dazu dreizehn ankreuzbare Begleitsymptome, darunter auch die außerhalb des Darms wie Gelenkschmerzen und Aphthen.<br><br><b>Hinweise sind einklappbar</b>
+        Die Textblöcke unter dem Plan stecken hinter einem Schalter und sind standardmäßig zugeklappt — der Zustand bleibt gespeichert. Bei der Gelegenheit habe ich sie auch aktualisiert: zwei Absätze beschrieben noch den alten Vorkochblock mit Karottenbrühe und vorgekochtem Reis. Der Ablauf steht jetzt nur noch im Reiter „Vorkochen", damit es keine zwei Wahrheiten gibt.<br><br><b>Zubereitung in echten Arbeitsschritten</b>
+        Aus den knappen Hinweisen sind nummerierte Anleitungen geworden: Mengen, Temperaturen, Garzeiten, Reihenfolge und Pfannengröße. Statt „Fisch dämpfen" steht jetzt, dass der Topf drei Zentimeter Wasser braucht, der Kabeljau acht Minuten und dass er fertig ist, sobald er sich in Blättchen teilen lässt. Der Knopf an jeder Mahlzeit zeigt die Zahl der Schritte.<br><br><b>Stärke wird am Vorabend gekocht</b>
+        Unter jedem Tag im Plan steht jetzt, was am Abend zuvor für den nächsten Tag angesetzt wird. Der Grund: gekochte Stärke bildet erst beim Abkühlen im Kühlschrank resistente Stärke. Maniok, Taro, Yams, Polenta und Nudeln sind deshalb aus dem Wochenblock heraus und in die Vorabend-Routine gewandert — sie werden nebenher gekocht, während das Abendessen ohnehin auf dem Herd steht.<br><br><b>Vorkochen hat einen eigenen Bereich</b>
+        Der Reiter „Vorkochen" zeigt den Ablauf in zehn Schritten mit Zeitmarken, dazu getrennte Listen für Gefrierfach und Kühlschrank — und eine dritte Liste mit dem, was niemals vorgekocht wird. Im Plan trägt jede Mahlzeit, die etwas aus dem Vorrat braucht, jetzt die Markierung „Vorrat".<br><br><b>Fructose in Gramm — und Hafer ist raus</b>
+        Jedes Lebensmittel zeigt jetzt seinen Fructosegehalt in Gramm je 100 g statt nur einer Stufe, und der Plan rechnet ihn pro Mahlzeit und pro Tag zusammen. Karotten sind fast vollständig ersetzt durch Knollensellerie, Petersilienwurzel und Zucchini — alle deutlich fructoseärmer. Geblieben ist die Moro-Karottensuppe an einem Tag, weil ihre lange Kochzeit schleimhautschützende Zuckermoleküle erzeugt, die kein anderes Lebensmittel liefert. Hafer ist restlos gestrichen und durch Buchweizen-, Hirse-, Amaranth- und Quinoagrieß ersetzt.<br><br><b>Weniger Reis, mehr Nutzen je Kohlenhydrat</b>
+        Reis kam vorher in dreizehn von 35 Mahlzeiten vor, jetzt in zwei. An seiner Stelle stehen Hirse für Kieselsäure und Magnesium, Amaranth für Eisen, Quinoa für sein komplettes Aminosäureprofil, Buchweizen für Rutin, Hafer für Beta-Glucane — dazu Maniok, Taro und Yams für resistente Stärke, Kalium und Schleimstoffe. Auch die Milchalternative wechselt vom Reisdrink zu Hirse-, Mandel-, Buchweizen- und Hanfdrink.<br><br><b>Höchstens 60 Minuten Küche pro Tag</b>
+        Der Plan ist auf Tempo umgebaut: Reisflocken und Reisgrieß statt langem Reis, Glas- und Reisnudeln statt Kochen, Fleisch in Streifen statt am Stück, Fisch gedämpft statt pochiert. Alles Langsame wandert in einen Vorkochblock von 75 Minuten pro Woche — und der ist jetzt <b>rein pflanzlich</b>: nur Gemüsebrühe, Pürees, Moro-Suppe und abgekühlte Stärken. Kein Fleisch, kein Fisch, kein Ei wird vorgegart, weil genau dort Histamin entsteht. Das Eiweiß kommt jeden Tag frisch in die heiße Brühe. Damit liegt jeder Tag zwischen 47 und 53 Minuten.<br><br><b>Eier auf 30 pro Woche reduziert</b>
+        Statt 34 Eiern liegt der Plan jetzt bei 26 ganzen Eiern plus rund drei zum Binden. Vier der Eier-Zwischenmahlzeiten sind durch Klößchen aus fein gewolftem Kalb, Fischklößchen aus Kabeljau und feine Geflügelfrikadellen ersetzt — alle in Brühe gegart statt gebraten und damit genauso schonend, aber mit mehr Eiweiß je Portion.<br><br><b>300 Lebensmittel</b>
+        44 Lebensmittel sind dazugekommen, alle nach denselben Regeln geprüft. Der größte Gewinn: an Bord gefrorene Forelle und Saibling schließen die Omega-3-Lücke weiter, Kalbsbries und Kalbsfleischklößchen bringen sehr zarte Eiweißquellen, Reispapier und Glasnudeln aus Mungbohnenstärke erweitern die Beilagen, und Isländisch Moos ergänzt die Schleimtees.<br><br><b>Nährwerte, Zubereitung, Pastinaken</b>
+        Jedes Lebensmittel zeigt jetzt Eiweiß, Kohlenhydrate, Fett und Kalorien je 100 g. Im Plan gilt das pro Mahlzeit und pro Tag — und ein Tipp auf eine Mahlzeit klappt die Zubereitung auf. Pastinaken sind zurück, weil du sie gut verträgst: sie wären wegen des Fructosegehalts sonst gestrichen, stehen jetzt aber mit genau diesem Hinweis in der Liste.<br><br><b>Ohne Kartoffel — Maniok, Taro, Yams, Polenta</b>
+        Kartoffeln sind restlos raus, auch Kartoffelstärke. An ihre Stelle treten Maniok, Taro, Yams und cremig gekochte Polenta. Praktischer Nebeneffekt: Maniok und Taro liefern noch mehr resistente Stärke als Kartoffeln — der Darmaufbau leidet dadurch nicht, er wird eher besser.<br><br><b>Darmaufbau statt nur Schonung</b>
+        Flohsamenschalen sind als einziges Präparat wieder drin — sie bilden ein Gel und werden im Dickdarm zu Buttersäure vergoren, dem Hauptnährstoff der Darmzellen. Der grüne Punkt markiert jetzt alle Lebensmittel, die die Schleimhaut aktiv aufbauen statt sie nur nicht zu reizen: Quellstoffe, resistente Stärke aus abgekühltem Reis und abgekühlten Kartoffeln, Karottensuppe nach Moro, Schleimtees, kurze Fonds, taufrische Kalbsleber und an Bord gefrorener Wildlachs. Sonst weiterhin: kein Pulver, kein Isolat.
+      </div>
+      <div class="searchwrap">
+        <svg class="mag" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+        <input id="q" type="text" placeholder="z. B. Hanfsamen, Magerquark, Kurkuma …" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="chips" id="chips"></div>
+      <div id="result"></div>
+    </section>
+
+    <section class="view" id="v-db">
+      <div class="head">
+        <div class="eyebrow">Datenbank</div>
+        <h1><em id="dbtitle">300</em> Lebensmittel, alle <em>darmschonend</em></h1>
+        <p class="lede">Jede Kategorie hat ihre Signalfarbe. Jedes einzelne ist histaminarm, fructosearm, milchfrei, glutenfrei, entzündungsarm und ballaststoffarm oder löslich-schleimbildend. Die Zeile DARM sagt dir, wie es zubereitet gehört.</p>
+      </div>
+      <div class="filters" id="catf"></div>
+      <div class="filters" id="sortf" style="margin-top:8px">
+        <button class="fbtn on" data-s="nr" style="--cat:var(--blue)">Nummer</button>
+        <button class="fbtn" data-s="pro" style="--cat:var(--cyan)">Meiste Eiweiß</button>
+        <button class="fbtn" data-s="aufbau" style="--cat:var(--leaf)">Baut die Schleimhaut auf</button>
+        <button class="fbtn" data-s="darm" style="--cat:var(--good)">Sehr darmschonend</button>
+        <button class="fbtn" data-s="lowfib" style="--cat:var(--leaf)">Unter 2 g Ballaststoffe</button>
+        <button class="fbtn" data-s="lowfru" style="--cat:#F472B6">Unter 0,5 g Fructose</button>
+        <button class="fbtn" data-s="gf" style="--cat:var(--test)">Ohne Siegel glutenfrei</button>
+        <button class="fbtn" data-s="p20" style="--cat:var(--good)">Über 20 g Eiweiß</button>
+        <button class="fbtn" data-s="mine" style="--cat:var(--test)">Meine Markierungen</button>
+      </div>
+      <div class="count" id="dbcount"></div>
+      <div class="grid" id="dbgrid"></div>
+    </section>
+
+    <section class="view" id="v-plan">
+      <div class="head">
+        <div class="eyebrow">7-Tage-Plan · fünf kleine Mahlzeiten</div>
+        <h1>Was heute auf den <em>Teller</em> kommt</h1>
+        <p class="lede">Sieben Tage, fünf kleine Mahlzeiten, jeder Tag über 150 g Eiweiß. Tippe eine Mahlzeit an, dann klappt die Zubereitung auf. Unterstrichene Zutaten wie Hirsemilch oder Gemüsebrühe führen direkt zum Grundrezept. Alle Mengen roh, vor dem Garen.</p>
+      </div>
+      <div class="days" id="days"></div>
+      <div class="meals" id="meals"></div>
+      <div class="total" id="ptot"></div>
+    
+      <button class="notetoggle" id="notetoggle"><span class="nt-ic">+</span><span id="notelabel">Hintergrund und Hinweise einblenden</span></button>
+      <button class="notetoggle" id="mikrotoggle"><span class="nt-ic">+</span><span id="mikrolabel">Nährstoffe des Tages einblenden</span></button>
+      <div class="notes" id="mikrobox">
+        <h2 class="subh" style="margin-top:22px">Vitamine und Mineralstoffe an Tag <span id="mikrotag">1</span></h2>
+        <p class="subtx">Geschätzt aus den Mengen des Plans, in Prozent der Referenzzufuhr für Erwachsene nach DGE. Bei Morbus Crohn ist die Aufnahme im Darm oft eingeschränkt — was auf dem Teller liegt, kommt nicht vollständig an. Die Werte ersetzen deshalb keine Blutuntersuchung.</p>
+        <div class="mikro" id="mikro"></div>
+      </div>
+      <div class="notes" id="notes">
+        <p class="note"><b style="color:var(--chalk)">Vorkochen:</b> Der komplette Ablauf steht im eigenen Reiter „Vorkochen" — Wochenblock mit den Gemüsepürees ins Gefrierfach, Stärkebeilagen am Vorabend in den Kühlschrank. Mahlzeiten, die etwas daraus brauchen, sind oben mit „Vorrat" markiert.</p>
+        <p class="note"><b style="color:var(--chalk)">Flohsamenschalen einschleichen:</b> erste Woche ein halber Teelöffel, dann über zwei Wochen auf zwei Teelöffel steigern, immer mit mindestens 250 ml Flüssigkeit. Zu wenig Flüssigkeit macht sie stopfend statt regulierend. Bei bekannten Verengungen vorher ärztlich klären.</p>
+        <p class="note"><b style="color:var(--chalk)">Was den Darm hier aufbaut:</b> resistente Stärke aus über Nacht abgekühltem Maniok, Taro und Yams, die im Dickdarm zu Buttersäure wird und die Darmzellen füttert. Dazu täglich ein Schleimtee aus Malve, Eibisch, Käsepappel oder Isländisch Moos, kalt angesetzt. Und die Moro-Karottensuppe an einem Tag. Was hier fehlen muss, obwohl es sonst der Klassiker wäre: fermentierte Lebensmittel und Probiotika-Kulturen sind allesamt histaminreich.</p>
+        <p class="note"><b style="color:var(--chalk)">Warum der Plan schnell ist:</b> Fleisch quer zur Faser in Streifen halbiert die Garzeit, Glas- und Reisnudeln ziehen nur in heißem Wasser statt zu kochen, Hirse- und Buchweizengrieß sind in fünf Minuten fertig. Alles wird gedämpft oder in Brühe gegart, nichts scharf angebraten oder frittiert. Getränke lauwarm statt eiskalt und nicht in großen Mengen zum Essen.</p>
+        <p class="note"><b style="color:var(--chalk)">Zum Fettanteil:</b> Mit rund 2.500 kcal liegt der Fettanteil bei 105 bis 120 g am Tag. Das ist bewusst hoch, weil Fett die einzige Möglichkeit ist, bei kleinem Volumen viele Kalorien unterzubringen — und Gewichtsverlust ist bei Crohn das häufigere Problem als Übergewicht. Falls du fettigen, hellen oder besonders übelriechenden Stuhl bemerkst, ist das ein Zeichen für gestörte Fettverdauung: dann das Fett gleichmäßiger über alle fünf Mahlzeiten verteilen und einen Teil des Butters durch Butterschmalz ersetzen, dessen mittelkettige Fettsäuren ohne Gallensäuren aufgenommen werden. Und ansprechen beim nächsten Termin.</p>
+        <p class="note"><b style="color:var(--chalk)">Wo das Eiweiß herkommt:</b> drei bis vier Eier am Tag, eine Portion Fleisch oder Fisch in Brühe am Vormittag, 200 bis 250 g Geflügel oder Fleisch mittags und 240 bis 280 g Fisch abends. Fisch steht an fünf von sieben Tagen, rotes Fleisch an einem. Omega-3 kommt jetzt aus den Chiasamen im Nachmittagspudding und aus dem Fisch — pflanzliche Öle sind vollständig gestrichen, gebraten und verfeinert wird mit Butter und Ghee.</p>
+        <p class="note"><b style="color:var(--chalk)">Zwei Nährstofflücken sind über Lebensmittel geschlossen:</b> an Bord gefrorener Wildlachs zweimal pro Woche deckt EPA und DHA — Histamin bildet sich erst nach dem Fang, direkt gefrorener Fisch bleibt deshalb histaminarm. Taufrische Kalbsleber einmal pro Woche deckt Eisen, Vitamin B12, Folsäure, Zink und Vitamin A auf einen Schlag. Offen bleibt allein Vitamin D.</p>
+        <p class="note"><b style="color:var(--chalk)">Wichtig:</b> Bei Morbus Crohn hängt die richtige Ernährung stark davon ab, ob du im Schub oder in Remission bist und ob Verengungen vorliegen. Diese Fassung ist auf Schub und Stenosen ausgelegt und damit bewusst sehr eng. In stabiler Remission wäre eine dauerhaft so ballaststoffarme Kost eher ungünstig für die Darmflora. Bitte stimm das mit deiner Gastroenterologin oder einer auf CED spezialisierten Ernährungsfachkraft ab, besonders wegen Eisen, Vitamin B12, Vitamin D, Zink und Folsäure — die sind bei Crohn regelmäßig niedrig. Und weiterhin: gegarte Reste nie im Kühlschrank aufbewahren, sondern direkt nach dem Kochen portionieren und einfrieren.</p>
+      </div>
+    </section>
+
+    <section class="view" id="v-prep">
+      <div class="head">
+        <div class="eyebrow">Einmal pro Woche</div>
+        <h1>Was <em>vorgekocht</em> wird</h1>
+        <p class="lede">Rund 60 Minuten Arbeit, verteilt über gut 80 Minuten am Herd — das meiste köchelt allein. Tippe einen Schritt an, dann klappen die Einzelheiten auf. Zwei getrennte Systeme: der Wochenblock mit den Gemüsepürees ins Gefrierfach, und die Vorabend-Routine mit den Stärkebeilagen in den Kühlschrank. Der Unterschied ist nicht willkürlich — er entscheidet darüber, ob die resistente Stärke entsteht oder nicht.</p>
+      </div>
+      <div class="banner" style="border-color:rgba(255,107,129,.35); background:linear-gradient(120deg,rgba(255,107,129,.10),rgba(76,141,255,.05))">
+        <b style="color:var(--bad)">Zwei Regeln</b>
+        <b style="color:var(--chalk);display:inline;font-family:var(--body);font-size:13.5px;letter-spacing:0;text-transform:none">Erstens:</b> Vorgekocht wird ausschließlich Pflanzliches. Kein Fleisch, kein Fisch, kein Ei — auch nicht roh, auch nicht eingefroren. Histamin entsteht aus Histidin, und das steckt fast nur in eiweißreichen Lebensmitteln.<br><br>
+        <b style="color:var(--chalk);display:inline;font-family:var(--body);font-size:13.5px;letter-spacing:0;text-transform:none">Zweitens:</b> Stärke gehört nicht in den Wochenblock, sondern an den Vorabend. Maniok, Taro, Yams, Polenta, Hirsegrieß und Nudeln bilden beim Abkühlen im Kühlschrank resistente Stärke — Einfrieren bringt diesen Effekt nicht zuverlässig. Stärkefreie Gemüsepürees dagegen haben davon nichts und dürfen problemlos ins Gefrierfach.
+      </div>
+      <div class="prepflow" id="prepflow"></div>
+      <h2 class="subh">Grundrezepte</h2>
+      <p class="subtx">Die vier Zubereitungen, auf denen die ganze Woche aufbaut. Tippe ein Rezept an, dann klappen die Schritte auf.</p>
+      <div class="recipes" id="recipes"></div>
+      <h2 class="subh">Was am Ende im Vorrat liegt</h2>
+      <div class="cols" id="prepstock" style="margin-top:14px"></div>
+      <div style="margin-top:18px"><button class="mini" id="resetprep">Vorratsliste zurücksetzen</button></div>
+      <p class="note">Gemüsepürees in 200-Gramm-Portionen einfrieren, mit Inhalt und Datum beschriften und zum Erwärmen mit einem Schuss Wasser bei kleiner Hitze auftauen. Die Stärkebeilagen dagegen kommen am Vorabend gekocht in den Kühlschrank, höchstens 24 Stunden, und werden am nächsten Tag nur sanft durchgewärmt. Beides zusammen kostet dich abends vier bis fünf Minuten extra, während ohnehin der Topf auf dem Herd steht.</p>
+    </section>
+
+    <section class="view" id="v-shop">
+      <div class="head">
+        <div class="eyebrow">Einkauf</div>
+        <h1>Eine Woche, <em>zwei</em> Einkäufe</h1>
+        <p class="lede">Mengen für eine Person. Frisches zweimal wöchentlich, Vorrat einmal im Monat. Abgehakte Positionen bleiben gespeichert.</p>
+      </div>
+      <div class="cols" id="shop"></div>
+      <div style="margin-top:18px"><button class="mini" id="resetshop">Liste zurücksetzen</button></div>
+    </section>
+
+    <section class="view" id="v-sync">
+      <div class="head">
+        <div class="eyebrow">Speicher und Synchronisierung</div>
+        <h1>Damit nichts <em>verloren</em> geht</h1>
+        <p class="lede" id="speicherinfo"></p>
+      </div>
+      <h2 class="subh">Als Datei sichern</h2>
+      <p class="subtx">Unabhängig von allem anderen: alles als eine Datei herunterladen und später oder auf einem anderen Gerät wieder einlesen.</p>
+      <div class="databtns">
+        <button class="mini" id="exp">Alle Daten exportieren</button>
+        <label class="mini" for="imp" style="cursor:pointer">Sicherung einlesen</label>
+        <input type="file" id="imp" accept="application/json,.json" style="display:none">
+      </div>
+      <h2 class="subh">Mit GitHub verbinden</h2>
+      <p class="subtx">Ohne das hier bleiben deine Daten in diesem einen Browser. Mit einem Token schreibt die App sie zusätzlich in einen privaten Gist deines GitHub-Kontos — damit hast du sie auf Handy und Rechner und verlierst nichts, wenn du den Browserspeicher leerst.</p>
+      <div class="form" style="max-width:640px">
+        <div class="field"><label for="ghtok">GitHub-Token — wird nur auf diesem Gerät gespeichert</label>
+          <input id="ghtok" type="password" placeholder="ghp_… oder github_pat_…" autocomplete="off"></div>
+        <div class="field"><label for="ghgist">Gist-ID — leer lassen, dann wird beim ersten Hochladen eine angelegt</label>
+          <input id="ghgist" placeholder="wird automatisch ausgefüllt" autocomplete="off"></div>
+        <div class="databtns">
+          <button class="mini" id="ghtest">Verbindung prüfen</button>
+          <button class="mini" id="ghpush">Jetzt hochladen</button>
+          <button class="mini" id="ghpull">Vom Gist laden</button>
+          <button class="mini" id="ghauto">Automatisch hochladen: aus</button>
+          <button class="mini" id="ghclear">Zugangsdaten löschen</button>
+        </div>
+        <p class="subtx" id="ghstatus" style="margin:14px 0 0"></p>
+      </div>
+      <p class="note"><b style="color:var(--chalk)">So richtest du es ein:</b> Auf GitHub unter Settings → Developer settings → Personal access tokens → Fine-grained tokens einen neuen Token erzeugen. Unter Account permissions ausschließlich <b style="color:var(--chalk)">Gists</b> auf <b style="color:var(--chalk)">Read and write</b> setzen, sonst nichts. Token hier eintragen, Gist-Feld leer lassen, auf Verbindung prüfen und dann auf Jetzt hochladen — die Gist-ID trägt sich selbst ein. Auf dem zweiten Gerät dieselbe Adresse öffnen, Token und Gist-ID eintragen, auf Vom Gist laden.</p>
+      <p class="note"><b style="color:var(--chalk)">Zur Sicherheit:</b> Der Token wird nur in diesem Browser gespeichert und niemals in dein Repository geschrieben. Nimm einen Token, der ausschließlich Gist-Rechte hat und sonst nichts — dann kann im schlimmsten Fall auch nur auf Gists zugegriffen werden. Wenn du das Gerät weitergibst oder verlierst, widerrufe den Token auf GitHub.</p>
+    </section>
+
+    <section class="view" id="v-diary">
+      <div class="head">
+        <div class="eyebrow">Symptomtagebuch</div>
+        <h1>Muster erkennen statt <em>raten</em></h1>
+        <p class="lede">Die erfassten Werte orientieren sich an dem, was auch in der Sprechstunde zählt: Energielevel, Stuhlfrequenz, Konsistenz nach Bristol und Begleitsymptome. Ein angefangener Eintrag bleibt erhalten, auch wenn du zwischendurch woanders hinwechselst. Nimm den Verlauf zum nächsten Termin mit.</p>
+      </div>
+      <div class="stat" id="dstat"></div>
+      <div class="form">
+        <div class="field"><label for="dmeal">Was gegessen</label><input id="dmeal" placeholder="z. B. Kabeljau mit Maniokpüree und Zucchini"></div>
+        <div class="field"><label>Energielevel — 1 völlig erschöpft bis 10 voller Energie</label><div class="scale10" id="sc-energie"></div></div>
+        <div class="field"><label>Stuhlgänge heute</label><div class="scale10" id="sc-stool"></div></div>
+        <div class="field"><label>Stuhlkonsistenz nach Bristol — 1 hart bis 7 flüssig</label><div class="scale10 seven" id="sc-bristol"></div>
+          <div class="legend">1–2 hart und knollig · 3–4 geformt und normal · 5 weiche Klümpchen · 6 breiig · 7 flüssig</div></div>
+        <div class="field"><label>Blut oder Schleim im Stuhl</label><div class="scale10 two" id="sc-blood"></div></div>
+        <div class="field"><label>Weitere Beschwerden — mehrere möglich</label><div class="symchips" id="symchips"></div></div>
+        <div class="field"><label>Schlafqualität — 1 sehr gut bis 10 sehr schlecht</label><div class="scale10" id="sc-sleep"></div></div>
+        <div class="field"><label>Stress — 1 gar nicht bis 10 extrem</label><div class="scale10" id="sc-stress"></div></div>
+        <div class="field"><label for="dnote">Notiz</label><textarea id="dnote" placeholder="Beschwerden ab dem Abend, Medikamente, Besonderheiten …"></textarea></div>
+        <button class="save" id="dsave">Eintrag speichern</button>
+      </div>
+      <div class="log" id="dlog"></div>
+      <p class="note">Der Export ist eine zusätzliche Sicherung, keine Voraussetzung — gespeichert wird ohnehin automatisch. Die Datei enthält Tagebuch, abgehakte Einkaufs- und Vorratspositionen sowie deine eigenen Verträglichkeitsmarkierungen und lässt sich jederzeit wieder einlesen.</p>
+    </section>
+  </main>
+</div>
+
+<script>
+/* Zeile: Name | Eiweiß g/100g | Histamin 0=unbedenklich 1=testen | Fructose 0=sehr niedrig 1=niedrig 2=mittel | Hinweis */
+const CATS = [
+ ['fleisch','Fleisch & Geflügel','#FF6B81',`Hähnchenbrustfilet|23|0|1.5|0|0|0|0|3|Sanft gegart oder pochiert, nicht scharf angebraten
+Hähnchen-Innenfilet|23|0|1.2|0|0|0|0|3|Gart in vier Minuten
+Hähnchen-Suprême|22|0|4|0|0|0|0|3|Haut vor dem Essen entfernen
+Hähnchenoberkeule ohne Haut|20|0|5|0|0|0|0|3|
+Hähnchen-Schenkelfilet|19|0|6|0|0|0|0|3|Weich geschmort besonders bekömmlich
+Hähnchenhackfleisch|20|0|6|0|0|0|0|3|Fein gewolft, nur taggleich verarbeiten
+Poularde, ganz|21|0|6|0|0|0|0|3|Ohne Haut essen
+Stubenküken|21|0|6|0|0|0|0|3|
+Maispoularden-Brust|23|0|3|0.1|0|0|0|3|
+Putenbrustfilet|24|0|1|0|0|0|0|3|Höchster Eiweißanteil der Liste
+Putenmedaillons|24|0|1|0|0|0|0|3|
+Putenoberkeule|20|0|4|0|0|0|0|3|Weich geschmort
+Putenhackfleisch|21|0|4|0|0|0|0|3|Fein gewolft
+Putenschnitzel|24|0|1|0|0|0|0|3|Dünn geklopft in wenigen Minuten gar
+Wachtelbrust|22|0|4|0|0|0|0|3|
+Perlhuhnkeule|20|0|5|0|0|0|0|3|Weich geschmort besonders zart
+Geflügelfrikadellen, fein|19|3|5|0|0|0|0|3|Ohne Semmelbrösel — mit gequollenen Reisflocken binden und in Brühe garen
+Perlhuhnbrust|23|0|3|0|0|0|0|3|
+Wachtel, ganz|22|0|7|0|0|0|0|3|
+Fasanenbrust|24|0|3|0|0|0|0|3|Sehr mager, nicht übergaren
+Rebhuhnbrust|23|0|3|0|0|0|0|3|
+Taubenbrust|22|0|4|0|0|0|0|3|
+Kaninchenrücken|21|0|4|0|0|0|0|3|Besonders histaminarm und sehr zart
+Kaninchenkeule|20|0|4|0|0|0|0|3|Weich geschmort
+Hirschrücken|22|0|2|0|0|0|0|2|Rotes Fleisch höchstens ein- bis zweimal pro Woche
+Hirschkeule|22|0|2|0|0|0|0|2|
+Rehrücken|22|0|2|0|0|0|0|2|
+Rehkeule|22|0|2|0|0|0|0|2|
+Damhirschrücken|22|0|2|0|0|0|0|2|
+Straußensteak|22|0|2|0|0|0|0|2|Mager, aber rotes Fleisch
+Rinderfilet|21|0|4|0|0|0|0|2|Zartester Rindzuschnitt, dünn schneiden
+Rinderhüftsteak|21|0|4|0|0|0|0|2|
+Rinderlende|21|0|5|0|0|0|0|2|
+Rinderoberschale|22|0|3|0|0|0|0|2|Hauchdünn schneiden und nur kurz braten
+Rinderhackfleisch|20|0|10|0|0|0|0|2|Fein gewolft
+Kalbsleber, taufrisch|20|3|4|0|0|0|0|2|Die dichteste natürliche Quelle für Eisen, Vitamin B12, Folsäure, Zink und Vitamin A — genau die Nährstoffe, die bei Crohn regelmäßig fehlen. Einmal pro Woche, ausschließlich taufrisch gekauft und am selben Tag gegart
+Hähnchenleber, taufrisch|20|1|5|0|0|0|0|2|Milder als Kalbsleber, gleiche Nährstoffdichte. Nur taufrisch verwenden
+Kalbsbries, taufrisch|17|0|3|0|0|0|0|3|Der Klassiker der Genesungsküche: extrem zart und leicht verdaulich. Nur taufrisch kaufen, zwei Stunden wässern und am selben Tag garen
+Kalbsnuss|21|0|2|0|0|0|0|3|Feinfaserigster Zuschnitt vom Kalb
+Kalbsfleischklößchen in Brühe|18|3|4|0|0|0|0|3|Fein gewolftes Kalb mit Ei und etwas Reismehl binden und in Brühe gar ziehen lassen, nicht braten
+Kalbsfilet|21|0|2|0|0|0|0|3|Zarter und bekömmlicher als Rind
+Kalbsschnitzel|21|0|2|0|0|0|0|3|
+Schweinefilet|22|0|2|0|0|0|0|3|Magerster Zuschnitt vom Schwein`],
+ ['fisch','Fisch','#2DD4BF',`Kabeljaufilet|18|0|1.5|0|0|0|0|3|Pochiert oder gedämpft — der bekömmlichste Fisch überhaupt
+Skrei|18|0|1.5|0|0|0|0|3|Winterkabeljau, Januar bis April
+Seelachs, Köhler|18|0|1.5|0|0|0|0|3|
+Pollack|18|0|1.5|0|0|0|0|3|
+Schellfisch|18|0|1.5|0|0|0|0|3|
+Leng|18|0|1.5|0|0|0|0|3|
+Wittling|17|0|1.5|0|0|0|0|3|
+Seehecht|17|0|1.5|0|0|0|0|3|
+Kliesche|16|0|1.5|0|0|0|0|3|
+Scholle|17|0|1.5|0|0|0|0|3|
+Seezunge|18|0|1.5|0|0|0|0|3|
+Steinbutt|16|0|1.5|0|0|0|0|3|
+Glattbutt|17|0|1.5|0|0|0|0|3|
+Rotbarschfilet|18|0|1.5|0|0|0|0|3|
+Seewolf, Steinbeißer|17|0|1.5|0|0|0|0|3|
+Heilbutt|20|0|2|0|0|0|0|3|
+Petersfisch|18|0|1.5|0|0|0|0|3|
+Seeteufel|16|0|1.5|0|0|0|0|3|Fest, gut für Spieße
+Wolfsbarsch|19|0|1.5|0|0|0|0|3|
+Dorade|19|0|1.5|0|0|0|0|3|
+Zackenbarsch|20|0|1.5|0|0|0|0|3|
+Tilapia|20|0|2|0|0|0|0|3|
+Viktoriabarsch|19|0|1.5|0|0|0|0|3|
+Pangasius|15|0|3|0|0|0|0|3|
+Zanderfilet|19|0|1.5|0|0|0|0|3|Sehr gut verträglich
+Flussbarschfilet|18|0|1.5|0|0|0|0|3|
+Hecht|18|0|1.5|0|0|0|0|3|
+Renke, Felchen|18|0|1.5|0|0|0|0|3|
+Kleine Maräne|18|0|1.5|0|0|0|0|3|
+Wels|17|0|3|0|0|0|0|3|
+Rotzunge|17|0|1.5|0|0|0|0|3|
+Limande|16|0|1.5|0|0|0|0|3|
+Barramundi|19|0|1.5|0|0|0|0|3|
+Kabeljauwangen|18|0|1.5|0|0|0|0|3|Besonders zart, garen in Minuten
+Fischklößchen aus Kabeljau|16|3|2|0|0|0|0|3|Fisch fein pürieren, mit Ei binden, in Fond ziehen lassen statt zu braten
+Forellenfilet, sofort gefroren|20|0|7|0|0|0|0|3|Wie beim Wildlachs entscheidet der Zeitpunkt des Einfrierens: direkt nach dem Fang gefroren bleibt sie histaminarm und liefert Omega-3
+Saibling, sofort gefroren|19|0|6|0|0|0|0|3|Gleiche Regel wie bei der Forelle — nur Tiefkühlware, nie von der Theke
+Wildlachs, an Bord gefroren|20|0|13|0|0|0|0|3|Die einzige gute EPA- und DHA-Quelle, die hier funktioniert: Histamin bildet sich erst nach dem Fang, direkt an Bord gefrorener Fisch bleibt deshalb histaminarm. Zweimal pro Woche, immer aus dem Tiefkühler`],
+ ['eier','Eier','#FBBF24',`Hühnerei, weich gekocht|13|0.6|11|0|0|0|0|3|Weich gekocht ist bekömmlicher als hart
+Rührei, cremig|13|0.8|13|0|0|0|0|3|Bei niedriger Hitze, nicht stocken lassen
+Eigelb|16|0.3|31|0|0|0|0|3|Unkritisch
+Eiklar, gegart|11|0.7|0.2|0|0|0|0|3|Ausschließlich durchgegart
+Wachtelei|13|0.4|11|0|0|0|0|3|
+Eierstich|13|1|9|0|0|0|0|3|Eier mit Brühe verquirlen, im Wasserbad stocken lassen, in Würfeln in klarer Brühe servieren
+Pochiertes Ei|13|0.6|11|0|0|0|0|3|Ohne Essig im Wasser — stattdessen eine Prise Salz
+Eierflocken in Brühe|11|1|9|0|0|0|0|3|Verquirltes Ei in heiße Brühe einlaufen lassen — die schnellste warme Eiweißmahlzeit überhaupt
+Eiercreme auf Hirsemilch|7|14|8|0.2|0|0|0|3|Ei mit selbst gekochter Hirsemilch und Vanille verrühren und im Wasserbad stocken lassen, ersetzt Pudding
+Omelett, fein|13|0.8|13|0|0|0|0|3|Dünn und bei niedriger Hitze, nicht bräunen`],
+ ['eiweiss','Milchersatz, selbst gemacht','#A78BFA',`Mandelmilch aus weißem Mandelmus|1.7|0.5|4.4|0.02|0|0|0.1|3|20 g weißes Mandelmus mit dem Schneebesen in 250 ml warmes Wasser rühren, fertig. Kein Emulgator, kein Calciumcarbonat, kein Aroma — und cremiger als jeder gekaufte Drink
+Mandelsahne aus Mandelmus|3.4|1|8.8|0.04|0|0|0.2|3|Dieselbe Zubereitung mit 40 g Mandelmus auf 250 ml, ersetzt Sahne in Suppen und Pürees
+Hirsemilch, selbst gekocht|1.2|8.3|0.5|0.1|0|0|0.2|3|100 g Hirse in 1,5 l Wasser 25 Minuten weich kochen, pürieren und durch ein feines Sieb streichen. Ergibt rund 1,3 Liter
+Reismilch, selbst gekocht|0.4|4.7|0.1|0.04|0|0|0.1|3|Wie Hirsemilch, aber neutraler im Geschmack
+Buchweizenmilch, selbst gekocht|1.2|8.4|0.4|0.1|0|0|0.2|3|Aus feinem Buchweizengrieß, bringt Rutin und Magnesium mit
+Amaranthmilch, selbst gekocht|1.8|7.6|1|0.1|0|0|0.3|3|Die eiweißreichste der selbst gekochten Getreidemilchen
+Sagomilch, selbst gekocht|0.1|5|0.1|0|0|0|0.1|3|Reine Stärke, dadurch die rückstandsärmste Milchalternative überhaupt
+Kokosmilch aus Kokosmus|0.6|0.7|6.5|0.4|0|0|0.4|3|25 g Kokosmus in 250 ml heißes Wasser rühren — ohne die Stabilisatoren der Dosenware
+Kokossahne aus Kokosmus|1.2|1.4|13|0.75|0|0|0.8|3|50 g Kokosmus auf 250 ml, zum Verfeinern von Saucen`],
+ ['staerke','Sanfte Stärken','#E9A23B',`Rundkornreis, weiß|7|78|0.6|0.2|0|0|0.5|3|Weich gekocht der klassische Schonkost-Anker
+Reis, gekocht und abgekühlt|7|28|0.3|0.1|0|0|1|3|Beim Abkühlen entsteht resistente Stärke — sie wird nicht verdaut, sondern im Dickdarm zu Buttersäure vergoren, ohne mechanisch zu reizen
+Sagoperlen|0.2|85|0.2|0|0|0|0.5|3|Reine Stärke aus dem Mark der Sagopalme — traditionelle Genesungskost, praktisch rückstandsfrei
+Basmatireis, weiß|7|78|0.9|0.2|0|0|0.8|3|
+Langkornreis, weiß|7|78|0.7|0.2|0|0|0.8|3|
+Buchweizengrieß, fein|10|71|3|0.3|0|0|4|2|Enthält Rutin, das die Gefäßwände stärkt, dazu viel Magnesium — kocht zu einem feinen Brei wie Grieß
+Reispapier|5|82|0.3|0.1|0|0|1|3|Kurz einweichen und ungebraten füllen — Wrap-Ersatz ohne Getreide
+Hirsegrieß|10|69|4|0.2|0|0|3|2|Feiner als Flocken und dadurch bekömmlicher, bei gleicher Mineralstoffdichte
+Sagomehl|0.3|84|0.2|0|0|0|0.6|3|Zum Binden von Suppen und Pürees, geschmacksneutral
+Yamsmehl|3|80|0.4|0.3|0|0|2|3|
+Glasnudeln aus Mungbohnenstärke|0.2|86|0.1|0|0|0|0.5|3|Reine Stärke, praktisch rückstandsfrei
+Reisflocken|7|78|1|0.1|0|0|1|3|Kochen in drei Minuten zu feinem Brei
+Reisgrieß|7|78|1|0.1|0|0|0.9|3|
+Reismehl|6|79|1|0.1|0|0|1|3|Zum Panieren und Binden
+Reisnudeln|6|80|0.5|0.1|0|0|1|3|Weich kochen, nicht bissfest
+Maisgrieß, fein, Polenta|8|73|1.5|0.1|0|0|1.5|3|Nur die feine Vermahlung, kein grober Grieß
+Maismehl|7|73|2|0.1|0|0|2|3|
+Maisstärke|0|86|0.1|0.1|0|0|0.1|3|
+Tapiokastärke|0|87|0.1|0|0|0|0.2|3|
+Tapiokaperlen|0|85|0.1|0|0|0|0.3|3|
+Maniokmehl, Cassava|1.4|83|0.5|0.2|0|0|1.5|3|
+Maniok, geschält und weich gekocht|1.4|27|0.2|0.2|0|0|1.8|2|Der beste Kartoffelersatz und abgekühlt eine starke Quelle resistenter Stärke. Immer schälen und den harten Kern entfernen
+Maniokpüree|1.4|25|2|0.2|0|0|1.8|3|Mit Reisdrink und Butter cremig stampfen — schmeckt wie Kartoffelpüree
+Maniok, gekocht und abgekühlt|1.4|26|0.2|0.2|0|0|2.2|3|Bildet beim Abkühlen resistente Stärke, genau wie Reis
+Yamswurzel, gekocht und abgekühlt|1.5|23|0.2|0.3|0|0|2.6|3|Über Nacht kalt gestellt bildet sie resistente Stärke, dazu sehr kaliumreich
+Taro, gekocht und abgekühlt|1.5|25|0.2|0.3|0|0|2.7|3|Bildet beim Abkühlen resistente Stärke und bringt zusätzlich Schleimstoffe mit
+Yamswurzel, geschält und gekocht|1.5|24|0.2|0.3|0|0|2.4|2|Sehr kaliumreich und damit hilfreich bei Elektrolytverlust durch Durchfall
+Taropüree|1.5|26|1.5|0.3|0|0|2.5|3|Von Natur aus sämig, braucht kein Bindemittel
+Yamspüree|1.5|24|1.5|0.3|0|0|2.4|3|Mild und kaliumreich
+Taro, geschält und weich gekocht|1.5|26|0.2|0.3|0|0|2.5|2|Die schleimige Konsistenz legt sich schützend auf die Schleimhaut, dazu sehr kaliumreich
+Polenta, cremig gekocht|8|73|1.5|0.1|0|0|1.5|3|Mit viel Flüssigkeit lange rühren, dann ersetzt sie jedes Püree
+Hirseflocken, fein|10|69|4|0.2|0|0|3.8|2|Kieselsäure für Haut, Haare und Bindegewebe, dazu deutlich mehr Magnesium und Eisen als Reis
+Amaranth, fein gekocht|15|57|7|0.3|0|0|7|2|Höchster Eisen- und Magnesiumgehalt aller Pseudogetreide, dazu viel Lysin — bei Crohn ist Eisenmangel die Regel
+Quinoaflocken|14|58|6|0.3|0|0|7|2|Komplettes Aminosäureprofil — liefert echtes Eiweiß statt reiner Stärke. Gut ausspülen, weich kochen
+Amaranthgrieß|15|57|7|0.3|0|0|6|2|Feiner vermahlen als das ganze Korn, kocht in fünf Minuten zu sämigem Brei
+Quinoagrieß|14|58|6|0.3|0|0|6|2|Wie Quinoaflocken, aber noch feiner und dadurch bekömmlicher
+Buchweizenmehl, fein gesiebt|10|71|3|0.3|0|0|4|2|Für dünne Pfannkuchen`],
+ ['gemuese','Gemüse, gegart','#4ADE80',`Zucchini, geschält und entkernt|1.6|2|0.3|1.0|0|0|0.7|3|Schale und Kerne sind der ballaststoffreiche Teil
+Zucchini, gelb, geschält|1.6|2|0.3|1.0|0|0|0.7|3|
+Zucchiniblüten|1.5|2|0.2|0.5|0|0|0.9|3|Kurz in Butter schwenken
+Patisson, geschält|1.2|3|0.2|0.9|0|1|0.9|3|
+Spaghettikürbis|0.6|4|0.3|1.0|0|1|1.5|2|
+Hokkaido ohne Schale, weich gekocht|1.1|5|0.5|1.3|0|1|2|2|Bei Crohn die Schale immer entfernen
+Salatgurke, geschält und entkernt|0.6|2|0.2|0.9|0|0|0.5|3|
+Snackgurke, geschält|0.6|2|0.2|0.9|0|0|0.5|3|
+Selleriecremesuppe, passiert|1.6|2|2|0.3|0|0|4.2|3|Mit 0,3 g Fructose je 100 g die unauffälligste Suppe der Liste
+Sellerie-Petersilienwurzel-Püree|2.2|6|1.5|0.3|0|0|4.2|1|Zwei fructosearme Wurzeln kombiniert, würziger als Sellerie allein
+Karottensuppe nach Moro|0.8|4|1|0.6|0|1|2.5|3|Nicht mehr Teil des Wochenplans, sondern gezieltes Mittel bei akutem Durchfall: die 90 Minuten Kochzeit erzeugen Zuckermoleküle, die Bakterien am Andocken an die Darmwand hindern. Eine Portion bringt rund 1,5 g Fructose mit — als einziges karottenhaltiges Lebensmittel bewusst nur für den Ausnahmefall
+Mairübchen, weich gekocht|1.1|4|0.2|1.3|0|1|2|2|
+Knollenziest, gekocht|2|5|0.2|0.8|0|1|2.5|2|
+Kohlrabipüree|1.9|4|1.5|0.9|0|0|3.6|1|Nur püriert und in kleiner Portion
+Spargelcremesuppe, passiert|2|3|2|0.9|0|0|1.5|3|
+Zucchini-Fenchel-Püree|2|3|1.5|0.9|0|1|1.9|3|Fructoseärmer als jede Karottenkombination
+Salatgurke, geschält und gedünstet|0.6|2|0.3|0.9|0|0|0.5|3|Gedünstet deutlich bekömmlicher als roh
+Mangoldblätter, passiert|2.1|1|1.5|0.4|0|0|1.6|2|Nur die Blätter, Stiele wegschneiden
+Knollenselleriepüree|1.6|2|1.5|0.3|0|0|4.2|1|Nur 0,3 g Fructose je 100 g — der fructoseärmste Püree-Grundstoff überhaupt
+Pastinake, weich gekocht|1.3|12|0.4|2.4|0|1|4.2|2|Achtung: mit rund 2,4 g Fructose je 100 g das fructosereichste Lebensmittel dieser Liste — doppelt so viel wie Karotte. Steht nur drin, weil du sie ausdrücklich gut verträgst. Portion auf 120 g begrenzen
+Pastinakenpüree|1.3|12|1.5|2.4|0|1|4.2|3|Steht an Tag 2, 4 und 6 im Plan, in Portionen von 60 g mit 1,4 g Fructose. Immer zusammen mit Knollensellerie-, Fenchel- oder Petersilienwurzelpüree servieren — die liegen bei 0,3 bis 0,9 g und füllen die Portion auf, ohne Fructose nachzulegen
+Petersilienwurzelpüree|2.9|10|1.5|0.3|0|0|4.2|1|Ebenfalls sehr fructosearm, würziger als Sellerie
+Petersilienwurzel, gekocht und passiert|2.9|10|0.6|0.3|0|1|4.2|1|Nur püriert
+Knollensellerie, gekocht und passiert|1.6|2|0.3|0.3|0|1|4.2|1|Nur püriert
+Fenchelknolle, weich gedünstet|2.4|3|0.3|0.9|0|1|3.1|2|Anethol wirkt krampflösend
+Fenchelpüree|2.4|3|1.5|0.9|0|1|3.1|2|
+Fenchelgrün, fein gehackt|2|3|0.3|0.5|0|0|2|2|
+Kohlrabi, weich gekocht|1.9|4|0.1|0.9|0|0|3.6|1|Nur in kleiner Menge und stets gegart
+Spargel, weiß, geschält|1.9|2|0.2|1.0|0|0|1.5|2|Gründlich schälen, holzige Enden weg
+Spargelspitzen, grün|2.2|2|0.2|1.0|0|0|1.7|2|Nur die zarten Spitzen
+Grüne Bohnen, jung, sehr weich gekocht|2.4|5|0.2|1.2|0|0|3|1|Nur junge, dünne Bohnen
+Wachsbohnen, jung|2.4|5|0.2|1.2|0|0|3|1|
+Okra, gedünstet|1.9|3|0.2|0.7|0|1|3.2|2|Schleimstoffe legen sich schützend auf die Schleimhaut
+Mangold, nur Blatt, weich gedünstet|2.1|1|0.3|0.4|0|0|1.6|2|Stiele wegschneiden, die sind faserig
+Pak Choi, nur Blatt|1.5|1|0.2|0.3|0|0|1|2|Nur das Blatt, nicht den Strunk
+Chinakohl, nur Blatt|1.2|1|0.2|0.6|0|0|1.2|2|
+Kopfsalatherzen, gedünstet|1.2|1|0.2|0.4|0|0|1.1|2|Gedünstet statt roh
+Chicorée, gedünstet|1.3|2|0.2|0.5|0|0|1.3|2|Bitterstoffe helfen der Gallenfunktion
+Endivienherzen, gedünstet|1.8|2|0.2|0.4|0|0|1.6|2|
+Radicchio, gedünstet|1.2|2|0.2|0.4|0|0|1.5|2|
+Tomatenfreie Gemüsebrühe|0.5|0.5|0.1|0.2|0|0|0.2|3|Aus Sellerie, Fenchel, Petersilienwurzel und Kräutern statt Karotte — abgeseiht bleibt ohnehin kaum Fructose zurück
+Zucchinipüree|1.6|2|1.5|1.0|0|0|0.7|3|
+Hokkaido-Püree|1.1|5|1.5|1.3|0|1|2|3|Ohne Schale, weich gekocht und passiert
+Zucchinicremesuppe, passiert|1.6|3|2|1.0|0|0|0.7|3|Mit Maniok gebunden statt mit Sahne
+Fenchelcremesuppe, passiert|2.4|4|2|0.8|0|1|3.1|3|
+Kürbiscremesuppe, passiert|1.1|5|2|0.9|0|1|2|3|
+Maniok-Sellerie-Suppe, passiert|1.5|8|1.5|0.3|0|0|1.8|3|Sämig und sehr fructosearm`],
+ ['quell','Quellstoffe & Muse','#D6A47C',`Chiasamen, eingeweicht|17|4|31|0|0|0|34|3|In Flüssigkeit gequollen bilden sie ein Gel, das die Schleimhaut schützt statt sie zu reizen — mindestens 30 Minuten quellen lassen
+Chiamehl|22|5|12|0|0|0|30|3|Noch feiner als ganze Samen
+Leinsamenschleim|3|1|1|0|0|0|2|3|Gemahlene Leinsamen kochen, abseihen, nur den Schleim verwenden
+Flohsamenschalen, fein gemahlen|0|1.5|0.6|0|0|0|84|3|Das einzige Präparat in dieser Liste: bindet Wasser zu einem Gel, normalisiert sowohl Durchfall als auch Verstopfung und wird im Dickdarm zu Buttersäure vergoren, dem Hauptnährstoff der Darmzellen. Mit 1/2 TL beginnen, über zwei Wochen auf 2 TL steigern, immer mit mindestens 250 ml Flüssigkeit. Bei bekannten Verengungen vorher ärztlich klären
+Hirseschleim|2|8|1|0.2|0|0|1|3|Hirsegrieß lange kochen und durch ein feines Sieb streichen
+Leinsamen, fein gemahlen|18|1|31|0|0|0|27|2|Nur frisch gemahlen und immer mit viel Flüssigkeit — ganze Samen niemals
+Buchweizenschleim|2|8|1|0.3|0|0|1|3|Feinen Buchweizengrieß lange kochen und durch ein Sieb streichen — der Haferschleim-Ersatz, dazu rutinhaltig
+Reisschleim|1|8|0.2|0.1|0|0|0.3|3|Reis in viel Wasser weich kochen und passieren
+Mandelmus, weiß, fein|21|6|55|0.1|0|1|7|2|Nur das feine weiße Mus ohne Stücke
+Kokosmus|6|7|65|1.5|0|1|10|2|Sparsam einsetzen
+Rhabarbermark, passiert|0.6|2|0.2|0.4|0|0|1|2|Durch ein Sieb streichen, dann sind die Fasern draußen`],
+ ['fette','Fette, tierisch','#FDE047',`Butter, ungesalzen|0.7|0.6|83|0|0|0|0|3|Ersetzt das Olivenöl in Pürees und beim sanften Braten. Milchfett enthält nur Spuren von Eiweiß und Lactose und wird auch bei Milchverzicht meist gut vertragen
+Süßrahmbutter|0.7|0.6|83|0|0|0|0|3|Aus ungesäuertem Rahm — die histaminärmste Butter, weil nichts fermentiert wurde
+Butterschmalz, Ghee|0.2|0|99|0|0|0|0|3|Milcheiweiß und Lactose sind herausgekocht. Wenn Butter Beschwerden macht, ist Ghee die sichere Alternative — und es hält hohe Temperaturen aus
+Ghee mit Kurkuma|0.2|0|99|0|0|0|0|3|Kurkuma beim Auslassen mitziehen lassen: Curcumin ist fettlöslich und wird so überhaupt erst aufgenommen
+Braune Butter|0.5|0.5|85|0|0|0|0|3|Butter bei mittlerer Hitze bräunen, bis sie nussig riecht, dann sofort abgießen. Gibt Pürees Tiefe ohne Zusatzstoffe
+Kräuterbutter, selbst gerührt|0.8|0.6|80|0|0|0|0.2|3|Weiche Butter mit Petersilie, Schnittlauch und Salz verrühren — ohne Knoblauch und ohne fertige Würzmischung
+Rindertalg, ausgelassen|0|0|100|0|0|0|0|3|Sehr hoch erhitzbar und geschmacksneutral
+Kalbsfett, ausgelassen|0|0|100|0|0|0|0|3|Milder als Rindertalg
+Schweineschmalz, ausgelassen|0|0|99|0|0|0|0|3|Nur pur ausgelassen, ohne Grieben und ohne Zwiebel
+Entenschmalz|0|0|99|0|0|0|0|3|Fein im Geschmack, gut zu Geflügel
+Gänseschmalz|0|0|99|0|0|0|0|3|Ausgelassenes Fett ist praktisch eiweißfrei und damit histaminunbedenklich`],
+ ['kraeuter','Kräuter, mild','#22C55E',`Petersilie, fein gehackt|0|4|0.6|0.2|0|0|3|2|Nur fein gehackt, nicht als Strauß
+Basilikum|0|4|0.6|0.2|0|0|2|2|
+Zitronenbasilikum|0|4|0.6|0.2|0|0|2|2|
+Dill|0|4|0.6|0.2|0|0|2|2|Klassiker zu Fisch
+Kerbel|0|4|0.6|0.2|0|0|2|2|
+Estragon|0|4|0.6|0.2|0|0|2|2|
+Schnittlauch, fein geschnitten|0|4|0.6|0.2|0|0|2|2|
+Schnittsellerie|0|4|0.6|0.2|0|0|2|2|
+Liebstöckel|0|4|0.6|0.2|0|0|2|2|Ersetzt Brühwürfel
+Majoran|0|4|0.6|0.2|0|0|2|2|
+Bohnenkraut|0|4|0.6|0.2|0|0|2|2|
+Zitronenmelisse|0|4|0.6|0.2|0|0|1|3|Auch als Aufguss beruhigend
+Zitronenverbene|0|4|0.6|0.2|0|0|1|3|
+Minze|0|4|0.6|0.2|0|0|1|3|
+Nanaminze|0|4|0.6|0.2|0|0|1|3|
+Kamillenblüten|0|4|0.6|0.2|0|0|1|3|Als Aufguss krampflösend
+Fenchelgrün, mild|0|3|0.3|0.5|0|0|1|3|
+Koriandergrün|0|4|0.5|0.2|0|0|2|2|Fein gehackt, bindet nebenbei Schwermetalle
+Oregano, mitgekocht|0|4|0.6|0.2|0|0|3|2|
+Ysop|0|4|0.6|0.2|0|0|3|2|
+Rosmarin, nur mitgekocht|0|4|0.6|0.2|0|0|3|2|Zweig mitkochen und vor dem Servieren entfernen
+Thymian, nur mitgekocht|0|4|0.6|0.2|0|0|3|2|Nadeln sind faserig — nur zum Aromatisieren
+Salbei, nur mitgekocht|0|4|0.6|0.2|0|0|3|2|`],
+ ['gewuerze','Gewürze, mild','#FB923C',`Kurkuma|0|44|10|0.5|0|0|1|3|Curcumin wird bei chronisch entzündlichen Darmerkrankungen aktiv beforscht
+Ingwer, frisch, gerieben|0|16|0.8|0.5|0|0|1|2|In kleiner Menge, sonst wird es scharf
+Ingwerpulver|0|58|4|0.5|0|0|1|3|
+Fenchelsamen, gemahlen|0|12|15|0.5|0|0|2|2|
+Anis, gemahlen|0|35|16|0.5|0|0|2|2|
+Kümmel, gemahlen|0|12|15|0.5|0|0|2|2|Gemahlen statt ganz, sonst bleiben die Körner unverdaut
+Sternanis, mitgekocht|0|50|16|0.5|0|0|1|3|Vor dem Servieren entfernen
+Kardamom, gemahlen|0|40|7|0.5|0|0|1|3|
+Zimt, Ceylon|0|28|1.2|0.5|0|0|1|3|Nicht Cassia-Zimt
+Vanilleschote, echt|0|13|0.1|0.5|0|0|1|3|Mark auskratzen, Schote entfernen
+Muskatnuss|0|49|36|0.5|0|0|1|3|
+Muskatblüte, Macis|0|47|32|0.5|0|0|1|3|
+Safran|0|61|6|0.5|0|0|1|3|Färbt und würzt ganz ohne Schärfe
+Lorbeerblatt, mitgekocht|0|48|8|0.5|0|0|1|3|Vor dem Servieren entfernen
+Zitronengras, mitgekocht|0|25|0.5|0.5|0|0|1|3|
+Galgant, mitgekocht|0|15|0.8|0.5|0|0|1|3|
+Selleriesamen, gemahlen|0|30|5|0.5|0|0|12|2|Ersetzt Selleriesalz ganz ohne Zusätze
+Dillsamen, gemahlen|0|30|15|0.5|0|0|12|2|
+Koriandersamen, gemahlen|0|30|17|0.5|0|0|12|2|
+Kreuzkümmel, gemahlen|0|30|22|0.5|0|0|10|2|
+Bockshornkleesamen, gemahlen|0|58|6|0.5|0|0|25|2|Sparsam dosieren, sehr aromatisch
+Wacholderbeeren, mitgekocht|0|30|5|0.5|0|0|10|3|Vor dem Servieren entfernen
+Vanillepulver, gemahlene Schote|0|13|0.1|0.5|0|0|1|3|Nur reine Schote, kein Vanillinzucker
+Meersalz|0|0|0|0.5|0|0|0|3|Bei Durchfall darf es etwas mehr sein
+Steinsalz|0|0|0|0.5|0|0|0|3|`],
+ ['getraenke','Getränke & Aufgüsse','#60A5FA',`Stilles Wasser|0|0|0|0|0|0|0|3|Über den Tag verteilt, nicht in großen Mengen zum Essen
+Kamillentee|0|0|0|0|0|0|0|3|Der wichtigste Tee bei entzündeter Schleimhaut
+Fencheltee|0|0|0|0|0|0|0|3|
+Anistee|0|35|16|0|0|0|0|3|
+Kümmeltee|0|12|15|0|0|0|0|3|
+Kümmel-Fenchel-Anis-Tee|0|12|15|0|0|0|0|3|Der Klassiker bei Krämpfen und Blähungen
+Melissentee|0|0|0|0|0|0|0|3|
+Zitronenverbenentee|0|0|0|0|0|0|0|3|
+Pfefferminztee|0|0|0|0|0|0|0|3|Entspannt die glatte Muskulatur
+Ingwertee, mild aufgegossen|0|0|0|0|0|0|0|3|Kurz ziehen lassen, sonst zu scharf
+Kurkuma-Ingwer-Sud|0|44|10|0|0|0|0|3|Zehn Minuten köcheln, dann abseihen
+Rooibostee|0|0|0|0|0|0|0|3|Gerbstoffarm und koffeinfrei
+Honeybush-Tee|0|0|0|0|0|0|0|3|
+Lindenblütentee|0|0|0|0|0|0|0|3|
+Malvenblütentee|0|0|0|0|0|0|0|3|Schleimstoffe legen sich auf die Schleimhaut
+Eibischwurzeltee, kalt angesetzt|0|0|0|0|0|0|0|3|Stark schleimbildend, kalt ansetzen
+Isländisch-Moos-Tee|0|0|0|0|0|0|0|3|Sehr stark schleimbildend, kalt ansetzen und nur handwarm erwärmen
+Ingwer-Fenchel-Sud|0|0|0|0|0|0|0|3|Beides zehn Minuten köcheln und abseihen — wärmt und entkrampft
+Preiselbeersaft, ungesüßt und verdünnt|0.1|3|0|1.5|0|1|0|3|Ohne Fruchtfleisch, eins zu drei mit Wasser verdünnt
+Käsepappeltee|0|0|0|0|0|0|0|3|Ebenfalls schleimbildend
+Süßholzwurzeltee, mild|0|0|0|0|0|0|0|3|Traditionell zum Schleimhautschutz — höchstens vier Wochen und nicht bei Bluthochdruck
+Spitzwegerichtee|0|0|0|0|0|0|0|3|Schleimstoffe und Gerbstoffe zugleich
+Salbeitee|0|0|0|0|0|0|0|3|
+Thymiantee|0|0|0|0|0|0|0|3|
+Rosmarintee|0|0|0|0|0|0|0|3|
+Schafgarbentee|0|0|0|0|0|0|0|3|
+Frauenmanteltee|0|0|0|0|0|0|0|3|Gerbstoffe wirken zusammenziehend bei Durchfall
+Brombeerblättertee|0|0|0|0|0|0|0|3|Gerbstoffreich, schmeckt fast wie Schwarztee
+Himbeerblättertee|0|0|0|0|0|0|0|3|
+Heidelbeerblättertee|0|0|0|0|0|0|0|3|
+Mädesüßtee|0|0|0|0|0|0|0|3|Enthält natürliche Salicylate
+Löwenzahnwurzeltee|0|0|0|0|0|0|0|3|
+Reiswasser, gesalzen|0.2|3|0|0.1|0|0|0|3|Kochwasser vom Reis — die einfachste orale Rehydratation
+Klare Geflügelbrühe, kurz gekocht|2|0.5|0.5|0|0|0|0|3|Höchstens 60 Minuten kochen, sonst steigt der Histamingehalt
+Klarer Fischfond, kurz gekocht|2|0.5|0.5|0|0|0|0|3|20 Minuten genügen, danach abseihen
+Klarer Kalbsfond, kurz gekocht|2|0.5|0.5|0|0|0|0|3|Höchstens 60 Minuten — lange Brühen sind histaminreich
+Cranberrysaft, ungesüßt und verdünnt|0.1|3|0|1.5|0|1|0|3|Ohne Fruchtfleisch, im Verhältnis eins zu drei verdünnt`],
+ ['basics','Küchenbasics','#94A3B8',`Agar-Agar|0|80|0.3|0|0|0|0|3|Für Desserts ohne Gelatine
+Johannisbrotkernmehl|0|10|0.6|0|0|0|75|3|Bindet und wirkt bei Durchfall eindickend
+Guarkernmehl|0|10|0.5|0|0|0|80|3|Löslicher Ballaststoff, sehr sparsam dosieren
+Pfeilwurzelmehl|0|85|0.1|0|0|0|0.3|3|Bindet klar, ideal für Saucen
+Weinsteinsäure|0|0|0|0|0|0|0|3|Ersetzt Essig und Zitrone beim Säuern
+Weinstein-Backpulver|0|50|0|0|0|0|0|3|Hefeersatz beim Backen
+Natron|0|0|0|0|0|0|0|3|
+Traubenzucker, Dextrose|0|100|0|0|0|0|0|3|Bei Crohn zurück in der Liste: rückstandsfrei, sofort resorbiert, hilft bei Rehydratation und Gewichtsverlust
+Reissirup|0|78|0|0|0|0|0|3|Reine Glukose, fructosefrei
+Meersalz für Trinklösungen|0|0|0|0|0|0|0|3|Bei Durchfall zusammen mit Dextrose in Wasser
+Passiersieb, feines|0|0|0|0|0|0|0|3|Kein Lebensmittel, aber das wichtigste Werkzeug dieser Ernährungsform`]
+];
+
+/* Meiden: Name | Grundcode | Begründung */
+const AVOID = `
+Milch|M|In dieser Fassung komplett gestrichen — Ersatz sind Hanf-, Mandel- und Kokosdrink
+Frischmilch|M|Gestrichen, siehe Milchersatz in der Kategorie Eiweiß ohne Milch
+Laktosefreie Milch|M|Auch laktosefrei bleibt es ein Milchprodukt
+Ziegenmilch|M|Gestrichen
+Schafmilch|M|Gestrichen
+Magerquark|M|Gestrichen — Hanfprotein und Hanfsamen übernehmen die Rolle im Frühstück
+Speisequark|M|Gestrichen
+Skyr|M|Gestrichen
+Joghurt|M|Gestrichen und zusätzlich fermentiert
+Kefir|M|Gestrichen und zusätzlich fermentiert
+Buttermilch|M|Gestrichen
+Sahne|M|Gestrichen — Kokossahne ersetzt sie in Saucen
+Schlagsahne|M|Gestrichen
+Crème fraîche|M|Gestrichen
+Frischkäse|M|Gestrichen
+Hüttenkäse|M|Gestrichen
+Körniger Frischkäse|M|Gestrichen
+Ricotta|M|Gestrichen
+Mozzarella|M|Gestrichen
+Burrata|M|Gestrichen
+Mascarpone|M|Gestrichen
+Ziegenfrischkäse|M|Gestrichen
+Käse|M|Alle Sorten gestrichen
+Parmesan|M|Gestrichen und zusätzlich stark gereift
+Gouda|M|Gestrichen und zusätzlich gereift
+Camembert|M|Gestrichen und zusätzlich gereift
+Feta|M|Gestrichen
+Molke|M|Gestrichen
+Whey-Protein|M|Molkeneiweiß, gestrichen — nimm Hanf- oder Reisprotein
+Haferflocken|X|Von dir nicht vertragen — Buchweizen-, Hirse-, Amaranth- und Quinoagrieß ersetzen sie vollständig
+Hafergrieß|X|Von dir nicht vertragen
+Haferkleie|X|Von dir nicht vertragen
+Haferdrink|X|Von dir nicht vertragen — nimm Hirse-, Mandel- oder Buchweizendrink
+Haferschleim|X|Ersetzt durch Buchweizen- und Reisschleim
+Porridge|X|Klassisch aus Hafer — nimm Hirse- oder Buchweizengrieß
+Karottensaft|F|Saft konzentriert die Fructose am stärksten
+Kochbanane|X|Von dir ausgeschlossen — Taro, Yams und Maniok übernehmen ihre Rolle als Quelle resistenter Stärke
+Kochbananenpüree|X|Ersetzt durch Taro- und Yamspüree
+Kochbananenmehl|X|Ersetzt durch Sagomehl
+Bananenmehl, grün|X|Ersetzt durch Sagomehl
+Banane|F|Zusätzlich zu fructosereich
+Kartoffel|X|Von dir nicht vertragen — Maniok, Taro, Yams und cremige Polenta ersetzen sie vollständig
+Kartoffelpüree|X|Nimm Maniokpüree oder cremige Polenta
+Kartoffelstärke|X|Nimm Maisstärke oder Tapiokastärke
+Kartoffelmehl|X|Nimm Reismehl oder Maniokmehl
+Kartoffelsaft|X|Von dir nicht vertragen
+Kartoffelklöße|X|Von dir nicht vertragen
+Gnocchi|X|Aus Kartoffel, zusätzlich meist mit Weizen
+Kroketten|X|Von dir nicht vertragen
+Rösti|X|Von dir nicht vertragen
+Pommes|X|Aus Kartoffel und zusätzlich frittiert
+Kartoffelchips|X|Aus Kartoffel und zusätzlich frittiert
+Süßkartoffel|F|Zu fructosereich, unabhängig von der Kartoffelunverträglichkeit
+Haferdrink|V|Industriell hergestellt und bei dir ohnehin gestrichen — Hafer verträgst du nicht
+Mandeldrink, gekauft|V|Enthält meist Emulgatoren, Calciumcarbonat und Aromen — rühr ihn selbst aus weißem Mandelmus
+Reisdrink, gekauft|V|Die Stärke wird enzymatisch aufgespalten, dadurch hohe glykämische Last. Selbst gekocht entfällt das
+Hirsedrink, gekauft|V|Zusatzstoffe, koch ihn selbst
+Buchweizendrink, gekauft|V|Zusatzstoffe, koch ihn selbst
+Hanfdrink, gekauft|V|Zusatzstoffe — Mandelmilch aus Mandelmus ersetzt ihn
+Sojadrink|V|Verarbeitet, dazu häufig unverträglich
+Kokosmilch aus der Dose|V|Enthält meist Stabilisatoren wie Guarkernmehl und Metabisulfit
+Pflanzendrink mit Zuckerzusatz|F|Gesüßte Varianten sind grundsätzlich ungeeignet
+Olivenöl|X|Von dir ausgeschlossen — Butter und Ghee übernehmen
+Rapsöl|X|Pflanzenöl, ausgeschlossen
+Leinöl|X|Pflanzenöl — das Omega-3 kommt jetzt aus Chiasamen und fettem Fisch
+Perillaöl|X|Pflanzenöl, ausgeschlossen
+Chiaöl|X|Pflanzenöl — nimm die ganzen Chiasamen
+Leindotteröl|X|Pflanzenöl, ausgeschlossen
+Hanföl|X|Pflanzenöl, ausgeschlossen
+Mandelöl|X|Pflanzenöl — weißes Mandelmus bleibt erlaubt, es ist ein ganzes Lebensmittel
+Kokosöl|X|Auch Kokosöl ist ein Pflanzenfett — nimm Butterschmalz oder Ghee
+Reiskeimöl|X|Pflanzenöl, ausgeschlossen
+Sonnenblumenöl|E|Pflanzenöl und sehr omega-6-lastig
+Margarine|E|Aus gehärteten Pflanzenölen
+Reisprotein-Pulver|S|Nahrungsergänzung — in dieser Fassung gestrichen, das Eiweiß kommt aus Eiern, Fisch und Geflügel
+Hanfprotein-Pulver|S|Nahrungsergänzung, zusätzlich zu ballaststoffreich
+Erbsenprotein-Pulver|S|Nahrungsergänzung
+Whey-Protein|S|Nahrungsergänzung und Milchprodukt
+Kollagenpeptide|S|Nahrungsergänzung
+Speisegelatine|S|Isolat — für Desserts nimm Agar-Agar
+Eiklarpulver|S|Isolat — nimm ganze Eier
+Volleipulver|S|Isolat — nimm ganze Eier
+Kartoffelprotein|S|Isolat
+Proteinpulver|S|In dieser Fassung ist kein Pulver vorgesehen
+Proteinriegel|S|Verarbeitet und mit Zusatzstoffen
+Akazienfaser|S|Isolierter Ballaststoff
+Konjakmehl|S|Isolierter Ballaststoff
+Inulin|S|Isolierter Ballaststoff, zusätzlich stark blähend
+MCT-Öl|S|Isoliertes Fett — Butterschmalz liefert mittelkettige Fettsäuren als echtes Lebensmittel
+Algenöl|S|Nahrungsergänzung — Omega-3 kommt hier aus Leinöl, Perillaöl und Chiasamen
+Fischölkapseln|S|Nahrungsergänzung
+Multivitamin|S|Nicht Teil dieser Ernährungsform — Nährstoffe bitte ärztlich prüfen lassen
+Vitaminpulver|S|Nicht Teil dieser Ernährungsform
+Elektrolytpulver|S|Trinklösung stattdessen selbst ansetzen: Wasser, Traubenzucker, eine Prise Salz
+Trinknahrung|S|Industriell hergestellt
+Vollkorn|B|Unlösliche Ballaststoffe reizen die entzündete Schleimhaut mechanisch
+Naturreis|B|Die Silberhaut ist unverdaulich — nimm weißen Reis
+Wildreis|B|Sehr faserig
+Vollkornmehl|B|Zu ballaststoffreich
+Kleie|B|Reine unlösliche Ballaststoffe
+Müsli|B|Ganze Flocken, Nüsse und Kerne auf einmal
+Rohkost|B|Rohes Gemüse ist bei Crohn die häufigste Ursache für Beschwerden
+Blattsalat, roh|B|Nur gedünstet, nie roh
+Rucola|B|Roh zu faserig
+Feldsalat|B|Roh zu faserig
+Kohl|B|Kohlgemüse gärt und bläht — komplett gestrichen
+Brokkoli|B|Trotz guter Entzündungswerte zu faserig und blähend
+Grünkohl|B|Sehr ballaststoffreich
+Rosenkohl|B|Bläht stark
+Spitzkohl|B|Kohlgemüse ist gestrichen
+Chinakohlstrunk|B|Nur das weiche Blatt verwenden
+Sauerkraut|H|Fermentiert und faserig
+Hülsenfrüchte|B|Blähend und ballaststoffreich
+Linsen|B|Blähend
+Kichererbsen|B|Blähend
+Bohnen, getrocknet|B|Blähend
+Mais, ganze Körner|B|Die Schale bleibt unverdaut — nur feiner Maisgrieß
+Popcorn|B|Klassischer Auslöser, bei Stenosen gefährlich
+Nüsse|B|Ganze Nüsse können bei Verengungen zum Verschluss führen
+Mandeln, ganz|B|Nur als feines weißes Mus
+Kerne|B|Ganze Kerne sind bei Stenosen riskant
+Leinsamen, ganz|B|Nur gemahlen als Schleim verwenden
+Trockenobst|B|Sehr ballaststoffreich und fructosereich
+Obstschalen|B|Immer schälen
+Apfelschale|B|Immer schälen
+Kartoffelschale|B|Immer schälen
+Zucchinikerne|B|Entkernen
+Gurkenkerne|B|Entkernen
+Tomatenschale|H|Doppelt ungeeignet: histaminreich und faserig
+Pilze|H|Chitin ist unverdaulich, zusätzlich histaminkritisch
+Zwiebel|N|Fructane, bläht stark
+Zuckeraustauschstoffe|F|Zuckeralkohole lösen Durchfall aus
+Alkohol|H|Reizt die Schleimhaut zusätzlich
+Frittiertes|E|Hoher Fettanteil bei gestörter Fettverdauung
+Sehr fettes Essen|E|Bei Fettmalabsorption besser MCT-Öl verwenden
+Scharfe Gewürze|E|Chili, Pfeffer und Paprikapulver reizen direkt
+Eiskalte Getränke|E|Kalte Reize können Krämpfe auslösen
+Kohlensäure|E|Bläht und erhöht den Druck im Darm
+Lammfilet|H|Lamm gilt als histaminkritisch — in dieser strengen Fassung gestrichen
+Lammkotelett|H|Gestrichen, histaminkritisch
+Regenbogenforelle|H|Fetterer Fisch, histaminkritisch — nimm Zander oder Flussbarsch
+Saibling|H|Histaminkritisch
+Rochenflügel|H|Harnstoffhaltig und histaminkritisch
+Wildschwein|H|Histaminkritisch
+Entenei|H|Histaminkritischer als Hühner- und Wachtelei
+Champignons|H|Pilze sind durchweg histaminkritisch und deshalb komplett gestrichen
+Kräuterseitlinge|H|Pilze sind gestrichen
+Austernpilze|H|Pilze sind gestrichen
+Shiitake|H|Pilze sind gestrichen
+Kürbiskerne|H|Histaminkritisch — Hanfsamen liefern ähnlich viel Eiweiß und sind verträglicher
+Sonnenblumenkerne|H|Histaminkritisch und omega-6-lastig
+Sesam|H|Histaminkritisch und omega-6-lastig
+Tahini|H|Aus Sesam, gestrichen
+Haselnüsse|H|Histaminkritisch
+Paranüsse|H|Histaminkritisch
+Pekannüsse|H|Histaminkritisch
+Pinienkerne|H|Histaminkritisch
+Kürbiskernöl|H|Histaminkritisch
+Gänseschmalz|H|Histaminkritisch
+Senfkörner|H|Histaminkritisch
+Alfalfasprossen|H|Histaminkritisch
+Mungbohnensprossen|H|Histaminkritisch
+Linsensprossen|H|Histaminkritisch
+Erbsen|H|Histamin- und galaktanekritisch
+Zuckerschoten|F|Zu fructosereich für die strenge Fassung
+Paprika|H|Nachtschattengewächs, histamin- und fructosekritisch
+Weißkohl|H|Histaminkritisch — nimm Spitzkohl oder Chinakohl
+Wirsing|H|Histaminkritisch
+Rosenkohl|H|Histaminkritisch — Brokkoli und Kai-Lan ersetzen ihn
+Rotkohl|F|Histamin- und fructosekritisch
+Blumenkohl|F|Enthält Sorbit, das die Fructoseaufnahme zusätzlich verschlechtert
+Romanesco|F|Wie Blumenkohl
+Schwarzwurzel|H|Inulinreich und histaminkritisch
+Steckrübe|F|Zu fructosereich
+Süßkartoffel|F|Zu fructosereich
+Butternut-Kürbis|F|Zu fructosereich — nimm Hokkaido
+Rote Bete|F|Zu fructosereich
+Heidelbeeren|F|Zu fructosereich für die strenge Fassung — nimm frische Cranberrys
+Brombeeren|F|Zu fructosereich
+Sauerkirsche|F|Zu fructosereich
+Hagebutte|F|Zu fructosereich
+Banane|F|Zu fructosereich
+Papaya|F|Zu fructosereich
+Rindertalg|E|Stark gesättigt
+Weizen|G|Enthält Gluten
+Weizenmehl|G|Ersetze es durch Reis-, Buchweizen- oder Maniokmehl
+Weizenstärke|G|Auch die als glutenfrei deklarierte Variante nur mit Siegel
+Weizenkleie|G|Enthält Gluten
+Hartweizengrieß|G|Enthält Gluten
+Grieß|G|Aus Weizen — Maisgrieß ist etwas anderes und erlaubt
+Couscous|G|Aus Hartweizengrieß
+Bulgur|G|Aus Weizen
+Nudeln|G|Standardnudeln sind aus Hartweizen — nimm Reis- oder reine Buchweizennudeln
+Paniermehl|G|Ersetze es durch Reismehl oder gemahlene Reiswaffeln
+Panade|G|Wende Fleisch stattdessen in Reismehl oder Buchweizenmehl
+Seitan|G|Reines Weizeneiweiß, das glutenhaltigste Lebensmittel überhaupt
+Dinkel|G|Eine Weizenart und damit glutenhaltig
+Grünkern|G|Unreif geernteter Dinkel
+Emmer|G|Alte Weizenart, glutenhaltig
+Einkorn|G|Alte Weizenart, glutenhaltig
+Kamut|G|Alte Weizenart, glutenhaltig
+Triticale|G|Kreuzung aus Weizen und Roggen
+Roggen|G|Enthält Gluten
+Gerste|G|Enthält Gluten
+Graupen|G|Aus Gerste
+Malz|G|Aus Gerste
+Malzextrakt|G|Versteckt in vielen Fertigprodukten und Getränken
+Getreidekaffee|G|Aus Gerste und Roggen — deshalb aus der Liste gestrichen
+Haferflocken ohne Siegel|G|Hafer ist nur mit Glutenfrei-Siegel sicher
+Sonnenblumenöl|E|Sehr hoher Omega-6-Anteil, fördert Entzündungsprozesse
+Distelöl|E|Höchster Omega-6-Anteil aller Speiseöle
+Maiskeimöl|E|Omega-6-lastig
+Sojaöl|E|Omega-6-lastig
+Sesamöl|E|Omega-6-lastig, nur teelöffelweise als Würzöl
+Margarine|E|Industriell verarbeitete Fette
+Frittiertes|E|Oxidierte Fette und Acrylamid
+Weißmehl|E|Hohe glykämische Last
+Fertiggerichte|E|Zusatzstoffe und Industriefette
+Chips|E|Oxidierte Fette und Salz
+Tomate|H|Eines der histaminreichsten Gemüse überhaupt
+Passierte Tomaten|H|Verarbeitet und histaminreich
+Ketchup|V|Histamin, Essig und Zucker in einem Produkt
+Spinat|H|Sehr histaminreich, ersetze ihn durch Mangold
+Aubergine|H|Histaminreich
+Avocado|H|Histaminreich
+Sauerkraut|H|Fermentiert
+Kimchi|H|Fermentiert
+Essig|H|Alle Sorten, auch Balsamico und Apfelessig
+Sojasauce|H|Fermentiert
+Miso|H|Fermentiert
+Hefeextrakt|H|Steckt in fast allen Fertigprodukten
+Salami|H|Gepökelt und gereift
+Schinken|H|Gepökelt
+Wurst|H|Alle Brüh- und Rohwurstsorten
+Speck|H|Gepökelt
+Thunfisch|H|Klassische Histaminbombe
+Makrele|H|Fettfisch, sehr histaminreich
+Hering|H|Fettfisch
+Sardine|H|Fettfisch
+Sardellen|H|Gereift und gesalzen
+Räucherlachs|H|Geräuchert und gereift
+Garnelen|H|Meeresfrüchte gelten als kritisch
+Muscheln|H|Meeresfrüchte gelten als kritisch
+Rotwein|H|Histaminreich und zugleich DAO-Blocker
+Weißwein|H|DAO-Blocker
+Bier|H|Histamin und DAO-Blocker
+Sekt|H|Histamin und DAO-Blocker
+Knochenbrühe|H|Langes Kochen bildet sehr viel Histamin
+Sauerteigbrot|H|Fermentiert
+Erdbeeren|L|Setzt körpereigenes Histamin frei
+Zitrone|L|Setzt körpereigenes Histamin frei
+Orange|L|Setzt körpereigenes Histamin frei
+Ananas|L|Setzt körpereigenes Histamin frei
+Kiwi|L|Setzt körpereigenes Histamin frei
+Schokolade|L|Kakao ist ein starker Liberator
+Kakao|L|Starker Liberator
+Walnüsse|L|Liberator — schade, denn sonst wären sie ideal
+Cashewkerne|L|Liberator
+Erdnüsse|L|Liberator
+Pistazien|L|Liberator
+Chili|L|Liberator
+Paprikapulver|L|Liberator
+Schwarzer Pfeffer|L|Liberator, ersetze ihn durch Ingwer oder Rettich
+Nelken|L|Liberator
+Kaffee|D|Blockiert das abbauende Enzym DAO
+Schwarztee|D|Blockiert DAO
+Grüntee|D|Blockiert DAO, trotz guter Entzündungswerte
+Mate|D|Blockiert DAO
+Energydrink|D|Blockiert DAO
+Honig|F|Sehr fructosereich
+Agavendicksaft|F|Fast reine Fructose
+Haushaltszucker|F|Besteht zur Hälfte aus Fructose
+Kokosblütenzucker|F|Fructosereich
+Apfel|F|Fructose und Sorbit
+Birne|F|Fructose und Sorbit
+Weintrauben|F|Sehr fructosereich
+Mango|F|Sehr fructosereich
+Wassermelone|F|Fructosedominant
+Trockenfrüchte|F|Fructose stark konzentriert
+Apfelsaft|F|Fructose ohne jede Ballaststoffbremse
+Sorbit|F|Zuckeralkohol, verschlechtert die Fructoseaufnahme
+Xylit|F|Zuckeralkohol
+Maltit|F|Zuckeralkohol
+Zwiebel|N|Fructane, bei Fructosemalabsorption schlecht verträglich
+Knoblauch|N|Fructane, ersetze ihn durch Kräuteröl
+Schalotte|N|Fructane
+Artischocke|N|Fructane
+Topinambur|N|Sehr inulinreich
+Weizenbrot|N|Fructane in größerer Menge
+Fertigsauce|V|Zusatzstoffe, Hefeextrakt und Essig
+Brühwürfel|V|Hefeextrakt und Glutamat
+Glutamat|V|Verstärkt Beschwerden bei vielen Betroffenen
+Konserven|V|Lange Lagerung erhöht den Histamingehalt
+`;
+
+const REASON={X:'Von dir ausgeschlossen',S:'Nahrungsergänzung · gestrichen',B:'Zu ballaststoffreich · reizend',G:'Glutenhaltig',M:'Milchprodukt · gestrichen',E:'Entzündungsfördernd',H:'Histaminreich',L:'Histaminliberator',D:'DAO-Blocker',F:'Fructose',N:'Fructane',V:'Verarbeitung'};
+const RCOLOR={X:'#C4B5FD',S:'#22D3EE',B:'#FF6B81',G:'#F97316',M:'#C4B5FD',E:'#F97316',H:'#FF6B81',L:'#FB923C',D:'#A78BFA',F:'#F472B6',N:'#FBBF24',V:'#94A3B8'};
+
+/* Entzündungsprofil: Basiswert je Kategorie, überschrieben durch Namenslisten */
+const ENT_BASE={fleisch:1,fisch:2,eier:1,eiweiss:1,getreide:1,gemuese:2,sprossen:3,obst:2,nuesse:2,fette:2,kraeuter:3,gewuerze:2,getraenke:2,basics:1};
+const ENT_SET={
+ 3:['Chiasamen','Chiamehl','Leinsamenschleim','Butter','Ghee','Braune Butter','Kräuterbutter',
+    'Kurkuma','Ingwer','Galgant','Karottensuppe','Leindotteröl','Isländisch','Malvenblüten','Eibisch','Käsepappel','Mädesüß','Kamille',
+    'Okra','Mangold','Pak Choi','Radicchio','Chicorée','Rooibos','Löwenzahnwurzeltee','Akazienfaser'],
+ 2:['Amaranth','Quinoa','Hirse','Buchweizen','Maniok','Hirsch','Reh','Damhirsch','Kaninchen',
+    'Strauß','Perlhuhn','Fasan','Rebhuhn','Taube','Wachtel','Kollagen','Flohsamenschalen','Rapsöl',
+    'Rindertalg','Kalbsfett','Fenchel','Kürbis','Karotte','Zucchini','Spargel'],
+ 1:['Reis','Mais','Stärke','Tapioka','Sago','Maniok','Yams','Taro','Traubenzucker','Dextrose','Reissirup','Salz','Wasser',
+    'Kokos','Mandeldrink','Hanfdrink','Hirsedrink','Konjak','Guarkernmehl','Johannisbrotkernmehl',
+    'Pfeilwurzelmehl','Agar-Agar','Natron','Weinstein','Gelatine','Eiklarpulver','Volleipulver','Passiersieb'],
+ 0:[]
+};
+const AUFBAU=['Flohsamenschalen','Chiasamen','Chiamehl','Leinsamenschleim','Haferschleim','Reisschleim',
+ 'abgekühlt','Maniok','Yams','Taro','Karottensuppe','Karottenpüree','Okra','Malvenblüten','Eibisch','Käsepappel',
+ 'Spitzwegerich','Süßholzwurzel','Isländisch','Kamille','Kurkuma','Eigelb','Kalbsleber','Hähnchenleber','Fond',
+ 'Hirseschleim','Leinsamen','Yamsmehl','Karottensaft','Preiselbeersaft','Ingwer-Fenchel',
+ 'Geflügelbrühe','Wildlachs','Butterschmalz'];
+const aufOf=f=>AUFBAU.some(x=>f.name.includes(x))?1:0;
+const RES_TXT=['','nur püriert oder passiert','gegart und geschält','sehr darmschonend'];
+const RES_COL=['','#FBBF24','#A3E635','#34D399'];
+const fibLevel=f=>f.fib<=1?1:f.fib<=3?2:3;
+const fibCls=f=>f.fib<=1?'lo':f.fib<=3?'lf':'md';
+const ENT_TXT=['eher belastend','neutral','dämpfend','stark dämpfend'];
+/* Gluten: 0 = von Natur aus glutenfrei, 1 = nur mit Glutenfrei-Siegel (Mühlen-Kreuzkontakt) */
+const GF_CERT=['Buchweizennudeln','Buchweizenmehl','Buchweizenflocken','Maisgrieß','Maismehl',
+ 'Reismehl','Reisflocken','Reisnudeln','Reiswaffeln','Hirseflocken','Quinoaflocken','Sorghum','Teff',
+ 'Amaranth, gepufft','Hanfmehl','Leinmehl','Mandelmehl','Kürbiskernmehl','Kokosmehl','Maniokmehl',
+ 'protein-Pulver','Eiklarpulver','Speisegelatine','Kollagenpeptide'];
+const GF_TXT=['von Natur aus glutenfrei','nur mit Glutenfrei-Siegel'];
+const gfOf=f=>GF_CERT.some(x=>f.name.includes(x))?1:0;
+const ENT_COL=['#FBBF24','#4C8DFF','#A3E635','#34D399'];
+
+/* 14-Tage-Plan, milchfrei */
+const PLAN=[
+[['Frühstück','Hirseflockenbrei mit Rührei','70 g feine Hirseflocken in 250 ml selbst gekochter Hirsemilch, 4 Eier, 1 TL Butter, 15 g weißes Mandelmus',37,71,42,[
+  '250 ml selbst gekochte Hirsemilch in einem kleinen Topf aufkochen, 70 g feine Hirseflocken mit dem Schneebesen einrühren.',
+  'Hitze auf die kleinste Stufe, 5 Minuten unter gelegentlichem Rühren köcheln. Dann vom Herd ziehen und zugedeckt 5 Minuten nachquellen lassen — dabei wird er erst richtig sämig.',
+  'Mit einer Prise Salz und einem viertel Teelöffel Ceylon-Zimt abschmecken.',
+  'Parallel 4 Eier mit einer Prise Salz verquirlen, aber nicht schaumig schlagen — Luft macht das Rührei trocken.',
+  '1 TL Butter in eine beschichtete Pfanne geben und auf die niedrigste Stufe stellen. Eier hineingießen und mit einem Silikonspatel ständig vom Rand zur Mitte schieben.',
+  'Nach etwa 4 Minuten ist die Masse cremig gestockt — jetzt sofort vom Herd nehmen, sie gart nach. Fest gewordenes Rührei ist zäh und schwerer verdaulich.'],'10 Min',0.6],
+ ['Vormittag','Hähnchenstreifen in Gemüsebrühe','130 g Hähnchenbrust in feinen Streifen in tomatenfreier Gemüsebrühe',30,2,3,[
+  '400 ml Gemüsebrühe aus dem Vorrat in einen kleinen Topf geben und auf etwa 85 Grad erhitzen: es soll dampfen, aber keine Blasen aufsteigen.',
+  '130 g Hähnchenbrust quer zur Faser in fünf Millimeter dünne Streifen schneiden. Quer zur Faser ist entscheidend — längs geschnitten bleibt das Fleisch zäh.',
+  'Streifen in die Brühe geben, Deckel auflegen, Herd ausschalten. 6 Minuten ziehen lassen.',
+  'Mit Salz und einem Teelöffel fein geschnittenem Schnittlauch abschmecken. Die Brühe mittrinken.'],'10 Min',0.4],
+ ['Mittag','Hähnchen mit Taropüree','200 g Hähnchenbrust in Streifen, Taropüree, 150 g Knollenselleriepüree',53,70,21,[
+  'Das am Vorabend gekochte Taropüree mit 3 EL Wasser durchwärmen, das Knollenselleriepüree aus dem Gefrierfach daneben auftauen. Sellerie ist mit 0,3 g Fructose je 100 g der unauffälligste Grundstoff der Liste.',
+  '400 ml Gemüsebrühe in einem dritten Topf auf 85 Grad bringen.',
+  '200 g Hähnchenbrust quer zur Faser in dünne Streifen schneiden, in die Brühe geben, Deckel drauf, Herd aus, 6 Minuten ziehen lassen.',
+  'Beide Pürees mit je 1 EL Butter und Salz abschmecken — das Öl ist hier die einfachste Kalorienquelle, ohne dass die Portion wächst.',
+  'Hähnchenstreifen abtropfen lassen und auf dem Taropüree anrichten, das Selleriepüree daneben. Zwei Esslöffel Brühe darübergeben, damit nichts trocken wirkt.'],'12 Min',1.2],
+ ['Nachmittag','Chia-Pudding mit Flohsamen','250 ml Mandelmilch aus 20 g weißem Mandelmus, 35 g Chiasamen, 1/2 TL Flohsamenschalen, Vanille',11,4,22,[
+  'Am Vorabend ansetzen: 20 g weißes Mandelmus mit dem Schneebesen in 250 ml warmes Wasser rühren, bis keine Klümpchen mehr da sind — das ist die Mandelmilch, fertig in 30 Sekunden und ohne jeden Zusatzstoff.',
+  '35 g Chiasamen, 15 g weißes Mandelmus und einen halben Teelöffel Flohsamenschalen einrühren, dazu das Mark einer halben Vanilleschote.',
+  'Nach 5 Minuten noch einmal 20 Sekunden kräftig rühren — sonst setzt sich unten ein fester Klumpen ab, der nicht mehr quillt.',
+  'Verschlossen über Nacht in den Kühlschrank. Mindestens 30 Minuten wären auch genug, über Nacht wird die Konsistenz aber deutlich besser.',
+  'Beim Essen ein großes Glas Wasser dazu trinken. Flohsamenschalen ohne genug Flüssigkeit wirken stopfend statt regulierend.'],'5 Min',0.3],
+ ['Abend','Kabeljau mit Maniokpüree','250 g Kabeljau gedämpft, Maniokpüree, 100 g Zucchinipüree',51,67,22,[
+  'Den am Vortag gekochten Maniok aus dem Kühlschrank nehmen, mit 3 EL Wasser bei kleiner Hitze durchwärmen und mit 1,5 EL Butter und Salz stampfen. Nicht aufkochen, sonst geht ein Teil der resistenten Stärke verloren.',
+  '100 g Zucchinipüree daneben erwärmen.',
+  'Einen Topf mit drei Zentimetern Wasser und Dampfeinsatz aufsetzen und zum Kochen bringen.',
+  '250 g Kabeljau salzen, in den Einsatz legen, Deckel drauf und bei mittlerer Hitze 8 Minuten dämpfen. Der Fisch ist gar, wenn er sich mit der Gabel in Blättchen teilen lässt und innen nicht mehr glasig ist.',
+  'Für morgen: 100 g Polenta in 400 ml Wasser mit einem halben Teelöffel Salz aufkochen, dann 20 Minuten bei kleinster Hitze cremig rühren. In eine flache Schale gießen, auskühlen lassen und abgedeckt in den Kühlschrank stellen.'],'19 Min',2.0]],
+[['Frühstück','Quinoaflockenbrei mit Ei','70 g Quinoaflocken in 250 ml Mandelmilch aus 20 g Mandelmus, 20 g Chiasamen, 2 pochierte Eier',31,43,33,[
+  '70 g Quinoaflocken in einem Sieb 20 Sekunden kalt abspülen — das entfernt die bitteren Saponine von der Schale.',
+  '250 ml Mandelmilch aus 20 g Mandelmus anrühren, aufkochen, Flocken einrühren, 5 Minuten bei kleiner Hitze köcheln.',
+  'Die am Vorabend eingeweichten 20 g Chiasamen unterrühren und mit einer Prise Salz abschmecken.',
+  'Für die pochierten Eier einen weiten Topf mit 8 cm Wasser und einem halben Teelöffel Salz auf 80 Grad bringen — kein Essig, der reizt die Schleimhaut.',
+  'Jedes Ei einzeln in eine Tasse aufschlagen und dicht über der Wasseroberfläche hineingleiten lassen. 3 Minuten ziehen lassen, mit einer Schaumkelle herausheben und kurz auf Küchenpapier abtropfen.'],'10 Min',0.3],
+ ['Vormittag','Eierflocken in Gemüsebrühe','2 Eier in heiße tomatenfreie Gemüsebrühe einlaufen lassen',15,2,12,[
+  '400 ml Gemüsebrühe aufkochen, dann die Hitze auf mittel reduzieren.',
+  '2 Eier mit einer Prise Salz gründlich verquirlen.',
+  'Die Brühe mit einem Löffel in eine kreisende Bewegung bringen und die Eier in dünnem Strahl hineinlaufen lassen. Nicht rühren, während sie stocken.',
+  'Nach 20 Sekunden sofort vom Herd nehmen. Mit fein gehackter Petersilie bestreuen.'],'6 Min',0.4],
+ ['Mittag','Putenschnitzel mit Glasnudeln','250 g Putenschnitzel, 70 g Glasnudeln, 90 g Fenchel- und 60 g Pastinakenpüree',66,73,20,[
+  '70 g Glasnudeln in eine Schüssel geben, mit kochendem Wasser übergießen und 5 Minuten ziehen lassen, dann abgießen. Sie werden nicht gekocht.',
+  '90 g Fenchelpüree und 60 g Pastinakenpüree aus dem Gefrierfach gemeinsam mit 2 EL Wasser erwärmen.',
+  '250 g Putenschnitzel zwischen zwei Lagen Frischhaltefolie auf etwa fünf Millimeter klopfen, salzen.',
+  '1 EL Butterschmalz in einer Pfanne auf mittlere Hitze bringen — nicht auf volle Stufe, es soll nicht bräunen.',
+  'Schnitzel je Seite 3 Minuten braten, danach 2 Minuten außerhalb der Pfanne ruhen lassen, damit der Saft sich verteilt.',
+  'Glasnudeln mit 1 EL Butter und etwas Salz mischen und mit Fenchelpüree und Schnitzel anrichten.'],'14 Min',2.3],
+ ['Nachmittag','Chia-Pudding mit Flohsamen','250 ml selbst gekochte Buchweizenmilch, 35 g Chiasamen, 15 g weißes Mandelmus, 1 TL Flohsamenschalen',11,4,22,[
+  'Am Vorabend 250 ml selbst gekochte Buchweizenmilch mit 35 g Chiasamen, 15 g weißem Mandelmus und einem gestrichenen Teelöffel Flohsamenschalen verrühren.',
+  'Nach 5 Minuten ein zweites Mal kräftig durchrühren.',
+  'Über Nacht in den Kühlschrank. Ab dieser Woche der volle Teelöffel Flohsamenschalen — dazu unbedingt ein großes Glas Wasser.'],'5 Min',0.5],
+ ['Abend','Zander auf cremiger Polenta','260 g Zanderfilet gedämpft, 100 g cremige Polenta, 150 g Knollenselleriepüree',61,80,21,[
+  'Die am Vortag gekochte Polenta aus dem Kühlschrank nehmen, in einen Topf geben, 100 ml Wasser dazu und bei kleiner Hitze unter Rühren wieder cremig schlagen. Zum Schluss 1 TL Butter einrühren.',
+  '150 g Knollenselleriepüree daneben erwärmen.',
+  'Dampfeinsatz über kochendem Wasser bereitstellen. 260 g Zanderfilet salzen und mit der Hautseite nach unten einlegen.',
+  '7 Minuten dämpfen, dann herausnehmen und die Haut mit einem Messerrücken abziehen — sie löst sich jetzt von selbst.',
+  'Für morgen: 300 g Maniok schälen, längs halbieren, den harten Faserkern herausschneiden und in Salzwasser 25 Minuten weich kochen. Dazu 300 g Taro mit Handschuhen schälen, 25 Minuten kochen und stampfen. Beides getrennt abgedeckt in den Kühlschrank.'],'19 Min',0.6]],
+[['Frühstück','Buchweizengrießbrei mit Rührei','70 g feiner Buchweizengrieß in 250 ml selbst gekochter Hirsemilch, 15 g weißes Mandelmus, 3 Eier',31,51,35,[
+  '250 ml selbst gekochte Hirsemilch aufkochen und 70 g feinen Buchweizengrieß mit dem Schneebesen einrieseln lassen, damit er nicht klumpt.',
+  'Einmal aufkochen, dann Herd aus und 5 Minuten zugedeckt quellen lassen.',
+  'Mit einer Prise Salz und etwas Vanillemark abschmecken.',
+  '3 Eier verquirlen und in einer beschichteten Pfanne bei niedrigster Hitze unter ständigem Schieben cremig stocken lassen, etwa 3 Minuten.'],'10 Min',0.7],
+ ['Vormittag','Kabeljauwürfel in Gemüsebrühe','130 g Kabeljau in Würfeln in tomatenfreier Gemüsebrühe',24,2,2,[
+  '400 ml Gemüsebrühe auf 85 Grad erhitzen, es soll nicht sprudeln.',
+  '130 g Kabeljau in Würfel von etwa zwei Zentimetern schneiden und leicht salzen.',
+  'Würfel in die Brühe geben, Deckel drauf, Herd aus, 5 Minuten ziehen lassen. Bei sprudelndem Wasser würden sie zerfallen.',
+  'Mit einem Teelöffel gehacktem Dill servieren.'],'10 Min',0.4],
+ ['Mittag','Kalbsschnitzel mit Maniok','250 g Kalb in Reismehl gewendet, Maniok vom Vortag, 150 g Knollenselleriepüree',60,70,22,[
+  'Den Maniok vom Vortag mit 3 EL Wasser bei kleiner Hitze durchwärmen und mit 1,5 EL Butter stampfen. Nicht aufkochen.',
+  '150 g Knollenselleriepüree aus dem Gefrierfach erwärmen.',
+  '250 g Kalbsschnitzel auf fünf Millimeter klopfen, salzen und in Reismehl wenden. Überschüssiges Mehl gründlich abklopfen, sonst wird die Kruste pappig.',
+  '1 EL Butterschmalz in der Pfanne auf mittlere Hitze bringen und die Schnitzel je Seite zweieinhalb Minuten braten — hell golden, nicht dunkel. Dunkle Röststoffe sind bei entzündeter Schleimhaut ungünstig.',
+  '2 Minuten ruhen lassen und mit einem Teelöffel gehacktem Kerbel anrichten.'],'12 Min',1.0],
+ ['Nachmittag','Amaranth-Chia-Bowl','40 g Amaranthgrieß in 250 ml Mandelmilch aus 20 g Mandelmus, 30 g Chiasamen, 1 TL Flohsamenschalen',16,25,26,[
+  '40 g Amaranthgrieß in 250 ml Mandelmilch aufkochen und 5 Minuten bei kleiner Hitze quellen lassen.',
+  'Vom Herd nehmen und auf Handwärme abkühlen lassen — in heiße Flüssigkeit gerührt verklumpen Chia und Flohsamen.',
+  '30 g Chiasamen, 15 g weißes Mandelmus und einen Teelöffel Flohsamenschalen einrühren, nach 5 Minuten noch einmal umrühren.',
+  '15 Minuten quellen lassen, mit etwas Zimt bestreuen.'],'8 Min',0.4],
+ ['Abend','Seelachs mit Taropüree','260 g Seelachs gedämpft, Taropüree, 80 g Spargelspitzen',53,68,19,[
+  'Das am Vorabend gekochte Taropüree mit 3 EL Wasser bei kleiner Hitze durchwärmen und mit 1 EL Butter abschmecken. Nicht aufkochen.',
+  '80 g Spargelspitzen gründlich schälen — nur die oberen zwei Drittel der Stange, der Rest ist faserig. Spargel liegt bei 1,0 g Fructose je 100 g, deshalb die kleinere Portion.',
+  'Dampfeinsatz über kochendem Wasser bereitstellen, Spargel hineinlegen und 4 Minuten vorgaren.',
+  '260 g Seelachs salzen, dazulegen und weitere 8 Minuten dämpfen.',
+  'Für morgen: 90 g Reisnudeln weich kochen und kalt abschrecken, 80 g Hirsegrieß in 300 ml Wasser 5 Minuten quellen lassen. Beides getrennt abgedeckt in den Kühlschrank.'],'19 Min',2.2]],
+[['Frühstück','Amaranthbrei mit Ei','70 g Amaranthgrieß in 250 ml Mandelmilch aus 30 g Mandelmus, 2 pochierte Eier',32,33,36,[
+  '250 ml Mandelmilch aus 30 g Mandelmus anrühren, aufkochen, 70 g Amaranthgrieß einrühren und 5 Minuten bei kleiner Hitze köcheln, dabei zweimal umrühren.',
+  'Vom Herd nehmen, 1 TL weißes Mandelmus einrühren — das bringt Kalorien, ohne dass die Portion größer wird.',
+  'Weiten Topf mit 8 cm Wasser und einer Prise Salz auf 80 Grad bringen.',
+  '2 Eier einzeln in eine Tasse aufschlagen, dicht über der Oberfläche hineingleiten lassen und 3 Minuten ziehen lassen.',
+  'Mit der Schaumkelle herausheben und auf den Brei setzen.'],'12 Min',0.4],
+ ['Vormittag','Zwei weiche Eier','2 weich gekochte Eier mit etwas Salz',13,1,12,[
+  'Wasser in einem kleinen Topf zum Sprudeln bringen.',
+  'Die Eier mit einem Löffel vorsichtig hineingleiten lassen, damit sie nicht springen.',
+  'Genau 6 Minuten bei mittlerer Hitze kochen — die Zeit läuft ab dem Moment, in dem das Wasser wieder sprudelt.',
+  'Sofort in kaltes Wasser geben und 30 Sekunden abschrecken. Das Eigelb bleibt cremig und ist so am bekömmlichsten.'],'8 Min',0],
+ ['Mittag','Perlhuhnbrust mit Reisnudeln','250 g Perlhuhnbrust, 90 g Reisnudeln, 60 g Pastinaken- und 90 g Knollenselleriepüree',66,78,24,[
+  'Die am Vortag gekochten 90 g Reisnudeln aus dem Kühlschrank nehmen und in einem Sieb mit heißem Wasser übergießen, bis sie warm sind. Nicht erneut kochen.',
+  '60 g Pastinakenpüree und 90 g Knollenselleriepüree gemeinsam erwärmen. Die Pastinake ist auf 60 g gedeckelt, weil sie mit 2,4 g Fructose je 100 g der Spitzenwert der Liste ist — der Sellerie mit 0,3 g füllt die Portion auf, ohne Fructose nachzulegen.',
+  '400 ml Gemüsebrühe auf 85 Grad bringen.',
+  '250 g Perlhuhnbrust quer zur Faser in Streifen schneiden, in die Brühe geben, Deckel drauf, Herd aus, 7 Minuten ziehen lassen.',
+  'Nudeln mit 1 EL Butter und einem Teelöffel gehacktem Estragon mischen, Fleisch darauf anrichten.'],'15 Min',1.8],
+ ['Nachmittag','Chia-Pudding mit Flohsamen','250 ml selbst gekochte Hirsemilch, 35 g Chiasamen, 15 g weißes Mandelmus, 1 TL Flohsamenschalen',11,4,22,[
+  'Am Vorabend 250 ml selbst gekochte Hirsemilch mit 35 g Chiasamen, 15 g weißem Mandelmus und einem Teelöffel Flohsamenschalen verrühren.',
+  'Nach 5 Minuten ein zweites Mal umrühren, dann über Nacht in den Kühlschrank.',
+  'Vor dem Essen mit etwas Kardamom abschmecken und ein großes Glas Wasser dazu trinken.'],'5 Min',0.6],
+ ['Abend','Rotbarsch mit Hirsegrieß','280 g Rotbarsch, 100 g Hokkaido- und 50 g Knollenselleriepüree, 80 g Hirsegrieß',61,68,22,[
+  'Den am Vortag gekochten Hirsegrieß (80 g) mit 3 EL Wasser bei kleiner Hitze auflockern.',
+  '100 g Hokkaido-Püree und 50 g Knollenselleriepüree gemeinsam mit 2 EL Wasser erwärmen, mit 1 EL Butter und einer Prise Muskat abschmecken. Kürbis liegt bei 1,3 g Fructose, deshalb die kleinere Portion.',
+  'Dampfeinsatz über kochendem Wasser bereitstellen, 280 g Rotbarsch salzen und einlegen.',
+  '7 Minuten dämpfen. Rotbarsch ist zart — er fällt auseinander, wenn man ihn zu lange lässt.',
+  'Für morgen: 300 g Taro mit Handschuhen schälen (die rohe Schale reizt die Haut), würfeln, 25 Minuten weich kochen und stampfen. Dazu 300 g Yamswurzel schälen, würfeln, 20 Minuten kochen und stampfen. Beides getrennt abgedeckt in den Kühlschrank.'],'19 Min',1.5]],
+[['Frühstück','Hirsegrießbrei mit Ei','70 g Hirsegrieß in 250 ml Mandelmilch aus 20 g Mandelmus, 3 weich gekochte Eier',32,51,28,[
+  '250 ml Mandelmilch aus 20 g Mandelmus anrühren, aufkochen, 70 g Hirsegrieß einrieseln lassen und mit dem Schneebesen glattrühren.',
+  'Herd aus, 5 Minuten zugedeckt quellen lassen, mit Salz und einer Prise Kardamom abschmecken.',
+  'Parallel Wasser aufkochen, 3 Eier hineingleiten lassen und genau 6 Minuten kochen.',
+  'Eier abschrecken, pellen, halbieren und auf den Brei legen. Etwas Salz darüber.'],'12 Min',0.4],
+ ['Vormittag','Putenstreifen in Gemüsebrühe','130 g Putenbrust in feinen Streifen in tomatenfreier Gemüsebrühe',32,2,2,[
+  '400 ml Gemüsebrühe auf 85 Grad erhitzen.',
+  '130 g Putenbrust quer zur Faser in fünf Millimeter dünne Streifen schneiden.',
+  'In die Brühe geben, Deckel drauf, Herd aus, 6 Minuten ziehen lassen.',
+  'Mit Salz und etwas gehacktem Liebstöckel abschmecken.'],'10 Min',0.4],
+ ['Mittag','Putenmedaillons mit Taro','220 g Putenmedaillons, Taropüree, 150 g Kohlrabipüree',60,73,20,[
+  'Das am Vortag gekochte Taropüree mit 3 EL Wasser bei kleiner Hitze durchwärmen und mit 1,5 EL Butter glattrühren.',
+  '150 g Kohlrabipüree aus dem Gefrierfach erwärmen.',
+  '220 g Putenmedaillons salzen. 1 EL Butterschmalz in der Pfanne auf mittlere Hitze bringen.',
+  'Medaillons je Seite 3 Minuten garen, dabei nur einmal wenden. Danach 2 Minuten ruhen lassen.',
+  'Für morgen: eine Portion Maniok schälen, entkernen und 25 Minuten kochen, dazu eine Yamswurzel schälen, würfeln, 20 Minuten kochen und stampfen. Beides getrennt in den Kühlschrank — genau beim Abkühlen entsteht die resistente Stärke.'],'14 Min',2.2],
+ ['Nachmittag','Chia-Pudding mit Flohsamen','250 ml Mandelmilch aus 20 g weißem Mandelmus, 35 g Chiasamen, 1 TL Flohsamenschalen',11,4,22,[
+  'Am Vorabend 20 g Mandelmus in 250 ml warmes Wasser rühren, dann 35 g Chiasamen, 15 g weißem Mandelmus und einem Teelöffel Flohsamenschalen verrühren.',
+  'Nach 5 Minuten noch einmal umrühren, über Nacht kalt stellen.',
+  'Ein großes Glas Wasser dazu trinken.'],'5 Min',0.3],
+ ['Abend','Wildlachs mit Yamspüree','240 g Wildlachs, Yamspüree, 100 g Zucchinipüree',54,66,40,[
+  'Den Wildlachs schon am Vorabend aus dem Tiefkühler in den Kühlschrank legen und am selben Tag verarbeiten. Niemals bei Raumtemperatur auftauen.',
+  'Das am Vorabend gekochte Yamspüree mit 3 EL Wasser durchwärmen, 100 g Zucchinipüree daneben auftauen.',
+  'Die Pürees nur durchwärmen, nicht aufkochen.',
+  '240 g Wildlachs salzen, dazulegen und 8 Minuten bei sanfter Hitze mitdämpfen. Lachs wird schnell trocken — er ist fertig, wenn die Mitte gerade eben nicht mehr glasig ist.',
+  'Für morgen: 300 g Maniok schälen, entkernen und 25 Minuten kochen; dazu 300 g Yamswurzel schälen, würfeln, 20 Minuten kochen und stampfen. Beides getrennt kalt stellen.'],'16 Min',2.3]],
+[['Frühstück','Buchweizengrießbrei mit Rührei','70 g Buchweizengrieß in 250 ml Mandelmilch aus 20 g Mandelmus, 3 Eier, 1 TL Butter',31,51,31,[
+  '250 ml Mandelmilch aus 20 g Mandelmus anrühren, aufkochen, 70 g Buchweizengrieß einrieseln lassen und glattrühren.',
+  'Herd aus, 5 Minuten zugedeckt quellen lassen.',
+  '3 Eier verquirlen und in 1 TL Butter bei niedrigster Hitze cremig stocken lassen, etwa 3 Minuten unter ständigem Schieben.',
+  'Brei und Rührei nebeneinander anrichten, mit Schnittlauch bestreuen.'],'10 Min',0.4],
+ ['Vormittag','Kalbsleber, kurz gebraten','130 g taufrische Kalbsleber in feinen Streifen',26,4,5,[
+  'Die Leber muss taufrisch sein und am Einkaufstag verarbeitet werden — Innereien verderben schneller als Muskelfleisch und werden dann histaminreich.',
+  'Häutchen und Gefäße mit einem scharfen Messer entfernen, die Leber in fünf Millimeter dünne Streifen schneiden.',
+  '1 TL Butterschmalz in einer Pfanne auf mittlere Hitze bringen, Streifen hineingeben und je Seite 90 Sekunden braten. Innen soll sie noch rosa sein — durchgebraten wird sie hart und bitter.',
+  'Erst nach dem Braten salzen und mit etwas Majoran abschmecken. Diese eine Portion pro Woche deckt Eisen, Vitamin B12, Folsäure, Zink und Vitamin A auf einen Schlag — genau die fünf Nährstoffe, die bei Crohn regelmäßig fehlen.'],'10 Min',0.2],
+ ['Mittag','Rinderoberschale mit Maniok','220 g hauchdünn geschnitten, Maniok vom Vortag, 90 g Petersilienwurzel- und 60 g Pastinakenpüree',55,80,23,[
+  'Den Maniok vom Vortag mit 3 EL Wasser durchwärmen und stampfen.',
+  '90 g Petersilienwurzel- und 60 g Pastinakenpüree aus dem Gefrierfach gemeinsam erwärmen.',
+  '220 g Rinderoberschale quer zur Faser hauchdünn schneiden — ebenfalls leichter, wenn das Stück kurz angefroren war.',
+  '1 EL Butterschmalz in einer Pfanne stark erhitzen, das Fleisch in einer einzigen Lage hineingeben und nur 60 Sekunden schwenken. Länger macht es zäh.',
+  'Sofort vom Herd, salzen und mit einem Teelöffel gehacktem Liebstöckel anrichten.'],'10 Min',2.3],
+ ['Nachmittag','Chia-Hirse-Bowl','250 ml Mandelmilch aus 25 g Mandelmus, 35 g Chiasamen, 30 g Hirseflocken, 1 TL Flohsamenschalen',17,22,28,[
+  '30 g Hirseflocken in 250 ml Mandelmilch aus 25 g Mandelmus aufkochen und 3 Minuten köcheln.',
+  'Auf Handwärme abkühlen lassen, sonst verklumpen die Quellstoffe.',
+  '35 g Chiasamen, 15 g weißes Mandelmus und einen Teelöffel Flohsamenschalen einrühren, nach 5 Minuten noch einmal umrühren.',
+  '20 Minuten quellen lassen. Mandelmilch aus weißem Mandelmus ist die cremigste und kalorienreichste der selbst gemachten Milchalternativen.'],'6 Min',0.4],
+ ['Abend','Heilbutt mit Yamspüree','260 g Heilbutt gedämpft, Yamspüree, 80 g Spargelspitzen',59,63,17,[
+  'Das am Vortag gekochte und gestampfte Yamspüree mit 3 EL Wasser bei kleiner Hitze durchwärmen, 1,5 EL Butter und Salz einrühren. Nicht aufkochen — das über Nacht Abgekühlte ist genau der Punkt.',
+  '80 g Spargelspitzen schälen und im Dampfeinsatz 4 Minuten vorgaren.',
+  '260 g Heilbutt salzen, dazulegen und exakt 6 Minuten mitdämpfen. Heilbutt ist mager und trocknet schneller aus als jeder andere Fisch der Liste.',
+  'Nach dem Dämpfen 2 Minuten außerhalb ruhen lassen, dann anrichten.',
+  'Für morgen: 70 g Glasnudeln 5 Minuten in heißem Wasser ziehen lassen, kalt abschrecken; eine Portion Maniok kochen. Beides kalt stellen.'],'16 Min',2.3]],
+[['Frühstück','Quinoagrießbrei mit Ei','70 g Quinoagrieß in 250 ml Mandelmilch aus 20 g Mandelmus, 20 g Chiasamen, 3 weiche Eier',38,43,40,[
+  '70 g Quinoagrieß kurz kalt abspülen, dann in 250 ml Mandelmilch aus 20 g Mandelmus aufkochen und 5 Minuten quellen lassen.',
+  'Die am Vorabend eingeweichten 20 g Chiasamen unterrühren.',
+  'Parallel 3 Eier in sprudelndem Wasser genau 6 Minuten kochen, abschrecken und pellen.',
+  'Eier halbieren, auf den Brei legen, mit Salz und etwas Zimt abschmecken.'],'10 Min',0.4],
+ ['Vormittag','Eierflocken in Gemüsebrühe','2 Eier in heiße tomatenfreie Gemüsebrühe einlaufen lassen',15,2,12,[
+  '400 ml Gemüsebrühe aufkochen und die Hitze zurücknehmen.',
+  '2 Eier gründlich verquirlen.',
+  'Die Brühe in eine kreisende Bewegung bringen und die Eier in dünnem Strahl einlaufen lassen, dabei nicht rühren.',
+  'Nach 20 Sekunden vom Herd nehmen und mit Petersilie servieren.'],'6 Min',0.4],
+ ['Mittag','Kaninchenrücken mit Glasnudeln','250 g Kaninchenrückenfilet, 70 g Glasnudeln, 150 g Knollenselleriepüree',56,65,25,[
+  'Die am Vortag vorbereiteten Glasnudeln in einem Sieb mit heißem Wasser übergießen, bis sie warm sind.',
+  '150 g Knollenselleriepüree aus dem Gefrierfach erwärmen.',
+  '400 ml Gemüsebrühe auf 85 Grad bringen, einen Rosmarinzweig hineingeben und nach 3 Minuten wieder herausnehmen.',
+  '250 g ausgelöstes Kaninchenrückenfilet — nicht die Keule, die bräuchte 35 Minuten — in die Brühe geben, Deckel drauf, Herd aus, 8 Minuten ziehen lassen.',
+  'Filet in Scheiben schneiden und mit Nudeln und Püree anrichten.'],'14 Min',0.4],
+ ['Nachmittag','Chia-Pudding mit Flohsamen','250 ml Mandelmilch aus 20 g weißem Mandelmus, 35 g Chiasamen, 1 TL Flohsamenschalen',11,4,22,[
+  'Am Vorabend 20 g Mandelmus in 250 ml warmes Wasser rühren, dann 35 g Chiasamen, 15 g weißem Mandelmus und einem Teelöffel Flohsamenschalen verrühren.',
+  'Nach 5 Minuten noch einmal umrühren, über Nacht kalt stellen.',
+  'Mit einem großen Glas Wasser essen.'],'5 Min',0.3],
+ ['Abend','Skrei mit Maniok und Sellerie','280 g Skrei gedämpft, Maniok vom Vortag, 150 g Knollenselleriepüree',57,69,23,[
+  '150 g Knollenselleriepüree aus dem Gefrierfach mit 2 EL Wasser erwärmen und mit 1 EL Butter und Salz abschmecken. Sellerie hat mit 0,3 g Fructose je 100 g den niedrigsten Wert aller Wurzeln.',
+  'Den Maniok vom Vortag mit 3 EL Wasser durchwärmen und stampfen.',
+  'Dampfeinsatz über kochendem Wasser bereitstellen, 280 g Skrei salzen und einlegen.',
+  '8 Minuten dämpfen. Skrei hat große, feste Muskelblätter — er ist fertig, wenn sie sich gerade voneinander lösen.',
+  'Für die neue Woche: 300 g Taro mit Handschuhen schälen, 25 Minuten kochen und stampfen, dazu 300 g Maniok schälen, entkernen und 25 Minuten kochen. Beides kalt stellen.'],'16 Min',1.1]]
+];
+const VORABEND=[
+ ['Cremige Polenta für morgen kochen','100 g Polenta in 400 ml Wasser 20 Minuten cremig rühren, in eine flache Form gießen und über Nacht in den Kühlschrank.'],
+ ['Maniok und Taro für morgen kochen','300 g Maniok schälen, Faserkern entfernen, 25 Minuten weich kochen und ungestampft kalt stellen. 300 g Taro mit Handschuhen schälen, 25 Minuten kochen, stampfen und getrennt kalt stellen.'],
+ ['Reisnudeln und Hirsegrieß für morgen garen','90 g Reisnudeln weich kochen und kalt abschrecken, 80 g Hirsegrieß fünf Minuten quellen lassen. Beides getrennt kalt stellen.'],
+ ['Taro und Yamswurzel für morgen kochen','300 g Taro mit Handschuhen schälen, 25 Minuten weich kochen und stampfen. Dazu 300 g Yamswurzel schälen, würfeln, 20 Minuten kochen und stampfen. Beides getrennt kalt stellen.'],
+ ['Maniok und Yamswurzel für morgen kochen','300 g Maniok und 300 g Yamswurzel schälen, weich kochen, den Yams stampfen. Getrennt in den Kühlschrank — genau hier entsteht die resistente Stärke, die den Yams am nächsten Tag wertvoller macht als frisch gekocht.'],
+ ['Glasnudeln und Maniok für morgen vorbereiten','Glasnudeln fünf Minuten in heißem Wasser ziehen lassen, kalt abschrecken. Maniok weich kochen. Beides kalt stellen.'],
+ ['Taro und Maniok für die neue Woche kochen','300 g Taro mit Handschuhen schälen, 25 Minuten kochen und stampfen. 300 g Maniok schälen, entkernen und 25 Minuten kochen. Über Nacht in den Kühlschrank.'],
+];
+const SLOTC={'Frühstück':'#FBBF24','Vormittag':'#A78BFA','Mittag':'#2DD4BF','Nachmittag':'#A3E635','Abend':'#4C8DFF'};
+
+const SHOP=[
+ ['Fisch — 1.960 g für die Woche','#2DD4BF',['Kabeljaufilet 380 g','Zanderfilet 260 g','Seelachsfilet 260 g','Rotbarschfilet 280 g','Skrei 280 g','Heilbutt 260 g','Wildlachs an Bord gefroren 240 g']],
+ ['Fleisch & Geflügel — 1.930 g','#FF6B81',['Hähnchenbrustfilet 330 g','Putenbrust und Putenschnitzel 600 g','Perlhuhnbrust 250 g','Kalbsschnitzel 250 g','Kalbsleber taufrisch 130 g','Rinderoberschale 220 g','Kaninchenrückenfilet 150 g ausgelöst']],
+ ['Eier — 30 Stück','#FBBF24',['Eier Größe M, 30 Stück','davon 26 als Mahlzeit, der Rest zum Binden']],
+ ['Milchersatz — alles selbst gemacht','#A78BFA',['Weißes Mandelmus 500 g, davon 400 g in der Woche','Hirse 150 g für 1,3 l Hirsemilch','Buchweizengrieß 30 g für 250 ml Buchweizenmilch','Kokosmus 100 g für Kokosmilch und Saucen','Keine gekauften Pflanzendrinks nötig']],
+ ['Quellstoffe','#D6A47C',['Chiasamen 350 g','Flohsamenschalen fein gemahlen 50 g','Weißes Mandelmus siehe Milchersatz']],
+ ['Grieße und Nudeln — Vorratspackungen halten mehrere Wochen','#E9A23B',['Hirseflocken 130 g','Hirsegrieß 150 g','Buchweizengrieß 140 g','Amaranthgrieß 110 g','Quinoaflocken 70 g','Quinoagrieß 70 g','Polenta fein 170 g','Glasnudeln 150 g','Reisnudeln 90 g','Reismehl 50 g zum Panieren']],
+ ['Knollen — 2,7 kg','#FDE047',['Maniok 1,2 kg, also 4 Portionen à 300 g','Taro 900 g, also 3 Portionen à 300 g','Yamswurzel 600 g, also 2 Portionen à 300 g']],
+ ['Gemüse — 4,4 kg','#4ADE80',['Zucchini 500 g, etwa 3 mittlere','Knollensellerie 1.750 g, 3 Knollen','Petersilienwurzel 400 g, 2 Bund','Fenchel 650 g, 3 Knollen','Kohlrabi 300 g, 1 Stück','Hokkaido 400 g, 1 kleiner — nur 100 g je Portion','Pastinake 270 g, für drei Portionen à 60 g','Grüner Spargel 700 g','Karotten: keine — nur bei akutem Durchfall 500 g für die Moro-Suppe']],
+ ['Fette — tierisch','#FDE047',['Butter ungesalzen 500 g, davon rund 300 g in der Woche','Butterschmalz oder Ghee 250 g, davon rund 90 g in der Woche','Rindertalg 100 g für hohe Hitze']],
+ ['Frische Kräuter','#22C55E',['Petersilie 1 Bund','Schnittlauch 1 Bund','Dill 1 Bund','Kerbel 1 Bund','Liebstöckel 1 Topf','Estragon 1 Bund','Majoran 1 Bund','Rosmarin 1 Zweig']],
+ ['Gewürze und Tee','#FB923C',['Ceylon-Zimt 1 Glas','Vanilleschoten 2 Stück','Kardamom gemahlen 1 Glas','Muskatnuss 1 Stück','Meersalz 500 g','Kamillentee 1 Packung','Fencheltee 1 Packung','Malvenblütentee 50 g','Eibischwurzel 50 g','Isländisch Moos 50 g']],
+];
+
+/* ============ AUFBAU ============ */
+const FOODS=[]; let n=0;
+CATS.forEach(([key,label,color,blob])=>{
+  blob.trim().split('\n').forEach(line=>{
+    const[name,pro,khd,fat,fgr,his,fru,fib,res,tip]=line.split('|');
+    const f={id:++n,name:name.trim(),cat:key,catLabel:label,col:color,
+      pro:parseFloat(pro)||0,khd:parseFloat(khd)||0,fat:parseFloat(fat)||0,fgr:parseFloat(fgr)||0,
+      his:+his,fru:+fru,fib:parseFloat(fib)||0,res:+res,tip:(tip||'').trim()};
+    f.ent=entOf(f); f.gf=gfOf(f); f.auf=aufOf(f); FOODS.push(f);
+  });
+});
+function entOf(f){
+  for(const lvl of [3,2,1,0]){
+    if((ENT_SET[lvl]||[]).some(s=>f.name.includes(s))) return lvl;
+  }
+  return ENT_BASE[f.cat]??1;
+}
+const BAD=AVOID.trim().split('\n').map(l=>{const[name,code,why]=l.split('|');return{name:name.trim(),code,why:why.trim()};});
+
+const status=f=>(f.his===1||f.fru===2)?'test':'good';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+
+document.getElementById('dbtitle').textContent=FOODS.length;
+document.getElementById('lede-check').textContent=
+  `Lebensmittel eingeben und sofort die Einordnung nach Histamin, Fructose, Gluten, Entzündungswirkung und Eiweiß sehen. ${FOODS.length} freigegebene Lebensmittel, ${BAD.length} zu meidende.`;
+
+/* ============ SPEICHER ============ */
+const mem={};
+function lsGet(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch(e){ return false; } }
+let speicherOrt='Sitzung';
+async function speicherPruefen(){
+  try{
+    if(typeof window!=='undefined' && window.storage && window.storage.set){
+      await window.storage.set('karenz:probe','1');
+      const r=await window.storage.get('karenz:probe');
+      if(r && r.value) speicherOrt='Konto';
+    }
+  }catch(e){}
+  if(speicherOrt!=='Konto' && lsSet('karenz:probe','1')) speicherOrt='Gerät';
+  return speicherOrt;
+}
+async function put(k,v){
+  const t=JSON.stringify(v); let ok=false;
+  if(typeof ghVielleichtPushen==='function') ghVielleichtPushen();
+  try{ if(typeof window!=='undefined' && window.storage && window.storage.set){ await window.storage.set(k,t); ok=true; } }catch(e){}
+  if(lsSet(k,t)) ok=true;
+  if(!ok) mem[k]=v;
+}
+async function get(k,fb){
+  try{ if(typeof window!=='undefined' && window.storage && window.storage.get){
+    const r=await window.storage.get(k); if(r && r.value!=null) return JSON.parse(r.value); } }catch(e){}
+  const l=lsGet(k);
+  if(l!=null){ try{ return JSON.parse(l); }catch(e){} }
+  return (k in mem)?mem[k]:fb;
+}
+let MARKS={}, CHECKED={}, LOG=[];
+
+/* ============ OBERFLÄCHENZUSTAND ============ */
+let UI={tab:'check',curDay:0,curCat:'alle',curSort:'nr',milchVar:0,notesOpen:false,prep:[],rez:[]};
+let uiTimer=null, entwurfTimer=null;
+function merkeUI(){
+  UI.curDay=curDay; UI.curCat=curCat; UI.curSort=curSort; UI.milchVar=milchVar;
+  UI.notesOpen=notesOpen; UI.mikroOpen=mikroOpen; UI.prep=[...prepOpen]; UI.rez=[...rezOpen];
+  clearTimeout(uiTimer); uiTimer=setTimeout(()=>put('karenz:ui',UI),250);
+}
+function setTab(v){
+  UI.tab=v;
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.v===v));
+  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+  merkeUI();
+}
+let entwurf={meal:'',note:''};
+function merkeEntwurf(){
+  entwurf={meal:document.getElementById('dmeal').value,note:document.getElementById('dnote').value,form:{...form,sym:[...form.sym]}};
+  clearTimeout(entwurfTimer); entwurfTimer=setTimeout(()=>put('karenz:entwurf',entwurf),400);
+}
+
+/* ============ NAVIGATION ============ */
+document.getElementById('nav').addEventListener('click',e=>{
+  const t=e.target.closest('.tab'); if(!t) return;
+  setTab(t.dataset.v);
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ============ PRÜFEN ============ */
+const HIS_TXT=['unbedenklich','einzeln testen'];
+const FRU_TXT=['sehr niedrig','niedrig','mittel'];
+const q=document.getElementById('q'), result=document.getElementById('result');
+
+function meter(level,max,cls){
+  let h='<div class="cells">';
+  for(let i=0;i<max;i++) h+=`<div class="cell${i<level?' f '+cls:''}"></div>`;
+  return h+'</div>';
+}
+const proBar=p=>meter(Math.min(6,Math.round(p/5)),6,'pr');
+const entCls=e=>e===3?'lo':e===2?'lf':e===1?'nu':'md';
+
+function renderFood(f){
+  const st=status(f), mark=MARKS[f.id];
+  let stamp=st==='good'?['good','Gut geeignet']:['test','Einzeln testen'];
+  if(mark==='ok') stamp=['good','Von dir freigegeben'];
+  if(mark==='no') stamp=['bad','Von dir gesperrt'];
+  result.innerHTML=`<div class="verdict" style="--cat:${f.col}">
+    <div class="vhead">
+      <div><div class="vname">${f.name}</div><div class="vcat">Nr. ${String(f.id).padStart(3,'0')} · ${f.catLabel}</div>
+        <div class="badges"><span class="bdg" style="color:${ENT_COL[f.ent]};border-color:${ENT_COL[f.ent]}44">${ENT_TXT[f.ent]}</span>
+        <span class="bdg" style="color:${f.gf?'var(--test)':'var(--good)'};border-color:${f.gf?'#FBBF2444':'#34D39944'}">${f.gf?'Glutenfrei-Siegel nötig':'glutenfrei'}</span>
+        ${f.auf?'<span class="bdg auf">Baut die Schleimhaut auf</span>':''}</div></div>
+      <div class="stamp ${stamp[0]}">${stamp[1]}</div>
+    </div>
+    <div class="strips">
+      <div class="strip"><div class="k">Darm</div>${meter(f.res,3,f.res===3?'lo':f.res===2?'lf':'md')}<div class="v">${RES_TXT[f.res]}</div></div>
+      <div class="strip"><div class="k">Ballaststoffe</div>${meter(fibLevel(f),3,fibCls(f))}<div class="v">${f.fib} g / 100 g</div></div>
+      <div class="strip"><div class="k">Histamin</div>${meter(f.his===0?1:2,3,f.his===0?'lo':'md')}<div class="v">${HIS_TXT[f.his]}</div></div>
+      <div class="strip"><div class="k">Fructose</div>${meter(f.fgr<=0.3?1:f.fgr<=1?2:3,3,f.fgr<=0.3?'lo':f.fgr<=1?'lf':'md')}<div class="v">${f.fgr} g / 100 g</div></div>
+      <div class="strip"><div class="k">Eiweiß</div>${proBar(f.pro)}<div class="v">${f.pro>0?f.pro+' g / 100 g':'—'}</div></div>
+    </div>
+    <div class="nutri"><div class="nlab">je 100 g</div>
+      <div class="ncol"><b>${f.pro}</b><span>g Eiweiß</span></div>
+      <div class="ncol"><b>${f.khd}</b><span>g Kohlenhydrate</span></div>
+      <div class="ncol"><b>${f.fat}</b><span>g Fett</span></div>
+      <div class="ncol"><b>${f.fgr}</b><span>g Fructose</span></div>
+      <div class="ncol"><b>${Math.round(f.pro*4+f.khd*4+f.fat*9)}</b><span>kcal</span></div>
+    </div>
+    ${f.tip?`<div class="vnote">${f.tip}</div>`:''}
+    <div class="vact">
+      <button class="mini act-ok${mark==='ok'?' on':''}" data-m="ok" data-id="${f.id}">Vertrage ich</button>
+      <button class="mini act-no${mark==='no'?' on':''}" data-m="no" data-id="${f.id}">Vertrage ich nicht</button>
+    </div>
+  </div>`;
+}
+function renderBad(b){
+  result.innerHTML=`<div class="verdict" style="--cat:${RCOLOR[b.code]}">
+    <div class="vhead">
+      <div><div class="vname">${b.name}</div><div class="vcat">${REASON[b.code]}</div></div>
+      <div class="stamp bad">${b.code==='M'?'Gestrichen':'Meiden'}</div>
+    </div>
+    <div class="strips">
+      <div class="strip"><div class="k">Einstufung</div>${meter(3,3,'hi')}<div class="v">${REASON[b.code]}</div></div>
+    </div>
+    <div class="vnote">${b.why}.</div>
+  </div>`;
+}
+function search(term){
+  const t=norm(term);
+  if(!t){ result.innerHTML=''; return; }
+  const f=FOODS.find(x=>norm(x.name).startsWith(t))||FOODS.find(x=>norm(x.name).includes(t));
+  const b=BAD.find(x=>norm(x.name).startsWith(t))||BAD.find(x=>norm(x.name).includes(t));
+  if(f&&(!b||norm(f.name).indexOf(t)<=norm(b.name).indexOf(t))) return renderFood(f);
+  if(b) return renderBad(b);
+  result.innerHTML=`<div class="empty"><strong>Steht nicht in der Datenbank</strong>
+    Das heißt nicht automatisch, dass es schlecht ist — nur, dass es nicht geprüft ist. In der Karenzphase weglassen, in der Testphase einzeln und in kleiner Menge ausprobieren und im Tagebuch festhalten.</div>`;
+}
+q.addEventListener('input',e=>search(e.target.value));
+
+const SUGG=['Kalbsbries','Reispapier','Forellenfilet','Isländisch-Moos-Tee','Pastinakenpüree','Glasnudeln','Kartoffel','Flohsamenschalen','Kalbsleber','Proteinpulver'];
+document.getElementById('chips').innerHTML=SUGG.map(s=>`<button class="chip">${s}</button>`).join('');
+document.getElementById('chips').addEventListener('click',e=>{
+  const c=e.target.closest('.chip'); if(!c) return;
+  q.value=c.textContent; search(c.textContent); q.focus();
+});
+result.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-m]'); if(!b) return;
+  const id=+b.dataset.id;
+  MARKS[id]=MARKS[id]===b.dataset.m?undefined:b.dataset.m;
+  if(!MARKS[id]) delete MARKS[id];
+  await put('karenz:marks',MARKS);
+  renderFood(FOODS.find(f=>f.id===id)); drawDB();
+});
+
+/* ============ DATENBANK ============ */
+let curCat='alle', curSort='nr';
+document.getElementById('catf').innerHTML=
+  `<button class="fbtn on" data-c="alle" style="--cat:var(--cyan)"><i></i>Alle ${FOODS.length}</button>`+
+  CATS.map(([k,l,c])=>`<button class="fbtn" data-c="${k}" style="--cat:${c}"><i></i>${l}</button>`).join('');
+document.getElementById('catf').addEventListener('click',e=>{
+  const b=e.target.closest('.fbtn'); if(!b) return;
+  curCat=b.dataset.c;
+  document.querySelectorAll('#catf .fbtn').forEach(x=>x.classList.toggle('on',x===b));
+  drawDB(); merkeUI();
+});
+document.getElementById('sortf').addEventListener('click',e=>{
+  const b=e.target.closest('.fbtn'); if(!b) return;
+  curSort=b.dataset.s;
+  document.querySelectorAll('#sortf .fbtn').forEach(x=>x.classList.toggle('on',x===b));
+  drawDB(); merkeUI();
+});
+function drawDB(){
+  let list=FOODS.filter(f=>curCat==='alle'||f.cat===curCat);
+  if(curSort==='pro') list=[...list].filter(f=>f.pro>0).sort((a,b)=>b.pro-a.pro);
+  if(curSort==='aufbau') list=list.filter(f=>f.auf===1);
+  if(curSort==='darm') list=list.filter(f=>f.res===3);
+  if(curSort==='lowfib') list=[...list].filter(f=>f.fib<=2).sort((a,b)=>a.fib-b.fib);
+  if(curSort==='lowfru') list=[...list].filter(f=>f.fgr<=0.5).sort((a,b)=>a.fgr-b.fgr);
+  if(curSort==='gf') list=list.filter(f=>f.gf===0);
+  if(curSort==='p20') list=[...list].filter(f=>f.pro>=20).sort((a,b)=>b.pro-a.pro);
+  if(curSort==='mine') list=list.filter(f=>MARKS[f.id]);
+  document.getElementById('dbcount').textContent=
+    (curSort==='mine'&&!list.length)?'Noch nichts markiert — tippe ein Lebensmittel an und gib es frei oder sperre es.'
+    :`${list.length} Lebensmittel`;
+  document.getElementById('dbgrid').innerHTML=list.map(f=>{
+    const m=MARKS[f.id];
+    return `<button class="card" data-id="${f.id}" style="--cat:${f.col}">
+      <div class="top"><span class="num">${String(f.id).padStart(3,'0')}</span>
+      ${m?`<span class="mark ${m}">${m==='ok'?'VERTRAGEN':'GESPERRT'}</span>`:`<span class="pbadge">${f.pro>0?f.pro+' g':''}</span>`}</div>
+      <div class="nm">${f.name}${f.auf?'<span class="aufdot" title="Baut die Schleimhaut auf"></span>':''}${f.gf?' <span class="siegel">Siegel</span>':''}</div>
+      <div class="row"><span class="k">DARM</span><span class="dot" style="background:${RES_COL[f.res]}"></span><span class="sub">${RES_TXT[f.res]}</span></div>
+      <div class="row"><span class="k">BST</span><span class="dot" style="background:${f.fib<=1?'var(--good)':f.fib<=3?'var(--leaf)':'var(--test)'}"></span><span class="sub">${f.fib} g Ballaststoffe</span></div>
+      <div class="row"><span class="k">ENT</span><span class="dot" style="background:${ENT_COL[f.ent]}"></span><span class="sub">${ENT_TXT[f.ent]}</span></div>
+      <div class="nrow">${f.pro} g Eiweiß · ${f.khd} g KH · ${f.fat} g Fett · ${f.fgr} g Fructose</div>
+    </button>`;
+  }).join('');
+}
+document.getElementById('dbgrid').addEventListener('click',e=>{
+  const c=e.target.closest('.card'); if(!c) return;
+  const f=FOODS.find(x=>x.id===+c.dataset.id);
+  document.querySelector('.tab[data-v="check"]').click();
+  q.value=f.name; renderFood(f);
+});
+
+/* ============ PLAN ============ */
+let curDay=0;
+document.getElementById('days').innerHTML=PLAN.map((_,i)=>
+  `<button class="day${i===0?' on':''}" data-d="${i}"><div class="d">TAG</div><div class="n">${i+1}</div></button>`).join('');
+const mealOpen=new Set();
+document.getElementById('meals').addEventListener('click',async e=>{
+  const rl=e.target.closest('.rezlink');
+  if(rl){ e.stopPropagation(); openRezept(+rl.dataset.rez); return; }
+  const rs=e.target.closest('.zreset');
+  if(rs){ e.stopPropagation();
+    Object.keys(CHECKED).filter(k=>k.startsWith('kochen::T'+curDay+'::M'+rs.dataset.m+'::')).forEach(k=>delete CHECKED[k]);
+    await put('karenz:shop',CHECKED); drawPlan(); return; }
+  const zs=e.target.closest('.zs');
+  if(zs){ e.stopPropagation();
+    const k=zs.dataset.k;
+    CHECKED[k]=!CHECKED[k]; if(!CHECKED[k]) delete CHECKED[k];
+    await put('karenz:shop',CHECKED); drawPlan(); return; }
+  const m=e.target.closest('.meal'); if(!m) return;
+  const i=+m.dataset.i;
+  if(mealOpen.has(i)) mealOpen.delete(i); else mealOpen.add(i);
+  drawPlan();
+});
+document.getElementById('days').addEventListener('click',e=>{
+  const d=e.target.closest('.day'); if(!d) return;
+  curDay=+d.dataset.d; mealOpen.clear();
+  document.querySelectorAll('.day').forEach(x=>x.classList.toggle('on',x===d));
+  drawPlan(); drawMikroBox(); merkeUI();
+});
+const REZKEY=[['Hirsemilch',0],['Buchweizenmilch',0],['Reismilch',0],['Amaranthmilch',0],['Sagomilch',0],
+ ['Mandelmilch',1],['Mandelsahne',1],['Kokosmilch',1],['Kokossahne',1],
+ ['Gemüsebrühe',2],['Moro-Karottensuppe',3],['Moro-Suppe',3]];
+function linkRez(t){
+  let out=t;
+  REZKEY.forEach(([w,i])=>{
+    if(out.includes('>'+w+'<')) return;
+    out=out.split(w).join('<span class="rezlink" data-rez="'+i+'">'+w+'</span>');
+  });
+  return out;
+}
+function openRezept(i){
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.dataset.v==='prep'));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-prep'));
+  drawRezepte();
+  rezOpen.add(i); drawRezepte();
+  const el=document.querySelector('.rez[data-i="'+i+'"]');
+  if(el){ el.classList.add('open'); setTimeout(()=>el.scrollIntoView({behavior:'smooth',block:'center'}),60); }
+  else window.scrollTo({top:0,behavior:'smooth'});
+}
+function drawPlan(){
+  const day=PLAN[curDay];
+  document.getElementById('meals').innerHTML=day.map(([slot,ti,de,pr,kh,ft,zu,zeit,fr],i)=>{
+    const schritte=Array.isArray(zu)?zu:[];
+    const kk=j=>'kochen::T'+curDay+'::M'+i+'::S'+j;
+    const fertig=schritte.filter((x,j)=>CHECKED[kk(j)]).length;
+    const alle=fertig===schritte.length&&schritte.length>0;
+    return `<div class="meal${mealOpen.has(i)?' open':''}${alle?' fertig':''}" style="--cat:${SLOTC[slot]}" data-i="${i}">
+      <div class="slot">${slot}${zeit?`<span class="zeit">${zeit}</span>`:''}</div>
+     <div><div class="ti">${ti}${/Vorrat|vom Vortag|Moro|Gemüsebrühe|püree|Püree/.test(de+schritte.join(' '))?'<span class="vorrat">Vorrat</span>':''} <span class="tap">${fertig?fertig+' von '+schritte.length+' erledigt':schritte.length+' Schritte'}</span></div><div class="de">${linkRez(de)}</div>
+       <div class="zub" id="zub${i}"><ol class="zsteps">${schritte.map((x,j)=>
+         `<li class="zs${CHECKED[kk(j)]?' erledigt':''}" data-k="${kk(j)}"><span class="zbox"></span><span class="ztx">${linkRez(x)}</span></li>`).join('')}</ol>
+         ${fertig?`<button class="mini zreset" data-m="${i}">Schritte zurücksetzen</button>`:''}</div></div>
+     <div class="pr"><b>${Math.round(pr*4+kh*4+ft*9)} kcal</b>${pr} g Eiweiß<br><span>${kh} g KH</span><br><span>${ft} g Fett</span><br><span style="color:#F472B6">${fr} g Fructose</span></div></div>`;}).join('');
+  const gesamt=day.reduce((a,m)=>a+(Array.isArray(m[6])?m[6].length:0),0);
+  const erledigt=Object.keys(CHECKED).filter(k=>k.startsWith('kochen::T'+curDay+'::')).length;
+  document.getElementById('meals').innerHTML+=
+    `<div class="kfort"><div class="kbar"><div class="kfill" style="width:${gesamt?erledigt/gesamt*100:0}%"></div></div>
+      <div class="ktx">${erledigt} von ${gesamt} Kochschritten erledigt${erledigt?` · <button class="ktag" id="ktagreset">Tag zurücksetzen</button>`:''}</div></div>`;
+  const kr=document.getElementById('ktagreset');
+  if(kr) kr.addEventListener('click',async()=>{
+    Object.keys(CHECKED).filter(k=>k.startsWith('kochen::T'+curDay+'::')).forEach(k=>delete CHECKED[k]);
+    await put('karenz:shop',CHECKED); drawPlan();
+  });
+  const va=VORABEND[curDay];
+  document.getElementById('meals').innerHTML+=
+    `<div class="vabend"><div class="valab">Am Vorabend</div>
+      <div><div class="vati">${va[0]}</div><div class="vatx">${va[1]}</div>
+      <div class="vahint">Stärke, die gekocht abkühlt, bildet resistente Stärke — sie wird im Dünndarm nicht verdaut, sondern im Dickdarm zu Buttersäure vergoren, dem Hauptnährstoff der Darmzellen. Am nächsten Tag nur sanft mit einem Schuss Wasser durchwärmen, nicht neu aufkochen.</div></div></div>`;
+  const tot=day.reduce((s,m)=>s+m[3],0);
+  const tk=day.reduce((s,m)=>s+m[4],0), tf=day.reduce((s,m)=>s+m[5],0);
+  const kcal=Math.round(tot*4+tk*4+tf*9);
+  const pct=Math.min(100,Math.round(tot/150*100)), hit=tot>=150;
+  const tfr=day.reduce((a,m)=>a+(m[8]||0),0), tz=day.reduce((a,m)=>a+(parseInt(m[7])||0),0);
+  document.getElementById('ptot').innerHTML=
+    `<div class="tsum"><div class="big">${kcal} kcal</div>
+       <div class="tlab">Tag ${curDay+1} zusammen</div>
+       <ul class="tlist">
+         <li><b>${tot} g</b><span>Eiweiß</span></li>
+         <li><b>${tk} g</b><span>Kohlenhydrate</span></li>
+         <li><b>${tf} g</b><span>Fett</span></li>
+         <li><b class="fru">${tfr.toFixed(1).replace('.',',')} g</b><span>Fructose</span></li>
+         <li><b>${tz} Min</b><span>Küchenzeit</span></li>
+       </ul></div>
+     <div class="gauge"><div class="fillbar" style="width:${pct}%;background:${hit?'linear-gradient(90deg,var(--leaf),var(--good))':'var(--test)'}"></div>
+       <div class="gtag" style="color:${hit?'var(--good)':'var(--test)'}">${hit?'Ziel erreicht · +'+(tot-150)+' g':'noch '+(150-tot)+' g'}</div></div>`;
+}
+drawPlan();
+
+/* ============ VORKOCHEN ============ */
+const PREP=[
+ ['0 Min','Gemüsebrühe ansetzen','Der erste Topf auf den Herd, weil er am längsten allein köchelt. 2,4 Liter, reicht für alle Vormittagsmahlzeiten der Woche.','#94A3B8',
+  ['350 g Knollensellerie, 250 g Fenchel und 150 g Petersilienwurzel schälen und grob würfeln. Grob reicht — die Stücke werden am Ende ohnehin weggeworfen.',
+   'Alles mit 2,4 Litern kaltem Wasser aufsetzen, zwei Zweige Liebstöckel, ein Lorbeerblatt und zwei gestrichene Teelöffel Salz dazu.',
+   'Einmal aufkochen, dann Hitze auf klein und ohne Deckel 45 Minuten ziehen lassen. Ohne Deckel, damit sie sich etwas reduziert und kräftiger wird.',
+   'Ab jetzt läuft sie allein — du kannst dich den Pürees zuwenden. Bewusst ohne Karotte, sie wäre die größte Fructosequelle in der Brühe.'],
+  'Nie mit Fleisch oder Knochen. Lange gezogene Fleischbrühen bilden genau die biogenen Amine, die du meidest.','8 Min Arbeit','50 Min bis fertig gezogen'],
+ ['10 Min','Getreidemilch kochen','1,3 Liter für die ganze Woche. Standard ist Hirse, aber Reis, Buchweizen, Amaranth und Sago gehen genauso.','#A78BFA',
+  ['100 g Goldhirse in einem feinen Sieb 30 Sekunden kalt abspülen und dabei mit der Hand durchrühren — das nimmt die Bitterstoffe aus der Schale.',
+   'Mit 1,5 Litern Wasser und einer Prise Salz in einem großen Topf aufkochen. Großer Topf, weil Hirse stark schäumt.',
+   'Deckel schräg auflegen, 25 Minuten auf kleinster Stufe köcheln, zweimal umrühren. Die Körner sollen völlig zerfallen sein.',
+   'Fünf Minuten abkühlen lassen, dann 60 Sekunden mit dem Stabmixer pürieren.',
+   'Durch ein feines Sieb in eine Kanne gießen und kräftig nachdrücken. Der Trester muss raus — er ist der Ballaststoffanteil.',
+   'In 250-ml-Portionen abfüllen: drei in den Kühlschrank, den Rest einfrieren.'],
+  'Das vollständige Rezept mit Sortenwahl steht unten unter Grundrezepte. Mandelmilch wird nicht vorgekocht — die rührst du in 30 Sekunden frisch.','10 Min Arbeit','35 Min gesamt'],
+ ['20 Min','Zucchinipüree, 4 × 150 g','Das Arbeitspferd der Woche: es steht an vier von sieben Tagen auf dem Teller.','#4ADE80',
+  ['800 g Zucchini schälen. Die Schale ist der ballaststoffreiche Teil und muss bei Crohn weg.',
+   'Längs halbieren und die Kerne mit einem Teelöffel herauskratzen. Auch die Kerne sind faserig.',
+   'In Scheiben schneiden und im Dampfeinsatz oder in wenig Salzwasser 12 Minuten weich dünsten.',
+   'Abgießen, mit vier Teelöffeln Butter und Salz fein pürieren.',
+   'In vier Portionen à 150 g abfüllen und einfrieren. Beschriften nicht vergessen — im Gefrierfach sehen alle Pürees gleich aus.'],
+  '','8 Min Arbeit','22 Min gesamt'],
+ ['35 Min','Sellerie- und Petersilienwurzelpüree','Der fructoseärmste Grundstoff der ganzen Liste, mit 0,3 g je 100 g. Damit werden die fructosereicheren Gemüse gestreckt.','#4ADE80',
+  ['750 g Knollensellerie und 250 g Petersilienwurzel schälen und in gleichmäßige Würfel von etwa zwei Zentimetern schneiden.',
+   'Getrennt in Salzwasser 30 Minuten weich kochen. Getrennt, weil sie unterschiedlich schmecken und du sie einzeln portionieren willst.',
+   'Beide durch ein feines Sieb streichen statt nur zu pürieren — Sellerie hat Fasern, die der Mixer nicht kleinbekommt.',
+   'Mit je einem Teelöffel Butter und Salz abschmecken.',
+   'Vom Sellerie fünf Portionen abfüllen: drei à 150 g und zwei à 60 g für Tag 4. Von der Petersilienwurzel eine Portion à 150 g.'],
+  'Der Sellerie ist die Woche über der Auffüller: wo Pastinake oder Kürbis wegen der Fructose gedeckelt sind, kommt er dazu.','10 Min Arbeit','40 Min gesamt'],
+ ['50 Min','Fenchel, Kohlrabi, Hokkaido, Pastinake','Vier kleinere Pürees. Die Pastinake in drei Portionen à 60 g für Tag 2, 4 und 6, Kürbis bewusst knapp bemessen.','#4ADE80',
+  ['250 g Fenchel vierteln und den harten Strunk herausschneiden. 250 g Kohlrabi schälen und würfeln.',
+   '170 g Hokkaido schälen und würfeln — bei Crohn immer schälen, auch wenn die Schale sonst mitgegessen wird. 270 g Pastinake schälen, das reicht für drei Portionen à 60 g.',
+   'Alle vier getrennt weich kochen: Fenchel 25 Minuten, Kohlrabi 25, Kürbis 20, Pastinake 20.',
+   'Einzeln pürieren, je einen Teelöffel Butter und Salz dazu.',
+   'Abfüllen: Fenchel 90 g, Kohlrabi 150 g, Hokkaido 100 g — und die Pastinake in drei Portionen à 60 g für Tag 2, 4 und 6.'],
+  'Kürbis liegt bei 1,3 g Fructose je 100 g, Pastinake bei 2,4 g — deshalb die kleineren Portionen. Der Rest wird am Teller mit Selleriepüree aufgefüllt.','14 Min Arbeit','35 Min gesamt'],
+ ['65 Min','Brühe abseihen und portionieren','Die Brühe ist jetzt fertig gezogen.','#94A3B8',
+  ['Ein feines Sieb über eine große Schüssel setzen und die Brühe durchgießen.',
+   'Das Gemüse ausdrücken und wegwerfen. Es hat seinen Geschmack abgegeben und ist faserig — nichts davon gehört auf den Teller.',
+   'Abschmecken. Falls sie zu mild ist, noch eine Prise Salz.',
+   'Vier Portionen à 400 ml einfrieren, zwei à 400 ml in den Kühlschrank für die nächsten zwei Tage.'],
+  '','5 Min Arbeit','5 Min gesamt'],
+ ['75 Min','Beschriften und wegräumen','Der Schritt, den alle überspringen und dann bereuen.','#22D3EE',
+  ['Jede Dose mit Inhalt und Datum beschriften. Kreppband und Filzstift reichen.',
+   'Ins Gefrierfach: alle Gemüsepürees, die Brühe und die Getreidemilch, die du nicht in drei Tagen brauchst.',
+   'In den Kühlschrank: zwei Portionen Brühe und drei Portionen Getreidemilch für die ersten Tage.',
+   'Alles vor dem Einfrieren vollständig abkühlen lassen — warm eingefrorene Pürees bilden große Eiskristalle und werden beim Auftauen wässrig.'],
+  'Gefrorene Pürees halten drei Monate, Getreidemilch ebenfalls. Im Kühlschrank sind es drei Tage.','8 Min Arbeit','8 Min gesamt'],
+ ['täglich','Stärke gehört nicht in diesen Block','Maniok, Taro, Yamswurzel, Polenta, Hirsegrieß, Reis- und Glasnudeln werden jeweils am Vorabend gekocht.','#A3E635',
+  ['Der Grund ist die resistente Stärke: sie entsteht erst, wenn gekochte Stärke im Kühlschrank abkühlt. Einfrieren bringt diesen Effekt nicht zuverlässig.',
+   'Deshalb kochst du sie abends nebenher, während das Abendessen ohnehin auf dem Herd steht — das kostet vier bis fünf Minuten.',
+   'Über Nacht abgedeckt in den Kühlschrank, höchstens 24 Stunden.',
+   'Am nächsten Tag nur mit einem Schuss Wasser sanft durchwärmen, nicht neu aufkochen.',
+   'Was an welchem Abend ansteht, steht im Plan unter jedem Tag in der grünen Karte.'],
+  'Stärkefreie Gemüsepürees haben von der Abkühlung nichts und dürfen deshalb problemlos ins Gefrierfach.','4 Min Arbeit je Abend','25 Min gesamt je Abend'],
+ ['nur im Bedarfsfall','Moro-Karottensuppe','Nicht mehr Teil des Wochenblocks, sondern gezieltes Mittel bei akutem Durchfall.','#F472B6',
+  ['500 g Karotten schälen und grob würfeln.',
+   'Mit einem Liter Wasser aufsetzen und 90 Minuten leise köcheln. Die lange Kochzeit ist der ganze Punkt: dabei entstehen Zuckermoleküle, die Bakterien am Andocken an die Darmwand hindern. Nach 20 Minuten passiert das noch nicht.',
+   'Passieren und mit Wasser wieder auf einen Liter auffüllen.',
+   'Mit einem gestrichenen Teelöffel Salz abschmecken — das Salz gehört dazu, es ersetzt die Verluste bei Durchfall.'],
+  'Eine Portion à 250 ml bringt rund 1,5 g Fructose mit. Deshalb gezielt und nicht als Dauerbeilage.','10 Min Arbeit','100 Min gesamt'],
+];
+const STOCK=[
+ ['Wochenblock — ins Gefrierfach','#4ADE80',['Zucchinipüree 2 × 100 g, dafür 300 g Zucchini','Knollenselleriepüree 5 × 150 g und 1 × 90 g, dafür 1.400 g Sellerie','Petersilienwurzelpüree 1 × 90 g, dafür 150 g Petersilienwurzel','Fenchelpüree 1 × 90 g, dafür 150 g Fenchel','Kohlrabipüree 1 × 150 g, dafür 250 g Kohlrabi','Hokkaido-Püree 1 × 100 g, dafür 170 g Kürbis ohne Schale','Pastinakenpüree 3 × 60 g, dafür 270 g Pastinake','Gemüsebrühe 4 × 400 ml','Hirsemilch 2 × 250 ml','Moro-Karottensuppe nur bei akutem Durchfall, nicht im Wochenblock']],
+ ['Wochenblock — in den Kühlschrank','#22D3EE',['Gemüsebrühe 2 × 400 ml für die ersten beiden Tage','Hirsemilch 3 × 250 ml, hält drei Tage']],
+ ['Am Vorabend — jeweils in den Kühlschrank','#E9A23B',['Tag 1 abends: 100 g Polenta für Tag 2','Tag 2 abends: 300 g Maniok und 300 g Taro für Tag 3','Tag 3 abends: 90 g Reisnudeln und 80 g Hirsegrieß für Tag 4','Tag 4 abends: 300 g Taro und 300 g Yamswurzel für Tag 5','Tag 5 abends: 300 g Maniok und 300 g Yamswurzel für Tag 6','Tag 6 abends: 70 g Glasnudeln und 300 g Maniok für Tag 7','Tag 7 abends: 300 g Taro und 300 g Maniok für Tag 1 der neuen Woche','Höchstens 24 Stunden im Kühlschrank, nie einfrieren']],
+ ['Wird nie vorgekocht','#FF6B81',['Fleisch — auch nicht roh eingefroren','Fisch — immer am Einkaufstag garen','Kalbsleber — taufrisch und am selben Tag','Eier — immer frisch','Fleisch- oder Knochenbrühe','Fischfond']],
+];
+const prepOpen=new Set();
+function drawPrep(){
+  document.getElementById('prepflow').innerHTML=PREP.map(([t,ti,tx,c,det,hint,arb,ges],i)=>
+    `<div class="pstep${prepOpen.has(i)?' open':''}" style="--cat:${c}" data-i="${i}">
+      <div class="pt">${t}${arb?`<span class="parb">${arb}</span>`:''}${ges?`<span class="pges">${ges}</span>`:''}</div>
+      <div><div class="pti"><span class="pnum">${String(i+1).padStart(2,'0')}</span>${ti}${det?(()=>{const f=det.filter((x,j)=>CHECKED['vorkoch::S'+i+'::'+j]).length;
+        return `<span class="tap">${f?f+' von '+det.length+' erledigt':det.length+' Schritte'}</span>`;})():''}</div>
+      <div class="ptx">${linkRez(tx)}</div>
+      ${det?`<div class="pdet"><ol class="zsteps">${det.map((x,j)=>{const k='vorkoch::S'+i+'::'+j;
+        return `<li class="zs${CHECKED[k]?' erledigt':''}" data-k="${k}"><span class="zbox"></span><span class="ztx">${linkRez(x)}</span></li>`;}).join('')}</ol>
+        ${det.some((x,j)=>CHECKED['vorkoch::S'+i+'::'+j])?`<button class="mini zreset" data-p="${i}">Schritte zurücksetzen</button>`:''}
+        ${hint?`<div class="rhint">${linkRez(hint)}</div>`:''}</div>`:''}
+      </div></div>`).join('');
+  document.getElementById('prepstock').innerHTML=STOCK.map(([title,col,items])=>
+    `<div class="block" style="--cat:${col}"><h3>${title}</h3>${items.map(it=>{
+      const k='prep::'+title+'::'+it;
+      return `<div class="item${CHECKED[k]?' done':''}" data-k="${k}"><div class="box"></div><div class="tx">${it}</div></div>`;
+    }).join('')}</div>`).join('');
+}
+document.getElementById('prepflow').addEventListener('click',async e=>{
+  const rl=e.target.closest('.rezlink');
+  if(rl){ e.stopPropagation(); openRezept(+rl.dataset.rez); return; }
+  const rs=e.target.closest('.zreset');
+  if(rs){ e.stopPropagation();
+    Object.keys(CHECKED).filter(k=>k.startsWith('vorkoch::S'+rs.dataset.p+'::')).forEach(k=>delete CHECKED[k]);
+    await put('karenz:shop',CHECKED); drawPrep(); return; }
+  const zs=e.target.closest('.zs');
+  if(zs){ e.stopPropagation();
+    const k=zs.dataset.k; CHECKED[k]=!CHECKED[k]; if(!CHECKED[k]) delete CHECKED[k];
+    await put('karenz:shop',CHECKED); drawPrep(); return; }
+  const st=e.target.closest('.pstep'); if(!st) return;
+  const i=+st.dataset.i;
+  if(prepOpen.has(i)) prepOpen.delete(i); else prepOpen.add(i);
+  drawPrep(); merkeUI();
+});
+document.getElementById('prepstock').addEventListener('click',async e=>{
+  const it=e.target.closest('.item'); if(!it) return;
+  const k=it.dataset.k; CHECKED[k]=!CHECKED[k]; if(!CHECKED[k]) delete CHECKED[k];
+  it.classList.toggle('done'); await put('karenz:shop',CHECKED);
+});
+document.getElementById('resetprep').addEventListener('click',async()=>{
+  Object.keys(CHECKED).filter(k=>k.startsWith('prep::')).forEach(k=>delete CHECKED[k]);
+  await put('karenz:shop',CHECKED); drawPrep();
+});
+
+/* ============ HINWEISE EIN- UND AUSBLENDEN ============ */
+let notesOpen=false;
+function drawNotes(){
+  document.getElementById('notes').className='notes'+(notesOpen?' open':'');
+  document.getElementById('notelabel').textContent=notesOpen?'Hintergrund und Hinweise ausblenden':'Hintergrund und Hinweise einblenden';
+  document.getElementById('notetoggle').querySelector('.nt-ic').textContent=notesOpen?'\u2212':'+';
+}
+document.getElementById('notetoggle').addEventListener('click',async()=>{
+  notesOpen=!notesOpen; drawNotes(); merkeUI();
+});
+
+/* ============ GRUNDREZEPTE ============ */
+const REZEPTE=[
+ ['Getreidemilch','#A78BFA','','',[],[],'',[
+  {n:'Hirse', zutat:'100 g Goldhirse, ganze Körner', koch:25, arbeit:10, ausbeute:'1,3 Liter, also 5 Portionen à 250 ml',
+   spuel:'Die Hirse in ein feines Sieb geben und unter fließendem kaltem Wasser 30 Sekunden spülen, dabei mit der Hand durchrühren. Das entfernt die Bitterstoffe, die in der Schale sitzen — ungespülte Hirsemilch schmeckt seifig.',
+   topf:'Großer Topf ist wichtig, Hirse schäumt beim Aufkochen stark.',
+   gar:'Die Körner sollen völlig zerfallen sein und nicht mehr bissfest — genau das macht später den cremigen Körper aus.',
+   sieb:'Durch ein feines Sieb in eine Kanne gießen und mit dem Löffelrücken kräftig nachdrücken. Der zurückbleibende Trester ist der Ballaststoffanteil — der muss raus, sonst ist die Milch für einen gereizten Darm nicht rückstandsarm.',
+   plus:'Der Standard im Wochenplan: bringt Kieselsäure, Magnesium und Eisen mit und schmeckt mild-nussig.'},
+  {n:'Reis', zutat:'100 g Rundkornreis', koch:30, arbeit:10, ausbeute:'1,3 Liter, also 5 Portionen à 250 ml',
+   spuel:'Den Reis in einem Sieb 30 Sekunden kalt abspülen, bis das Wasser klar durchläuft. Das nimmt die lose Oberflächenstärke und senkt nebenbei den Arsengehalt.',
+   topf:'Rundkornreis gibt beim Kochen viel Stärke ab, deshalb ebenfalls einen großen Topf nehmen.',
+   gar:'Die Körner sollen breiig zerfallen. Rundkorn braucht dafür etwas länger als Hirse, gibt dafür aber die cremigste Milch.',
+   sieb:'Durch ein feines Sieb gießen und nachdrücken. Der Rückstand ist gering, weil Reis kaum Schalenanteile hat.',
+   plus:'Die neutralste von allen — gut, wenn der Eigengeschmack der Hirse stört. Dafür die höchste glykämische Last.'},
+  {n:'Buchweizen', zutat:'100 g feiner Buchweizengrieß', koch:12, arbeit:8, ausbeute:'1,3 Liter, also 5 Portionen à 250 ml',
+   spuel:'Den Buchweizengrieß kurz in einem feinen Sieb abspülen. Er ist bereits vermahlen, deshalb nur 15 Sekunden und vorsichtig, damit nichts durchrutscht.',
+   topf:'Grieß bindet schnell — beim Einrieseln mit dem Schneebesen rühren, sonst klumpt er.',
+   gar:'Nach zwölf Minuten ist der Grieß vollständig verquollen. Länger kochen macht die Milch schleimig statt cremig.',
+   sieb:'Durch ein feines Sieb gießen. Buchweizengrieß hinterlässt spürbar mehr Trester als Reis — gründlich nachdrücken.',
+   plus:'Die schnellste Variante und die einzige mit Rutin, das die Gefäßwände stärkt. Dazu viel Magnesium.'},
+  {n:'Amaranth', zutat:'100 g Amaranth', koch:25, arbeit:10, ausbeute:'1,25 Liter, also 5 Portionen à 250 ml',
+   spuel:'Amaranth in einem sehr feinen Sieb 30 Sekunden abspülen — das Korn ist winzig, ein grobes Sieb lässt es durch.',
+   topf:'Amaranth schäumt und setzt gern an, deshalb großer Topf und öfter umrühren als bei den anderen.',
+   gar:'Die Körner platzen auf und werden glasig. Wenn sie noch knirschen, brauchen sie fünf Minuten länger.',
+   sieb:'Durch ein feines Sieb gießen und nachdrücken.',
+   plus:'Die eiweißreichste Variante und die mit dem höchsten Eisengehalt — bei Crohn ist Eisenmangel die Regel.'},
+  {n:'Sago', zutat:'80 g Sagoperlen', koch:20, arbeit:7, ausbeute:'1,2 Liter, also knapp 5 Portionen à 250 ml',
+   spuel:'Entfällt. Sagoperlen sind reine Stärke ohne Schale und brauchen kein Spülen — dieser Schritt fällt weg.',
+   topf:'Die Perlen sofort nach dem Einstreuen einmal umrühren, sonst kleben sie am Boden fest.',
+   gar:'Die Perlen werden vollständig durchsichtig. Ein weißer Kern in der Mitte heißt: noch nicht fertig.',
+   sieb:'Nur kurz durch ein Sieb gießen, es bleibt fast nichts zurück. Das macht diese Variante zur rückstandsärmsten von allen.',
+   plus:'Die schonendste Milch der Liste: praktisch ballaststofffrei, sehr neutral im Geschmack. Ideal im akuten Schub.'}]],
+ ['Mandelmilch','#D6A47C','30 Sekunden','ergibt 250 ml, wird immer frisch gerührt',
+  ['20 g weißes Mandelmus','250 ml warmes Wasser'],
+  ['Das Mandelmus in eine Tasse geben und zuerst nur 3 EL warmes Wasser dazugeben.',
+   'Mit dem Schneebesen zu einer glatten Paste rühren. Diese Reihenfolge ist der ganze Trick — gießt man alles Wasser auf einmal dazu, bleiben Klümpchen, die sich nicht mehr auflösen.',
+   'Das restliche Wasser nach und nach unterrühren.',
+   'Fertig. Nicht vorbereiten, nicht lagern — sie ist schneller gerührt als aus dem Kühlschrank geholt.'],
+  'Für Mandelsahne dieselbe Zubereitung mit 40 g Mandelmus auf 250 ml. Für Kokosmilch 25 g Kokosmus in 250 ml heißes Wasser, für Kokossahne 50 g.'],
+ ['Tomatenfreie Gemüsebrühe','#94A3B8','10 Min Arbeit · 50 Min gesamt','ergibt 2,4 Liter, also 6 Portionen à 400 ml',
+  ['350 g Knollensellerie','250 g Fenchel','150 g Petersilienwurzel','2 Zweige Liebstöckel','1 Lorbeerblatt','2,4 Liter Wasser','2 gestrichene TL Salz'],
+  ['Sellerie, Fenchel und Petersilienwurzel schälen und grob würfeln. Bewusst ohne Karotte — sie wäre die größte Fructosequelle in der Brühe.',
+   'Alles mit dem Wasser, Liebstöckel, Lorbeer und Salz aufsetzen und einmal aufkochen.',
+   '45 Minuten bei kleiner Hitze ziehen lassen, ohne Deckel. Nicht länger und vor allem nie mit Fleisch oder Knochen — lange gezogene Fleischbrühen bilden genau die biogenen Amine, die du meidest.',
+   'Durch ein feines Sieb gießen, das Gemüse wegwerfen. Es hat seinen Geschmack abgegeben und ist faserig.',
+   'Vier Portionen à 400 ml einfrieren, zwei in den Kühlschrank für die nächsten zwei Tage.'],
+  'Die Brühe ist die Basis für alle Vormittagsmahlzeiten: Fleisch oder Fisch zieht darin gar, statt gebraten zu werden.'],
+ ['Moro-Karottensuppe','#F472B6','10 Min Arbeit · 100 Min gesamt','nur bei akutem Durchfall, nicht im Wochenplan',
+  ['500 g Karotten','1 Liter Wasser','1 gestrichener TL Salz'],
+  ['Karotten schälen und grob würfeln.',
+   'Mit einem Liter Wasser aufsetzen und 90 Minuten leise köcheln lassen. Die lange Kochzeit ist der ganze Punkt: dabei entstehen Zuckermoleküle, die Bakterien am Andocken an die Darmwand hindern. Nach 20 Minuten Kochen passiert das noch nicht.',
+   'Passieren und mit Wasser wieder auf einen Liter auffüllen.',
+   'Mit einem gestrichenen Teelöffel Salz abschmecken — das Salz gehört dazu, es ersetzt Verluste bei Durchfall.'],
+  'Eine Portion à 250 ml bringt rund 1,5 g Fructose mit. Deshalb steht sie nicht mehr im Wochenplan, sondern nur im Vorratsschrank für den Ernstfall.'],
+];
+let milchVar=0;
+const rezOpen=new Set();
+function milchDaten(){
+  const v=REZEPTE[0][7][milchVar];
+  const zut=[v.zutat,'1,5 Liter Wasser','1 Prise Salz','optional 1 TL weißes Mandelmus'];
+  const schr=[];
+  if(v.n!=='Sago') schr.push(v.spuel);
+  schr.push(v.zutat+' mit 1,5 Litern Wasser und einer Prise Salz in einen großen Topf geben und aufkochen. '+v.topf);
+  schr.push('Hitze auf die kleinste Stufe, Deckel schräg auflegen und '+v.koch+' Minuten leise köcheln lassen. Zweimal umrühren, damit nichts ansetzt. '+v.gar);
+  schr.push('Topf vom Herd nehmen und 5 Minuten abkühlen lassen. Kochend heiß spritzt der Stabmixer.');
+  schr.push('Mit dem Stabmixer 60 Sekunden pürieren, bis sich zwischen den Fingern keine Körner mehr ertasten lassen.');
+  schr.push(v.sieb);
+  schr.push('Wer es cremiger mag, rührt jetzt 1 TL weißes Mandelmus ein — das bringt rund 90 Kalorien und macht die Milch samtig.');
+  schr.push('Abkühlen lassen und in 250-ml-Portionen abfüllen. Drei Tage im Kühlschrank, drei Monate im Gefrierfach. Sie setzt sich beim Stehen ab — einmal schütteln, das ist normal und kein Verderb.');
+  return {zeit:v.arbeit+' Min Arbeit · '+(v.koch+10)+' Min gesamt', menge:'ergibt '+v.ausbeute, zut, schr, hinweis:v.plus,
+          titel:v.n+'milch'};
+}
+function drawRezepte(){
+  document.getElementById('recipes').innerHTML=REZEPTE.map((r,i)=>{
+    let [t,c,zeit,menge,zut,schr,hinweis,varianten]=r;
+    let switcher='';
+    if(varianten){
+      const d=milchDaten();
+      t=d.titel; zeit=d.zeit; menge=d.menge; zut=d.zut; schr=d.schr; hinweis=d.hinweis;
+      switcher=`<div class="varrow"><div class="rlab">Getreide wählen</div><div class="vars">`+
+        varianten.map((v,k)=>`<button class="varbtn${k===milchVar?' on':''}" data-v="${k}">${v.n}</button>`).join('')+
+        `</div></div>`;
+    }
+    return `<div class="rez${rezOpen.has(i)?' open':''}" style="--cat:${c}" data-i="${i}">
+      <div class="rhead"><div><div class="rti">${t}<span class="tap">${schr.length} Schritte</span></div>
+        <div class="rmeta">${zeit} · ${menge}</div></div></div>
+      <div class="rbody">
+        ${switcher}
+        <div class="rzut"><div class="rlab">Zutaten</div><ul>${zut.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+        <ol class="zsteps">${schr.map(x=>`<li>${x}</li>`).join('')}</ol>
+        ${hinweis?`<div class="rhint">${hinweis}</div>`:''}
+      </div></div>`;}).join('');
+}
+document.getElementById('recipes').addEventListener('click',e=>{
+  const v=e.target.closest('.varbtn');
+  if(v){ e.stopPropagation(); milchVar=+v.dataset.v; rezOpen.add(0); drawRezepte(); merkeUI(); return; }
+  const r=e.target.closest('.rez'); if(!r) return;
+  const i=+r.dataset.i;
+  if(rezOpen.has(i)) rezOpen.delete(i); else rezOpen.add(i);
+  drawRezepte(); merkeUI();
+});
+
+/* ============ MIKRONÄHRSTOFFE ============ */
+const MIKRO=[
+ [19.9,13.5,203.7,463.9,778.5,706.6,5959.9,610.5,97.6,9.6,7.6,513.0,804.0,6589.9],
+ [19.7,15.7,194.5,58.2,868.4,707.1,4505.4,787.5,117.4,9.2,10.2,654.2,805.0,10313.4],
+ [21.5,20.2,218.8,695.2,793.8,829.1,6516.1,689.0,100.5,10.5,10.5,594.5,1085.0,5702.4],
+ [20.8,15.4,220.0,504.9,826.9,723.7,4336.1,1424.0,47.6,10.0,8.9,481.3,855.0,6521.9],
+ [20.5,15.1,220.2,107.2,783.7,748.8,7372.3,690.5,167.6,43.6,14.1,499.5,4965.0,6819.0],
+ [32.2,31.8,241.5,159.8,683.3,790.6,6981.8,29288.4,182.7,18.8,89.5,841.3,1556.0,6639.5],
+ [19.7,16.0,238.4,525.9,841.2,674.2,4712.1,701.5,76.2,11.2,25.1,586.2,900.0,10262.5]
+];
+const MNAME=[['Eisen','mg',12],['Zink','mg',11],['Selen','µg',70],['Jod','µg',200],['Calcium','mg',1000],
+ ['Magnesium','mg',350],['Kalium','mg',4000],['Vitamin A','µg',850],['Vitamin C','mg',110],
+ ['Vitamin D','µg',20],['Vitamin B12','µg',4],['Folat','µg',300],['EPA und DHA','mg',300],['Omega-3 pflanzlich','mg',1600]];
+const mfarbe=p=>p<50?'#FF6B81':p<80?'#FBBF24':p<=400?'#34D399':'#A3E635';
+function drawMikro(){
+  const el=document.getElementById('mikro'); if(!el) return;
+  const w=MIKRO[curDay]||[];
+  el.innerHTML=MNAME.map(([n,e,ref],i)=>{
+    const v=w[i]||0, pct=Math.round(v/ref*100), br=Math.min(100,pct/2);
+    const zahl = (e==='mg'&&v>=1000) ? (v/1000).toFixed(1).replace('.',',')+' g' : Math.round(v)+' '+e;
+    return `<div class="mrow"><div class="mn">${n}</div>
+      <div class="mbar"><div class="mfill" style="width:${br}%;background:${mfarbe(pct)}"></div></div>
+      <div class="mv">${zahl}</div><div class="mp" style="color:${mfarbe(pct)}">${pct} %</div></div>`;
+  }).join('');
+}
+let mikroOpen=false;
+function drawMikroBox(){
+  const box=document.getElementById('mikrobox'); if(!box) return;
+  box.className='notes'+(mikroOpen?' open':'');
+  document.getElementById('mikrolabel').textContent=mikroOpen?'Nährstoffe des Tages ausblenden':'Nährstoffe des Tages einblenden';
+  document.getElementById('mikrotoggle').querySelector('.nt-ic').textContent=mikroOpen?'\u2212':'+';
+  document.getElementById('mikrotag').textContent=curDay+1;
+  if(mikroOpen) drawMikro();
+}
+document.getElementById('mikrotoggle').addEventListener('click',()=>{
+  mikroOpen=!mikroOpen; drawMikroBox(); merkeUI();
+});
+
+/* ============ EINKAUF ============ */
+function drawShop(){
+  document.getElementById('shop').innerHTML=SHOP.map(([title,col,items])=>
+    `<div class="block" style="--cat:${col}"><h3>${title}</h3>${items.map(it=>{
+      const k=title+'::'+it;
+      return `<div class="item${CHECKED[k]?' done':''}" data-k="${k}"><div class="box"></div><div class="tx">${it}</div></div>`;
+    }).join('')}</div>`).join('');
+}
+document.getElementById('shop').addEventListener('click',async e=>{
+  const it=e.target.closest('.item'); if(!it) return;
+  const k=it.dataset.k;
+  CHECKED[k]=!CHECKED[k]; if(!CHECKED[k]) delete CHECKED[k];
+  it.classList.toggle('done');
+  await put('karenz:shop',CHECKED);
+});
+document.getElementById('resetshop').addEventListener('click',async()=>{
+  CHECKED={}; await put('karenz:shop',CHECKED); drawShop();
+});
+
+/* ============ TAGEBUCH ============ */
+const SYMPTOME=['Krämpfe','Blähungen','Übelkeit','Erbrechen','Durchfall nachts','Stuhldrang plötzlich',
+ 'Erschöpfung','Gelenkschmerzen','Aphthen im Mund','Hautveränderungen','Fieber','Appetitlosigkeit','Gewichtsverlust'];
+const SCALES={energie:10,stool:10,bristol:7,blood:2,sleep:10,stress:10};
+let form={energie:5,stool:1,bristol:4,blood:1,sleep:1,stress:1,sym:[]};
+const skala=n=>n<=3?'#34D399':n<=5?'#A3E635':n<=7?'#FBBF24':'#FF6B81';
+/* Energie ist umgekehrt gepolt: viel ist gut */
+const skalaHoch=n=>n>=8?'#34D399':n>=6?'#A3E635':n>=4?'#FBBF24':'#FF6B81';
+function drawScales(){
+  for(const [k,max] of Object.entries(SCALES)){
+    const el=document.getElementById('sc-'+k); if(!el) continue;
+    let h='';
+    for(let i=1;i<=max;i++){
+      const on=form[k]===i;
+      let col;
+      if(k==='energie')      col=skalaHoch(i);
+      else if(k==='bristol') col=skala(i<=2?4:i<=4?1:i<=5?6:9);
+      else if(k==='blood')   col=skala(i===1?1:9);
+      else                   col=skala(i);
+      let lab=String(i);
+      if(k==='blood') lab=i===1?'nein':'ja';
+      if(k==='stool'&&i===10) lab='10+';
+      h+=`<button class="s10${on?' on':''}" data-k="${k}" data-v="${i}"${on?` style="background:${col};border-color:${col};color:#04070F"`:''}>${lab}</button>`;
+    }
+    el.innerHTML=h;
+  }
+  document.getElementById('symchips').innerHTML=SYMPTOME.map(x=>
+    `<button class="symchip${form.sym.includes(x)?' on':''}" data-s="${x}">${x}</button>`).join('');
+}
+document.querySelector('#v-diary').addEventListener('click',e=>{
+  const b=e.target.closest('.s10');
+  if(b){ form[b.dataset.k]=+b.dataset.v; drawScales(); merkeEntwurf(); return; }
+  const c=e.target.closest('.symchip');
+  if(c){ const x=c.dataset.s;
+    form.sym=form.sym.includes(x)?form.sym.filter(y=>y!==x):[...form.sym,x];
+    drawScales(); merkeEntwurf(); }
+});
+['dmeal','dnote'].forEach(id=>{
+  const el=document.getElementById(id);
+  if(el) el.addEventListener('input',merkeEntwurf);
+});
+document.getElementById('dsave').addEventListener('click',async()=>{
+  const meal=document.getElementById('dmeal').value.trim();
+  if(!meal){ document.getElementById('dmeal').focus(); return; }
+  LOG.unshift({t:Date.now(),meal,...form,sym:[...form.sym],note:document.getElementById('dnote').value.trim()});
+  await put('karenz:log',LOG);
+  document.getElementById('dmeal').value=''; document.getElementById('dnote').value='';
+  form={energie:5,stool:1,bristol:4,blood:1,sleep:1,stress:1,sym:[]};
+  entwurf={meal:'',note:'',form:{...form}}; await put('karenz:entwurf',entwurf);
+  drawScales(); drawLog();
+});
+document.getElementById('dlog').addEventListener('click',async e=>{
+  const d=e.target.closest('.del'); if(!d) return;
+  LOG.splice(+d.dataset.i,1); await put('karenz:log',LOG); drawLog();
+});
+const enOf=l=>l.energie||(l.pain?11-l.pain:(l.sev!==undefined?10-l.sev*3:5));
+const mw=(a,k)=>{if(!a.length) return '0';
+  const w=a.map(x=>k==='energie'?enOf(x):(x[k]||0));
+  return (w.reduce((s,v)=>s+v,0)/a.length).toFixed(1);};
+function drawLog(){
+  const st=document.getElementById('dstat');
+  if(LOG.length){
+    const blut=LOG.filter(l=>l.blood===2).length;
+    const zaehl={}; LOG.forEach(l=>(l.sym||[]).forEach(x=>zaehl[x]=(zaehl[x]||0)+1));
+    const top=Object.entries(zaehl).sort((a,b)=>b[1]-a[1])[0];
+    st.innerHTML=`<div class="s"><div class="n">${LOG.length}</div><div class="l">Einträge</div></div>
+      <div class="s"><div class="n">${mw(LOG,'energie')}</div><div class="l">Ø Energie</div></div>
+      <div class="s"><div class="n">${mw(LOG,'stool')}</div><div class="l">Ø Stuhlgänge</div></div>
+      <div class="s"><div class="n">${mw(LOG,'bristol')}</div><div class="l">Ø Bristol</div></div>
+      <div class="s"><div class="n">${blut}</div><div class="l">Tage mit Blut</div></div>
+      ${top?`<div class="s"><div class="n" style="font-size:19px;line-height:1.7">${top[0]}</div><div class="l">häufigstes Symptom</div></div>`:''}`;
+  } else st.innerHTML='';
+  document.getElementById('dlog').innerHTML=LOG.length?LOG.map((l,i)=>{
+    const d=new Date(l.t), en=enOf(l);
+    const chips=[`Energie ${en}`,`${l.stool||1} Stuhlgänge`,`Bristol ${l.bristol||4}`,
+      l.blood===2?'Blut oder Schleim':null,`Schlaf ${l.sleep||1}`,`Stress ${l.stress||1}`].filter(Boolean);
+    return `<div class="entry"><div class="bar" style="background:${skalaHoch(en)}"></div>
+      <div><div class="dt">${d.toLocaleDateString('de-DE',{day:'2-digit',month:'short'})} · ${d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})}</div>
+      <div class="ml">${l.meal}</div>
+      <div class="echips">${chips.map(c=>`<span class="echip">${c}</span>`).join('')}${(l.sym||[]).map(x=>`<span class="echip sym">${x}</span>`).join('')}</div>
+      ${l.note?`<div class="nt">${l.note}</div>`:''}</div>
+      <button class="del" data-i="${i}">Löschen</button></div>`;
+  }).join(''):`<div class="empty"><strong>Noch keine Einträge</strong>Trage den ersten Tag ein. Ab etwa zwanzig Einträgen werden Muster sichtbar, die einzelne Tage nie zeigen — besonders im Zusammenspiel von Stuhlfrequenz, Bristol-Wert und Stress.</div>`;
+}
+
+/* ============ SICHERN UND WIEDERHERSTELLEN ============ */
+function zeigeSpeicher(){
+  const el=document.getElementById('speicherinfo'); if(!el) return;
+  const gh = GH.tok ? (GH.gist ? ' Zusätzlich ist die Synchronisierung mit GitHub eingerichtet.' : ' Ein Token ist eingetragen, aber noch keine Gist-ID — einmal auf Jetzt hochladen klicken.') : ' Für den Abgleich zwischen Handy und Rechner richte unten die Synchronisierung ein.';
+  el.textContent =
+    (speicherOrt==='Konto' ? 'Alles wird automatisch gespeichert und ist beim nächsten Öffnen wieder da: Tagebuch, abgehakte Einkaufs- und Kochschritte, eigene Markierungen, der zuletzt geöffnete Tag, deine Filter und ein angefangener Tagebucheintrag.'
+   : speicherOrt==='Gerät' ? 'Alles wird im Browser dieses Geräts gespeichert und übersteht das Neuladen: Tagebuch, abgehakte Einkaufs- und Kochschritte, eigene Markierungen, der zuletzt geöffnete Tag und deine Filter.'
+   : 'Dieser Browser erlaubt keinen dauerhaften Speicher — die Eingaben gelten nur für diese Sitzung.') + gh;
+}
+const expBtn=document.getElementById('exp');
+if(expBtn) expBtn.addEventListener('click',()=>{
+  const daten={app:'Heilung',version:33,exportiert:new Date().toISOString(),
+    tagebuch:LOG, haken:CHECKED, markierungen:MARKS};
+  const b=new Blob([JSON.stringify(daten,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(b);
+  const a=document.createElement('a');
+  a.href=url; a.download='heilung-sicherung-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),2000);
+});
+const impInp=document.getElementById('imp');
+if(impInp) impInp.addEventListener('change',async e=>{
+  const f=e.target.files&&e.target.files[0]; if(!f) return;
+  try{
+    const d=JSON.parse(await f.text());
+    if(Array.isArray(d.tagebuch)) LOG=d.tagebuch;
+    if(d.haken&&typeof d.haken==='object') CHECKED=d.haken;
+    if(d.markierungen&&typeof d.markierungen==='object') MARKS=d.markierungen;
+    await put('karenz:log',LOG); await put('karenz:shop',CHECKED); await put('karenz:marks',MARKS);
+    drawLog(); drawShop(); drawPrep(); drawDB();
+    document.getElementById('speicherinfo').textContent='Sicherung eingelesen: '+LOG.length+' Tagebucheinträge wiederhergestellt.';
+  }catch(err){
+    document.getElementById('speicherinfo').textContent='Die Datei konnte nicht gelesen werden. Bitte eine mit dieser App erstellte Sicherung wählen.';
+  }
+  e.target.value='';
+});
+
+/* ============ SYNCHRONISIERUNG ÜBER GIST ============ */
+const GH={tok:'',gist:'',auto:false};
+function ghStatus(t){ const el=document.getElementById('ghstatus'); if(el) el.textContent=t; }
+function ghSpeichern(){
+  GH.tok=document.getElementById('ghtok').value.trim();
+  GH.gist=document.getElementById('ghgist').value.trim();
+  lsSet('karenz:gh',JSON.stringify({tok:GH.tok,gist:GH.gist,auto:GH.auto}));
+}
+function ghDaten(){
+  return {app:'Heilung',version:41,exportiert:new Date().toISOString(),
+    tagebuch:LOG,haken:CHECKED,markierungen:MARKS,oberflaeche:UI,entwurf:entwurf};
+}
+async function ghPush(still){
+  ghSpeichern();
+  if(!GH.tok){ ghStatus('Bitte zuerst einen Token eintragen.'); return; }
+  const body={description:'Heilung — Ernährungsdaten',public:false,
+    files:{'heilung-daten.json':{content:JSON.stringify(ghDaten(),null,2)}}};
+  try{
+    const neu=!GH.gist;
+    const r=await fetch('https://api.github.com/gists'+(neu?'':'/'+GH.gist),{
+      method:neu?'POST':'PATCH',
+      headers:{'Authorization':'Bearer '+GH.tok,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+      body:JSON.stringify(body)});
+    if(!r.ok){ ghStatus('Hochladen fehlgeschlagen ('+r.status+'). Prüfe Token und Gist-ID.'); return; }
+    const d=await r.json();
+    if(neu){ GH.gist=d.id; document.getElementById('ghgist').value=d.id; ghSpeichern(); }
+    if(!still) ghStatus('Hochgeladen um '+new Date().toLocaleTimeString('de-DE')+'. Gist-ID: '+GH.gist);
+  }catch(e){ ghStatus('Keine Verbindung zu GitHub.'); }
+}
+async function ghPull(){
+  ghSpeichern();
+  if(!GH.tok||!GH.gist){ ghStatus('Für das Laden brauchst du Token und Gist-ID.'); return; }
+  try{
+    const r=await fetch('https://api.github.com/gists/'+GH.gist,{
+      headers:{'Authorization':'Bearer '+GH.tok,'Accept':'application/vnd.github+json'}});
+    if(!r.ok){ ghStatus('Laden fehlgeschlagen ('+r.status+').'); return; }
+    const g=await r.json();
+    const f=g.files&&g.files['heilung-daten.json'];
+    if(!f){ ghStatus('In diesem Gist liegen keine Daten dieser App.'); return; }
+    const d=JSON.parse(f.content);
+    if(Array.isArray(d.tagebuch)) LOG=d.tagebuch;
+    if(d.haken) CHECKED=d.haken;
+    if(d.markierungen) MARKS=d.markierungen;
+    if(d.entwurf) entwurf=d.entwurf;
+    await put('karenz:log',LOG); await put('karenz:shop',CHECKED); await put('karenz:marks',MARKS);
+    drawLog(); drawShop(); drawPrep(); drawDB();
+    ghStatus('Geladen: '+LOG.length+' Tagebucheinträge, Stand '+new Date(d.exportiert).toLocaleString('de-DE')+'.');
+  }catch(e){ ghStatus('Keine Verbindung zu GitHub.'); }
+}
+async function ghTest(){
+  ghSpeichern();
+  if(!GH.tok){ ghStatus('Es ist kein Token eingetragen.'); return; }
+  try{
+    const r=await fetch('https://api.github.com/gists',{headers:{'Authorization':'Bearer '+GH.tok,'Accept':'application/vnd.github+json'}});
+    if(r.status===401){ ghStatus('Der Token wird abgelehnt. Ist er abgelaufen oder falsch kopiert?'); return; }
+    if(r.status===403){ ghStatus('Der Token hat keine Gist-Rechte. Unter Account permissions muss Gists auf Read and write stehen.'); return; }
+    if(!r.ok){ ghStatus('GitHub antwortet mit Fehler '+r.status+'.'); return; }
+    const liste=await r.json();
+    let zusatz='';
+    if(GH.gist){
+      const g=await fetch('https://api.github.com/gists/'+GH.gist,{headers:{'Authorization':'Bearer '+GH.tok,'Accept':'application/vnd.github+json'}});
+      zusatz = g.ok ? ' Die eingetragene Gist-ID ist erreichbar.' : ' Die eingetragene Gist-ID wurde nicht gefunden — leere das Feld, dann wird beim Hochladen eine neue angelegt.';
+    } else zusatz=' Es ist noch keine Gist-ID gesetzt — beim ersten Hochladen wird eine angelegt.';
+    ghStatus('Token gültig, Zugriff auf '+(Array.isArray(liste)?liste.length:0)+' Gists.'+zusatz);
+  }catch(e){ ghStatus('Keine Verbindung zu GitHub. Bist du online?'); }
+}
+const ghTestBtn=document.getElementById('ghtest');
+if(ghTestBtn) ghTestBtn.addEventListener('click',ghTest);
+const ghClearBtn=document.getElementById('ghclear');
+if(ghClearBtn) ghClearBtn.addEventListener('click',()=>{
+  GH.tok=''; GH.gist=''; GH.auto=false;
+  document.getElementById('ghtok').value=''; document.getElementById('ghgist').value='';
+  document.getElementById('ghauto').textContent='Automatisch hochladen: aus';
+  lsSet('karenz:gh',JSON.stringify({tok:'',gist:'',auto:false}));
+  ghStatus('Token und Gist-ID auf diesem Gerät gelöscht. Deine Daten im Gist bleiben davon unberührt.');
+});
+['ghpush','ghpull'].forEach(id=>{
+  const b=document.getElementById(id);
+  if(b) b.addEventListener('click',()=> id==='ghpush'?ghPush():ghPull());
+});
+const ghAutoBtn=document.getElementById('ghauto');
+if(ghAutoBtn) ghAutoBtn.addEventListener('click',()=>{
+  GH.auto=!GH.auto; ghSpeichern();
+  ghAutoBtn.textContent='Automatisch hochladen: '+(GH.auto?'an':'aus');
+  ghStatus(GH.auto?'Änderungen werden ab jetzt nach jedem Speichern automatisch hochgeladen.':'Automatik ausgeschaltet.');
+});
+let ghTimer=null;
+function ghVielleichtPushen(){
+  if(!GH.auto||!GH.tok) return;
+  clearTimeout(ghTimer); ghTimer=setTimeout(()=>ghPush(true),3000);
+}
+
+/* ============ START ============ */
+(async()=>{
+  try{
+    const g=JSON.parse(lsGet('karenz:gh')||'null');
+    if(g){ GH.tok=g.tok||''; GH.gist=g.gist||''; GH.auto=!!g.auto;
+      document.getElementById('ghtok').value=GH.tok;
+      document.getElementById('ghgist').value=GH.gist;
+      const b=document.getElementById('ghauto');
+      if(b) b.textContent='Automatisch hochladen: '+(GH.auto?'an':'aus');
+    }
+  }catch(e){}
+  await speicherPruefen(); zeigeSpeicher();
+  MARKS=await get('karenz:marks',{})||{};
+  CHECKED=await get('karenz:shop',{})||{};
+  LOG=await get('karenz:log',[])||[];
+  const u=await get('karenz:ui',null);
+  if(u){
+    UI={...UI,...u};
+    curDay=UI.curDay||0; curCat=UI.curCat||'alle'; curSort=UI.curSort||'nr';
+    milchVar=UI.milchVar||0; notesOpen=!!UI.notesOpen; mikroOpen=!!UI.mikroOpen;
+    (UI.prep||[]).forEach(i=>prepOpen.add(i));
+    (UI.rez||[]).forEach(i=>rezOpen.add(i));
+    document.querySelectorAll('#catf .fbtn').forEach(x=>x.classList.toggle('on',x.dataset.c===curCat));
+    document.querySelectorAll('#sortf .fbtn').forEach(x=>x.classList.toggle('on',x.dataset.s===curSort));
+    document.querySelectorAll('.day').forEach(x=>x.classList.toggle('on',+x.dataset.d===curDay));
+    if(UI.tab) setTab(UI.tab);
+  }
+  const e=await get('karenz:entwurf',null);
+  if(e){
+    entwurf=e;
+    if(e.form) form={...form,...e.form,sym:[...(e.form.sym||[])]};
+    document.getElementById('dmeal').value=e.meal||'';
+    document.getElementById('dnote').value=e.note||'';
+  }
+  drawNotes(); drawMikroBox();
+  drawDB(); drawShop(); drawPrep(); drawRezepte(); drawScales(); drawPlan(); drawLog();
+})();
+</script>
+</body>
+</html>
